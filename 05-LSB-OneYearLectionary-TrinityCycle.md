@@ -2,7 +2,7 @@
 
  ### 📜 Old Testament Reading: Isaiah 6:1–7
 
-🗣️ **The  Old Testament Reading for Holy Trinity Sunday, is from the
+🗣️ **The Old Testament Reading for Holy Trinity Sunday, is from the
 Prophet Isaiah, chapter 6.**
 
 1 **In the year that King Uzziah** died
@@ -50,7 +50,7 @@ your guilt is taken away, and your sin atoned for.”
 
 ### 💌 The Epistle Reading: Romans 11:33–36
 
-🗣️ **The  Epistle Reading from St. Paul’s Letter to the Romans, chapter
+🗣️ **The Epistle Reading from St. Paul’s Letter to the Romans, chapter
 11.**
 
 33 **Oh, the depth** of the riches and wisdom and knowledge of God!
@@ -161,7 +161,7 @@ but in order that the world might be saved through him.
 
  ### 📜 Old Testament Reading: Genesis 15:1–6
 
-🗣️ **The  Old Testament Reading for the First Sunday after Trinity is of
+🗣️ **The Old Testament Reading for the First Sunday after Trinity is of
 Moses, from Genesis, chapter 15.**
 
 1 **After these things** the word of the Lord came to Abram in a vision:
@@ -201,7 +201,7 @@ Then he said to him,
 
 ### 💌 The Epistle Reading: 1 John 4:16–21
 
-🗣️ **The  Epistle Reading from St. John’s First Letter, chapter 4.**
+🗣️ **The Epistle Reading from St. John’s First Letter, chapter 4.**
 
 16 **So we have come to know** and to believe the love that God has for
 us. God is love, and whoever abides in love abides in God,
@@ -303,7 +303,7 @@ convinced if someone should rise from the dead.’”
 
  ### 📜 Old Testament Reading: Proverbs 9:1–10
 
-🗣️ **The  Old Testament Reading for the Second Sunday after Trinity is
+🗣️ **The Old Testament Reading for the Second Sunday after Trinity is
 from Proverbs, chapter 9.**
 
 1 **Wisdom** has built her house;
@@ -350,7 +350,7 @@ and the knowledge of the Holy One is insight.
 
 ### 💌 The Epistle Reading: 1 John 3:13-18
 
-🗣️ **The  Epistle Reading from St. John’s First Letter, chapter 3.**
+🗣️ **The Epistle Reading from St. John’s First Letter, chapter 3.**
 
 13 **Do not be surprised**, brothers,
 
@@ -437,7 +437,7 @@ none of those men who were invited shall taste my banquet.’”
 
  ### 📜 Old Testament Reading: Micah 7:18-20
 
-🗣️ **The  Old Testament Reading for the Third Sunday after Trinity is from
+🗣️ **The Old Testament Reading for the Third Sunday after Trinity is from
 the Prophet Micah, chapter 7.**
 
 18 **Who is a God** like you, pardoning iniquity
@@ -470,7 +470,7 @@ from the days of old.
 
 ### 💌 The Epistle Reading: 1 Peter 5:6-11
 
-🗣️ **The  Epistle Reading from St. Peter’s First Letter, chapter 5.**
+🗣️ **The Epistle Reading from St. Peter’s First Letter, chapter 5.**
 
 6 **Humble yourselves**, therefore,
 
@@ -561,7 +561,7 @@ there is joy before the angels of God over one sinner who repents.”
 
  ### 📜 Old Testament Reading: Genesis 50:15-21
 
-🗣️ **The  Old Testament Reading for the Fourth Sunday after Trinity is of
+🗣️ **The Old Testament Reading for the Fourth Sunday after Trinity is of
 Moses, from Genesis, chapter 50.**
 
 15 **When Joseph's brothers** saw that their father was dead, they said,
@@ -607,7 +607,7 @@ Thus he comforted them and spoke kindly to them.
 
 ### 💌 The Epistle Reading: Romans 8:18-22
 
-🗣️ **The  Epistle Reading from St. Paul’s Letter to the Romans, chapter
+🗣️ **The Epistle Reading from St. Paul’s Letter to the Romans, chapter
 8.**
 
 18 **For I consider** that the sufferings of this present time
@@ -680,7 +680,7 @@ see clearly to take out the speck that is in your brother's eye.
 
  ### 📜 Old Testament Reading: 1 Kings 19:11-21
 
-🗣️ **The  Old Testament Reading for the Fifth Sunday after Trinity is
+🗣️ **The Old Testament Reading for the Fifth Sunday after Trinity is
 from**
 
 **1 Kings, chapter 19.**
@@ -778,7 +778,7 @@ Then he arose and went after Elijah and assisted him.
 
 ### 💌 The Epistle Reading: 1 Peter 3:8-15
 
-🗣️ **The  Epistle Reading from St. Peter’s First Letter, chapter 3.**
+🗣️ **The Epistle Reading from St. Peter’s First Letter, chapter 3.**
 
 8 **Finally**, all of you,
 
@@ -883,7 +883,7 @@ they left everything and followed him.
 
  ### 📜 Old Testament Reading: Exodus 20:1-17
 
-🗣️ **The  Old Testament Reading for the Sixth Sunday after Trinity is of
+🗣️ **The Old Testament Reading for the Sixth Sunday after Trinity is of
 Moses, from Exodus, chapter 20.**
 
 1 **And God spoke** all these words, saying,
@@ -962,7 +962,7 @@ or anything that is your neighbor's.”
 
 ### 💌 The Epistle Reading: Romans 6:3-11
 
-🗣️ **The  Epistle Reading from St. Paul’s Letter to the Romans, chapter
+🗣️ **The Epistle Reading from St. Paul’s Letter to the Romans, chapter
 6.**
 
 3 **Do you not know** that all of us who have been baptized into Christ
@@ -1060,7 +1060,7 @@ you will never get out until you have paid the last penny.
 
  ### 📜 Old Testament Reading: Genesis 2:7-17
 
-🗣️ **The  Old Testament Reading for the Seventh Sunday after Trinity is of
+🗣️ **The Old Testament Reading for the Seventh Sunday after Trinity is of
 Moses, from Genesis, chapter 2.**
 
 7 **Then the Lord God** formed the man of dust from the ground
@@ -1117,7 +1117,7 @@ for in the day that you eat of it you shall surely die.”
 
 ### 💌 The Epistle Reading: Romans 6:19-23
 
-🗣️ **The  Epistle Reading from St. Paul’s Letter to the Romans, chapter
+🗣️ **The Epistle Reading from St. Paul’s Letter to the Romans, chapter
 6.**
 
 19 **I am speaking in human terms**,
@@ -1208,7 +1208,7 @@ And they took up the broken pieces left over, seven baskets full.
 
  ### 📜 Old Testament Reading: Jeremiah 23:16-29
 
-🗣️ **The  Old Testament Reading for the Eighth Sunday after Trinity is
+🗣️ **The Old Testament Reading for the Eighth Sunday after Trinity is
 from the Prophet Jeremiah, chapter 23.**
 
 16 **Thus says the Lord of hosts**:
@@ -1299,7 +1299,7 @@ and like a hammer that breaks the rock in pieces?
 
 ### 💌 The Epistle Reading: Romans 8:12-17
 
-🗣️ **The  Epistle Reading from St. Paul’s Letter to the Romans, chapter
+🗣️ **The Epistle Reading from St. Paul’s Letter to the Romans, chapter
 8.**
 
 12 **So then**, brothers,
@@ -1379,7 +1379,7 @@ and do many mighty works in your name?’
 
  ### 📜 Old Testament Reading: 2 Samuel 22:26-34
 
-🗣️ **The  Old Testament Reading for the Ninth Sunday after Trinity is
+🗣️ **The Old Testament Reading for the Ninth Sunday after Trinity is
 from**
 
 **2 Samuel, chapter 22.**
@@ -1426,7 +1426,7 @@ and set me secure on the heights.
 
 ### 💌 The Epistle Reading: 1 Corinthians 10:6-13
 
-🗣️ **The  Epistle Reading from St. Paul’s First Letter to the Corinthians,
+🗣️ **The Epistle Reading from St. Paul’s First Letter to the Corinthians,
 chapter 10.**
 
 6 **Now these things** took place as examples for us,
@@ -1534,7 +1534,7 @@ so that when it fails they may receive you into the eternal dwellings.
 
  ### 📜 Old Testament Reading: Jeremiah 7:1-11
 
-🗣️ **The  Old Testament Reading for the Tenth Sunday after Trinity is from
+🗣️ **The Old Testament Reading for the Tenth Sunday after Trinity is from
 the Prophet Jeremiah, chapter 7.**
 
 1 **The word that came to Jeremiah** from the Lord:
@@ -1600,7 +1600,7 @@ Behold, I myself have seen it, declares the Lord.
 
 ### 💌 The Epistle Reading: 1 Corinthians 12:1-11
 
-🗣️ **The  Epistle Reading from St. Paul’s First Letter to the Corinthians,
+🗣️ **The Epistle Reading from St. Paul’s First Letter to the Corinthians,
 chapter 12.**
 
 1 **Now concerning spiritual gifts**, brothers,
@@ -1704,7 +1704,7 @@ for all the people were hanging on his words.
 
  ### 📜 Old Testament Reading: Genesis 4:1-15
 
-🗣️ **The  Old Testament Reading for the Eleventh Sunday after Trinity is
+🗣️ **The Old Testament Reading for the Eleventh Sunday after Trinity is
 of Moses, from Genesis, chapter 4.**
 
 1 **Now Adam knew Eve** his wife, and she conceived and bore Cain,
@@ -1797,7 +1797,7 @@ lest any who found him should attack him.
 
 ### 💌 The Epistle Reading: 1 Corinthians 15:1-10
 
-🗣️ **The  Epistle Reading from St. Paul’s First Letter to the Corinthians,
+🗣️ **The Epistle Reading from St. Paul’s First Letter to the Corinthians,
 chapter 15.**
 
 1 **Now I would remind you**, brothers,
@@ -1887,7 +1887,7 @@ but the one who humbles himself will be exalted.”
 
  ### 📜 Old Testament Reading: Isaiah 29:17-24
 
-🗣️ **The  Old Testament Reading for the Twelfth Sunday after Trinity is
+🗣️ **The Old Testament Reading for the Twelfth Sunday after Trinity is
 from the Prophet Isaiah, chapter 29.**
 
 17 **Is it not yet** a very little while
@@ -1938,7 +1938,7 @@ and those who murmur will accept instruction.”
 
 ### 💌 The Epistle Reading: 2 Corinthians 3:4-11
 
-🗣️ **The  Epistle Reading from St. Paul’s Second Letter to the
+🗣️ **The Epistle Reading from St. Paul’s Second Letter to the
 Corinthians, chapter 3.**
 
 4 **Such is the confidence** that we have through Christ toward God.
@@ -2017,7 +2017,7 @@ He even makes the deaf hear and the mute speak.”
 
  ### 📜 Old Testament Reading: 2 Chronicles 28:8-15
 
-🗣️ **The  Old Testament Reading for the Thirteenth Sunday after Trinity is
+🗣️ **The Old Testament Reading for the Thirteenth Sunday after Trinity is
 from 2 Chronicles, chapter 28.**
 
 8 **The men of Israel** took captive 200,000 of their relatives,
@@ -2099,7 +2099,7 @@ Then they returned to Samaria.
 
 ### 💌 The Epistle Reading: Galatians 3:15-22
 
-🗣️ **The  Epistle Reading from St. Paul’s Letter to the Galatians, chapter
+🗣️ **The Epistle Reading from St. Paul’s Letter to the Galatians, chapter
 3.**
 
 15 **To give a human example**, brothers:
@@ -2247,7 +2247,7 @@ And Jesus said to him, “You go, and do likewise.”
 
  ### 📜 Old Testament Reading: Proverbs 4:10-23
 
-🗣️ **The  Old Testament Reading for the Fourteenth Sunday after Trinity is
+🗣️ **The Old Testament Reading for the Fourteenth Sunday after Trinity is
 from Proverbs, chapter 4.**
 
 10 **Hear, my son,** and accept my words,
@@ -2300,7 +2300,7 @@ for from it flow the springs of life.
 
 ### 💌 The Epistle Reading: Galatians 5:16-24
 
-🗣️ **The  Epistle Reading from St. Paul’s Letter to the Galatians, chapter
+🗣️ **The Epistle Reading from St. Paul’s Letter to the Galatians, chapter
 5.**
 
 16 **But I say**, walk by the Spirit,
@@ -2396,7 +2396,7 @@ foreigner?” 19 And he said to him,
 
  ### 📜 Old Testament Reading: 1 Kings 17:8-16
 
-🗣️ **The  Old Testament Reading for the Fifteenth Sunday after Trinity is
+🗣️ **The Old Testament Reading for the Fifteenth Sunday after Trinity is
 from 1 Kings, chapter 17.**
 
 8 **Then the word of the Lord** came to him,
@@ -2453,7 +2453,7 @@ word of the Lord that he spoke by Elijah.
 
 ### 💌 The Epistle Reading: Galatians 5:25-6:10
 
-🗣️ **The  Epistle Reading from St. Paul’s Letter to the Galatians,
+🗣️ **The Epistle Reading from St. Paul’s Letter to the Galatians,
 chapters 5 and 6.**
 
 25 **If we live by the Spirit**, let us also keep in step with the
@@ -2567,7 +2567,7 @@ own trouble.
 
  ### 📜 Old Testament Reading: 1 Kings 17:17-24
 
-🗣️ **The  Old Testament Reading for the Sixteenth Sunday after Trinity is
+🗣️ **The Old Testament Reading for the Sixteenth Sunday after Trinity is
 from 1 Kings, chapter 17.**
 
 17 **After this** the son of the woman, the mistress of the house,
@@ -2610,7 +2610,7 @@ and that the word of the Lord in your mouth is truth.”
 
 ### 💌 The Epistle Reading: Ephesians 3:13-21
 
-🗣️ **The  Epistle Reading from St. Paul’s Letter to the Ephesians, chapter
+🗣️ **The Epistle Reading from St. Paul’s Letter to the Ephesians, chapter
 3.**
 
 13 **So I ask you** not to lose heart over what I am suffering for you,
@@ -2692,7 +2692,7 @@ and all the surrounding country.
 
  ### 📜 Old Testament Reading: Proverbs 25:6-14
 
-🗣️ **The  Old Testament Reading for the Seventeenth Sunday after Trinity
+🗣️ **The Old Testament Reading for the Seventeenth Sunday after Trinity
 is from Proverbs, chapter 25.**
 
 6 **Do not put yourself forward** in the king's presence
@@ -2737,7 +2737,7 @@ is a man who boasts of a gift he does not give.
 
 ### 💌 The Epistle Reading: Ephesians 4:1-6
 
-🗣️ **The  Epistle Reading from St. Paul’s Letter to the Ephesians, chapter
+🗣️ **The Epistle Reading from St. Paul’s Letter to the Ephesians, chapter
 4.**
 
 1 **I therefore**, a prisoner for the Lord,
@@ -2827,7 +2827,7 @@ humbles himself will be exalted.”
 
  ### 📜 Old Testament Reading: Deuteronomy 10:12–21
 
-🗣️ **The  Old Testament Reading for the Eighteenth Sunday after Trinity is
+🗣️ **The Old Testament Reading for the Eighteenth Sunday after Trinity is
 of Moses, from Deuteronomy, chapter 10.**
 
 12 “**And now, Israel**,
@@ -2896,7 +2896,7 @@ and terrifying things that your eyes have seen.
 
 ### 💌 The Epistle Reading: 1 Corinthians 1:4-9
 
-🗣️ **The  Epistle Reading from St. Paul’s First Letter to the Corinthians,
+🗣️ **The Epistle Reading from St. Paul’s First Letter to the Corinthians,
 chapter 1.**
 
 4 **I give thanks** to my God always for you
@@ -2983,7 +2983,7 @@ anyone dare to ask him any more questions.
 
  ### 📜 Old Testament Reading: Genesis 28:10-17
 
-🗣️ **The  Old Testament Reading for the Nineteenth Sunday after Trinity is
+🗣️ **The Old Testament Reading for the Nineteenth Sunday after Trinity is
 of Moses, from Genesis, chapter 28.**
 
 10 **Jacob left Beersheba** and went toward Haran.
@@ -3047,7 +3047,7 @@ and this is the gate of heaven.”
 
 ### 💌 The Epistle Reading: Ephesians 4:22-28.
 
-🗣️ **The  Epistle Reading from St. Paul’s Letter to the Ephesians, chapter
+🗣️ **The Epistle Reading from St. Paul’s Letter to the Ephesians, chapter
 4.**
 
 22 **Put off your old self**,
@@ -3134,7 +3134,7 @@ and they glorified God, who had given such authority to men.
 
  ### 📜 Old Testament Reading: Isaiah 55:1-9
 
-🗣️ **The  Old Testament Reading for the Twentieth Sunday after Trinity is
+🗣️ **The Old Testament Reading for the Twentieth Sunday after Trinity is
 from the Prophet Isaiah, chapter 55.**
 
 1 “**Come, everyone who thirsts,** come to the waters;
@@ -3193,7 +3193,7 @@ and my thoughts than your thoughts.
 
 ### 💌 The Epistle Reading: Ephesians 5:15-21
 
-🗣️ **The  Epistle Reading from St. Paul’s Letter to the Ephesians, chapter
+🗣️ **The Epistle Reading from St. Paul’s Letter to the Ephesians, chapter
 5.**
 
 15 **Look carefully** then how you walk,
@@ -3302,7 +3302,7 @@ In that place there will be weeping and gnashing of teeth.’
 
  ### 📜 Old Testament Reading: Genesis 1:1-2:3
 
-🗣️ **The  Old Testament Reading for the Twenty-first Sunday after Trinity
+🗣️ **The Old Testament Reading for the Twenty-first Sunday after Trinity
 is of Moses, from Genesis, chapters 1 and 2.**
 
 1 **In the beginning**,
@@ -3485,7 +3485,7 @@ rested from all his work that he had done in creation.
 
 ### 💌 The Epistle Reading: Ephesians 6:10-17
 
-🗣️ **The  Epistle Reading from St. Paul’s Letter to the Ephesians, chapter
+🗣️ **The Epistle Reading from St. Paul’s Letter to the Ephesians, chapter
 6.**
 
 10 **Finally,** be strong in the Lord and in the strength of his might.
@@ -3579,7 +3579,7 @@ when he had come from Judea to Galilee.
 
  ### 📜 Old Testament Reading: Micah 6:6-8
 
-🗣️ **The  Old Testament Reading for the Twenty-second Sunday after Trinity
+🗣️ **The Old Testament Reading for the Twenty-second Sunday after Trinity
 is from the Prophet Micah, chapter 6.**
 
 6 “**With what** shall I come before the Lord,
@@ -3610,7 +3610,7 @@ and to walk humbly with your God?
 
 ### 💌 The Epistle Reading: Philippians 1:3-11
 
-🗣️ **The  Epistle Reading from St. Paul’s Letter to the Philippians,
+🗣️ **The Epistle Reading from St. Paul’s Letter to the Philippians,
 chapter 1.**
 
 3 **I thank my God** in all my remembrance of you,
@@ -3737,7 +3737,7 @@ if you do not forgive your brother from your heart.”
 
  ### 📜 Old Testament Reading: Proverbs 8:11-22
 
-🗣️ **The  Old Testament Reading for the Twenty-third Sunday after Trinity
+🗣️ **The Old Testament Reading for the Twenty-third Sunday after Trinity
 is from Proverbs, chapter 8.**
 
 11 **For wisdom** is better than jewels,
@@ -3780,7 +3780,7 @@ the first of his acts of old.
 
 ### 💌 The Epistle Reading: Philippians 3:17-21
 
-🗣️ **The  Epistle Reading from St. Paul’s Letter to the Philippians,
+🗣️ **The Epistle Reading from St. Paul’s Letter to the Philippians,
 chapter 3.**
 
 17 **Brothers**, join in imitating me,
@@ -3866,7 +3866,7 @@ And they left him and went away.
 
  ### 📜 Old Testament Reading: Isaiah 51:9-16
 
-🗣️ **The  Old Testament Reading for the Twenty-fourth Sunday after Trinity
+🗣️ **The Old Testament Reading for the Twenty-fourth Sunday after Trinity
 is from the Prophet Isaiah, chapter 51.**
 
 9 **Awake, awake**, put on strength, O arm of the Lord;
@@ -3935,7 +3935,7 @@ and saying to Zion, ‘You are my people.’”
 
 ### 💌 The Epistle Reading: Colossians 1:9-14
 
-🗣️ **The  Epistle Reading from St. Paul’s Letter to the Colossians,
+🗣️ **The Epistle Reading from St. Paul’s Letter to the Colossians,
 chapter 1.**
 
 9 **And so**, from the day we heard,
@@ -4019,7 +4019,7 @@ he went in and took her by the hand, and the girl arose.
 
  ### 📜 Old Testament Reading: Exodus 32:1-20
 
-🗣️ **The  Old Testament Reading for the Twenty-fifth Sunday after Trinity
+🗣️ **The Old Testament Reading for the Twenty-fifth Sunday after Trinity
 is of Moses, from Exodus, chapter 32.**
 
 1 **When the people** saw that Moses delayed to come down from the
@@ -4137,7 +4137,7 @@ scattered it on the water and made the people of Israel drink it.
 
 ### 💌 The Epistle Reading: 1 Thessalonians 4:13-18
 
-🗣️ **The  Epistle Reading from St. Paul’s First Letter to the
+🗣️ **The Epistle Reading from St. Paul’s First Letter to the
 Thessalonians, chapter 4.**
 
 13 **But we do not want you to be uninformed**, brothers,
@@ -4232,7 +4232,7 @@ west, so will be the coming of the Son of Man.
 
  ### 📜 Old Testament Reading: Daniel 7:9-14
 
-🗣️ **The  Old Testament Reading for the Twenty-sixth Sunday after Trinity
+🗣️ **The Old Testament Reading for the Twenty-sixth Sunday after Trinity
 is from the Prophet Daniel, chapter 7.**
 
 9 “**As I looked**, thrones were placed, and the Ancient of Days took
@@ -4283,7 +4283,7 @@ and his kingdom one that shall not be destroyed.
 
 ### 💌 The Epistle Reading: 2 Peter 3:3-14
 
-🗣️ **The  Epistle Reading from St. Peter’s Second Letter, chapter 3.**
+🗣️ **The Epistle Reading from St. Peter’s Second Letter, chapter 3.**
 
 3 **knowing this** first of all,
 
@@ -4452,7 +4452,7 @@ but the righteous into eternal life.”
 
  ### 📜 Old Testament Reading: Isaiah 65:17-25
 
-🗣️ **The  Old Testament Reading for Christ the King Sunday is from the
+🗣️ **The Old Testament Reading for Christ the King Sunday is from the
 Prophet Isaiah, chapter 65.**
 
 17 “**For behold**, I create new heavens and a new earth,
@@ -4510,7 +4510,7 @@ They shall not hurt or destroy in all my holy mountain,” says the Lord.
 
 ### 💌 The Epistle Reading: 1 Thessalonians 5:1-11
 
-🗣️ **The  Epistle Reading from St. Paul’s First Letter to the
+🗣️ **The Epistle Reading from St. Paul’s First Letter to the
 Thessalonians, chapter 5.**
 
 1 **Now concerning the times** and the seasons, brothers,

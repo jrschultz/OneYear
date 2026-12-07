@@ -2,9 +2,9 @@
 
 ## November 1
 
-First Reading: Revelation 7:2–17
+### 📜 First Reading: Revelation 7:2–17
 
-R **The First Reading for All Saints’ Sunday is from the Revelation of
+🗣️ **The First Reading for All Saints’ Sunday is from the Revelation of
 St. John, chapter 7.**
 
 2 **Then I saw another angel** ascending from the rising of the sun,
@@ -53,7 +53,7 @@ standing before the throne and before the Lamb, clothed in white robes,
 with palm branches in their hands, 10 and crying out with a loud voice,
 “Salvation belongs to our God who sits on the throne, and to the Lamb!”
 
-➽
+ 
 
 11 And all the angels were standing around the throne
 
@@ -101,11 +101,11 @@ and he will guide them to springs of living water,
 
 and God will wipe away every tear from their eyes.”
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: 1 John 3:1-3
+### 💌 The Epistle Reading: 1 John 3:1-3
 
-R **The Epistle Reading from St. John’s First Letter, chapter 3.**
+🗣️ **The Epistle Reading from St. John’s First Letter, chapter 3.**
 
 1 **See what kind of love** the Father has given to us,
 
@@ -123,11 +123,11 @@ because we shall see him as he is.
 
 3 And everyone who thus hopes in him purifies himself as he is pure.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Matthew 5:1-12
+### ✝️ Holy Gospel: Matthew 5:1-12
 
-R **The Holy Gospel according to St. Matthew, chapter 5.**
+🗣️ **The Holy Gospel according to St. Matthew, chapter 5.**
 
 1 **Seeing the crowds**,
 
@@ -164,15 +164,15 @@ and utter all kinds of evil against you falsely on my account.
 12 Rejoice and be glad, for your reward is great in heaven, for so they
 persecuted the prophets who were before you.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # St. Andrew, Apostle
 
 ## November 30
 
-Old Testament Reading: Ezekiel 3:16–21
+### 📜 Old Testament Reading: Ezekiel 3:16–21
 
-R **The Old Testament Reading for the Commemoration of St. Andrew is
+🗣️ **The Old Testament Reading for the Commemoration of St. Andrew is
 from the Prophet Ezekiel, chapter 3.**
 
 16 **And at the end of seven days**, the word of the Lord came to me:
@@ -216,11 +216,11 @@ he shall surely live, because he took warning,
 
 and you will have delivered your soul.”
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: Romans 10:8b-18
+### 💌 The Epistle Reading: Romans 10:8b-18
 
-R **The Epistle Reading from St. Paul’s Letter to the Romans, chapter
+🗣️ **The Epistle Reading from St. Paul’s Letter to the Romans, chapter
 10.**
 
 8 “**The word is near you**,
@@ -279,11 +279,11 @@ for “Their voice has gone out to all the earth,
 
 and their words to the ends of the world.”
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-Holy Gospel: John 1:35-42a
+### ✝️ Holy Gospel: John 1:35-42a
 
-R **The Holy Gospel according to St. John, chapter 1.**
+🗣️ **The Holy Gospel according to St. John, chapter 1.**
 
 35 **The next day** again John was standing with two of his disciples,
 
@@ -325,15 +325,15 @@ Jesus looked at him and said,
 
 You shall be called Cephas” (which means Peter).
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 #  St. Thomas, Apostle
 
 ## December 21
 
-Old Testament Reading: Judges 6:36–40
+### 📜 Old Testament Reading: Judges 6:36–40
 
-R **The Old Testament Reading for the Commemoration of St. Thomas is
+🗣️ **The Old Testament Reading for the Commemoration of St. Thomas is
 from Judges, chapter 6.**
 
 36 **Then Gideon said to God**,
@@ -369,11 +369,11 @@ and on all the ground let there be dew.”
 40 And God did so that night; and it was dry on the fleece only, and on
 all the ground there was dew.
 
-**This is the **Word** of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: Ephesians 4:7, 11–16
+### 💌 The Epistle Reading: Ephesians 4:7, 11–16
 
-R **The Epistle Reading from St. Paul’s Letter to the Ephesians, chapter
+🗣️ **The Epistle Reading from St. Paul’s Letter to the Ephesians, chapter
 4.**
 
 7 **But grace** was given to each one of us
@@ -415,11 +415,11 @@ each part is working properly,
 
 makes the body grow so that it builds itself up in love.
 
-**This is the **Word** of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: John 20:24–29
+### ✝️ Holy Gospel: John 20:24–29
 
-R **The Holy Gospel according to St. John, chapter 20.**
+🗣️ **The Holy Gospel according to St. John, chapter 20.**
 
 24 **Now Thomas**, one of the twelve,
 
@@ -463,15 +463,15 @@ Do not disbelieve, but believe.”
 
 Blessed are those who have not seen and yet have believed.”
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The Nativity of Our Lord
 
 ## December 25
 
-Old Testament Reading: Exodus 40:17–21, 34–38
+### 📜 Old Testament Reading: Exodus 40:17–21, 34–38
 
-R **The Old Testament Reading for the Nativity of Our Lord is of Moses,
+🗣️ **The Old Testament Reading for the Nativity of Our Lord is of Moses,
 from Exodus, chapter 40.**
 
 17 **In the first** month
@@ -520,11 +520,11 @@ and fire was in it by night,
 
 in the sight of all the house of Israel throughout all their journeys.
 
-**This is the **Word** of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: Titus 3:4-7
+### 💌 The Epistle Reading: Titus 3:4-7
 
-R **The Epistle Reading from St. Paul’s Letter to St. Titus, chapter
+🗣️ **The Epistle Reading from St. Paul’s Letter to St. Titus, chapter
 3.**
 
 4 **But** when the goodness and loving kindness of God our Savior
@@ -542,11 +542,11 @@ by the washing of regeneration and renewal of the Holy Spirit,
 
 we might become heirs according to the hope of eternal life.
 
-**This is the **Word** of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: John 1:1-14
+### ✝️ Holy Gospel: John 1:1-14
 
-R **The Holy Gospel according to St. John, chapter 1.**
+🗣️ **The Holy Gospel according to St. John, chapter 1.**
 
 1 **In the beginning** was the Word,
 
@@ -600,15 +600,15 @@ nor of the will of man, but of God.
 glory, glory as of the only Son from the Father, full of grace and
 truth.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # St. Stephen, Deacon and Martyr
 
 ## December 26
 
-Old Testament Reading: 2 Chronicles 24:17–22
+### 📜 Old Testament Reading: 2 Chronicles 24:17–22
 
-R **The Old Testament Reading for the Commemoration of St. Stephen is
+🗣️ **The Old Testament Reading for the Commemoration of St. Stephen is
 from 2 Chronicles, chapter 24.**
 
 17 **Now after** the death of Jehoiada {*juh-HOY-uh-duh*}
@@ -648,11 +648,11 @@ And when he was dying, he said,
 
 “May the Lord see and avenge!”
 
-**This is the **Word** of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 The Second Reading: Acts 6:8—7:2a, 51–60
 
-R **The Second Reading from St. Luke’s History in Acts, chapters 6 and
+🗣️ **The Second Reading from St. Luke’s History in Acts, chapters 6 and
 7.**
 
 8 **And Stephen**,
@@ -703,7 +703,7 @@ like the face of an angel.
 The God of glory appeared to our father Abraham when he was in
 Mesopotamia, before he lived in Haran, **...**
 
-➽
+ 
 
 51 “You stiff-necked people,
 
@@ -752,11 +752,11 @@ named Saul.
 
 And when he had said this, he fell asleep.
 
-**This is the **Word** of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Matthew 23:34–39
+### ✝️ Holy Gospel: Matthew 23:34–39
 
-R **The Holy Gospel according to St. Matthew, chapter 23.**
+🗣️ **The Holy Gospel according to St. Matthew, chapter 23.**
 
 34 **Therefore** I send you prophets and wise men and scribes,
 
@@ -793,15 +793,15 @@ until you say,
 
 ‘Blessed is he who comes in the name of the Lord.’”
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # St. John, Apostle and Evangelist
 
 ## December 27
 
-First Reading: Revelation 1:1–6
+### 📜 First Reading: Revelation 1:1–6
 
-R **The First Reading for the Commemoration of St. John is from
+🗣️ **The First Reading for the Commemoration of St. John is from
 Revelation, chapter 1.**
 
 1 **The revelation of Jesus Christ**,
@@ -843,11 +843,11 @@ priests to his God and Father,
 
 to him be glory and dominion forever and ever. Amen.
 
-**This is the **Word** of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: 1 John 1:1—2:2
+### 💌 The Epistle Reading: 1 John 1:1—2:2
 
-R **The Epistle Reading from St. John’s First Letter, chapters 1 and
+🗣️ **The Epistle Reading from St. John’s First Letter, chapters 1 and
 2.**
 
 1 **That which was from the beginning**,
@@ -902,7 +902,7 @@ and to cleanse us from all unrighteousness.
 
 we make him a liar, and his word is not in us.
 
-➽
+ 
 
 2:1 My little children,
 
@@ -918,11 +918,11 @@ and not for ours only
 
 but also for the sins of the whole world.
 
-**This is the **Word** of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: John 21:20-25
+### ✝️ Holy Gospel: John 21:20-25
 
-R **The Holy Gospel according to St. John, chapter 21.**
+🗣️ **The Holy Gospel according to St. John, chapter 21.**
 
 20 **Peter turned** and saw the disciple whom Jesus loved following
 them,
@@ -965,15 +965,15 @@ I suppose that the world itself
 
 could not contain the books that would be written.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The Holy Innocents, Martyrs
 
 ## December 28
 
-Old Testament Reading: Jeremiah 31:15–17
+### 📜 Old Testament Reading: Jeremiah 31:15–17
 
-R **The Old Testament Reading for the Commemoration of the Holy
+🗣️ **The Old Testament Reading for the Commemoration of the Holy
 Innocents is from the Prophet Jeremiah, chapter 31.**
 
 15 **Thus says the Lord:**
@@ -1006,11 +1006,11 @@ declares the Lord,
 
 and your children shall come back to their own country.
 
-**This is the **Word** of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 The Second Reading: Revelation 14:1-5
 
-R **The Second Reading from the Revelation of St. John, chapter 14.**
+🗣️ **The Second Reading from the Revelation of St. John, chapter 14.**
 
 1 **Then I looked**,
 
@@ -1050,11 +1050,11 @@ as firstfruits for God and the Lamb,
 
 for they are blameless.
 
-**This is the **Word** of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Matthew 2:13–18
+### ✝️ Holy Gospel: Matthew 2:13–18
 
-R **The Holy Gospel according to St. Matthew, chapter 2.**
+🗣️ **The Holy Gospel according to St. Matthew, chapter 2.**
 
 13 **Now when they had departed**,
 
@@ -1097,15 +1097,15 @@ she refused to be comforted,
 
 because they are no more.”
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # New Year’s Eve
 
 ## December 31
 
-Old Testament Reading: Isaiah 30:15-17
+### 📜 Old Testament Reading: Isaiah 30:15-17
 
-R **The Old Testament Reading for New Year’s Eve is from the Prophet
+🗣️ **The Old Testament Reading for New Year’s Eve is from the Prophet
 Isaiah, chapter 30.**
 
 15 **For thus said the Lord God**, the Holy One of Israel,
@@ -1136,11 +1136,11 @@ like a flagstaff on the top of a mountain,
 
 like a signal on a hill.
 
-**This is the **Word** of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: Romans 8:31-39
+### 💌 The Epistle Reading: Romans 8:31-39
 
-R **The Epistle Reading from St. Paul’s Letter to the Romans, chapter
+🗣️ **The Epistle Reading from St. Paul’s Letter to the Romans, chapter
 8.**
 
 31 **What then shall we say** to these things?
@@ -1185,11 +1185,11 @@ will be able to separate us from the love of God
 
 in Christ Jesus our Lord.
 
-**This is the **Word** of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Luke 12:35-40
+### ✝️ Holy Gospel: Luke 12:35-40
 
-R **The Holy Gospel according to St. Luke, chapter 12.**
+🗣️ **The Holy Gospel according to St. Luke, chapter 12.**
 
 35 “**Stay dressed for action** and keep your lamps burning, 36
 
@@ -1223,15 +1223,15 @@ he would not have left his house to be broken into.
 
 for the Son of Man is coming at an hour you do not expect.”
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # Circumcision and Name of Jesus
 
 ## January 1
 
-Old Testament Reading: Numbers 6:22-27
+### 📜 Old Testament Reading: Numbers 6:22-27
 
-R **The Old Testament Reading for the Commemoration of our Lord’s
+🗣️ **The Old Testament Reading for the Commemoration of our Lord’s
 Circumcision and Naming is of Moses, from Numbers, chapter 6.**
 
 22 **The Lord spoke to Moses**, saying,
@@ -1250,11 +1250,11 @@ Thus you shall bless the people of Israel: you shall say to them,
 
 and I will bless them.”
 
-**This is the **Word** of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: Galatians 3:23–29
+### 💌 The Epistle Reading: Galatians 3:23–29
 
-R **The Epistle Reading from St. Paul’s Letter to the Galatians, chapter
+🗣️ **The Epistle Reading from St. Paul’s Letter to the Galatians, chapter
 3.**
 
 23 **Now before faith came**,
@@ -1289,11 +1289,11 @@ then you are Abraham's offspring,
 
 heirs according to promise.
 
-**This is the **Word** of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Luke 2:21
+### ✝️ Holy Gospel: Luke 2:21
 
-R **The Holy Gospel according to St. Luke, chapter 2.**
+🗣️ **The Holy Gospel according to St. Luke, chapter 2.**
 
 21 And at the end of eight days,
 
@@ -1305,15 +1305,15 @@ the name given by the angel
 
 before he was conceived in the womb.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The Epiphany of Our Lord
 
 ## January 6
 
-Old Testament Reading: Isaiah 60:1–6
+### 📜 Old Testament Reading: Isaiah 60:1–6
 
-R **The Old Testament Reading for the Epiphany of Our Lord is from the
+🗣️ **The Old Testament Reading for the Epiphany of Our Lord is from the
 Prophet Isaiah, chapter 60.**
 
 1 **Arise, shine,**
@@ -1360,11 +1360,11 @@ They shall bring gold and frankincense,
 
 and shall bring good news, the praises of the Lord.
 
-**This is the **Word** of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: Ephesians 3:1-12
+### 💌 The Epistle Reading: Ephesians 3:1-12
 
-R **The Epistle Reading from St. Paul’s Letter to the Ephesians, chapter
+🗣️ **The Epistle Reading from St. Paul’s Letter to the Ephesians, chapter
 3.**
 
 1 **For this reason**
@@ -1415,11 +1415,11 @@ to the rulers and authorities in the heavenly places.
 Christ Jesus our Lord, 12 in whom we have boldness and access with
 confidence through our faith in him.
 
-**This is the **Word** of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Matthew 2:1-12
+### ✝️ Holy Gospel: Matthew 2:1-12
 
-R **The Holy Gospel according to St. Matthew, chapter 2.**
+🗣️ **The Holy Gospel according to St. Matthew, chapter 2.**
 
 1 **Now after** Jesus was born in Bethlehem of Judea
 
@@ -1467,7 +1467,7 @@ until it came to rest over the place where the child was.
 
 10 When they saw the star, they rejoiced exceedingly with great joy.
 
-➽
+ 
 
 11 And going into the house,
 
@@ -1483,15 +1483,15 @@ gold and frankincense and myrrh.
 
 they departed to their own country by another way.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The Confession of St. Peter
 
 ## January 18
 
-****The First Reading: Acts 4:8-13****
+****The ### 📜 First Reading: Acts 4:8-13****
 
-R **The First Reading for the Confession of St. Peter is from Acts,
+🗣️ **The First Reading for the Confession of St. Peter is from Acts,
 chapter 4.**
 
 8 **Then Peter**, filled with the Holy Spirit, said to them,
@@ -1527,11 +1527,11 @@ they were astonished.
 
 And they recognized that they had been with Jesus.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: 2 Peter 1:1-15
+### 💌 The Epistle Reading: 2 Peter 1:1-15
 
-R **The Epistle Reading from St. Peter’s Second Letter, chapter 1.**
+🗣️ **The Epistle Reading from St. Peter’s Second Letter, chapter 1.**
 
 1 **Simon Peter**, a servant and apostle of Jesus Christ,
 
@@ -1592,7 +1592,7 @@ for if you practice these qualities you will never fall.
 an entrance into the eternal kingdom of our Lord and Savior Jesus
 Christ.
 
-➽
+ 
 
 12 Therefore I intend always to remind you of these qualities,
 
@@ -1610,11 +1610,11 @@ as our Lord Jesus Christ made clear to me.
 
 you may be able at any time to recall these things.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Mark 8:27-35
+### ✝️ Holy Gospel: Mark 8:27-35
 
-R **The Holy Gospel according to St. Mark, chapter 8.**
+🗣️ **The Holy Gospel according to St. Mark, chapter 8.**
 
 27 **And Jesus** went on with his disciples to the villages of Caesarea
 Philippi. And on the way he asked his disciples,
@@ -1660,15 +1660,15 @@ but on the things of man.”
 cross and follow me. 35 For whoever would save his life will lose it,
 but whoever loses his life for my sake and the gospel's will save it.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # St. Timothy, Pastor and Confessor
 
 ## January 24
 
-First Reading: Acts 16:1-5
+### 📜 First Reading: Acts 16:1-5
 
-R **The First Reading for the Commemoration of St. Timothy is from Acts,
+🗣️ **The First Reading for the Commemoration of St. Timothy is from Acts,
 chapter 16.**
 
 ****16 Paul came also to Derbe and to Lystra.****
@@ -1700,11 +1700,11 @@ in Jerusalem.
 
 ****and they increased in numbers daily.****
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: 1 Timothy 6:11-16
+### 💌 The Epistle Reading: 1 Timothy 6:11-16
 
-R **The Epistle Reading from St. Paul’s Letter to St. Timothy, chapter
+🗣️ **The Epistle Reading from St. Paul’s Letter to St. Timothy, chapter
 6.**
 
 11 **But as for you**, O man of God, flee these things.
@@ -1747,11 +1747,11 @@ whom no one has ever seen or can see.
 
 To him be honor and eternal dominion. Amen.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Matthew 24:42-47
+### ✝️ Holy Gospel: Matthew 24:42-47
 
-R **The Holy Gospel according to St. Matthew, chapter 24.**
+🗣️ **The Holy Gospel according to St. Matthew, chapter 24.**
 
 42 **Therefore, stay awake**,
 
@@ -1783,15 +1783,15 @@ whom his master will find so doing when he comes.
 
 47 Truly, I say to you, he will set him over all his possessions.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The Conversion of St. Paul
 
 ## January 25
 
-First Reading: Acts 9:1–22
+### 📜 First Reading: Acts 9:1–22
 
-R **The First Reading for the Conversion of St. Paul is from Acts,
+🗣️ **The First Reading for the Conversion of St. Paul is from Acts,
 chapter 9.**
 
 9 **But Saul**, still breathing threats and murder against the disciples
@@ -1849,7 +1849,7 @@ a man named Ananias come in and lay his hands on him
 
 so that he might regain his sight.”
 
-➽
+ 
 
 13 But Ananias answered,
 
@@ -1905,11 +1905,11 @@ and confounded the Jews who lived in Damascus
 
 by proving that Jesus was the Christ.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: Galatians 1:11-24
+### 💌 The Epistle Reading: Galatians 1:11-24
 
-R **The Epistle Reading from St. Paul’s Letter to the Galatians, chapter
+🗣️ **The Epistle Reading from St. Paul’s Letter to the Galatians, chapter
 1.**
 
 11 **For I would have you know**, brothers,
@@ -1956,11 +1956,11 @@ that are in Christ. 23 They only were hearing it said,
 “He who used to persecute us is now preaching the faith he once tried to
 destroy.” 24 And they glorified God because of me.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Matthew 19:27-30
+### ✝️ Holy Gospel: Matthew 19:27-30
 
-R **The Holy Gospel according to St. Matthew, chapter 19.**
+🗣️ **The Holy Gospel according to St. Matthew, chapter 19.**
 
 27 **Then Peter said** in reply,
 
@@ -1988,15 +1988,15 @@ will receive a hundredfold and will inherit eternal life.
 
 30 But many who are first will be last, and the last first.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # St. Titus, Pastor and Confessor
 
 ## January 26
 
-First Reading: Acts 20:28-35
+### 📜 First Reading: Acts 20:28-35
 
-R **The First Reading for the Commemoration of St. Titus is from Acts,
+🗣️ **The First Reading for the Commemoration of St. Titus is from Acts,
 chapter 20.**
 
 28 **Pay careful attention** to yourselves and to all the flock,
@@ -2039,11 +2039,11 @@ himself said,
 
 It is more blessed to give than to receive.’”
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: Titus 1:1-9
+### 💌 The Epistle Reading: Titus 1:1-9
 
-R **The Epistle Reading from St. Paul’s Letter to the St. Titus, chapter
+🗣️ **The Epistle Reading from St. Paul’s Letter to the St. Titus, chapter
 1.**
 
 1 **Paul, a servant of God** and an apostle of Jesus Christ,
@@ -2095,11 +2095,11 @@ upright, holy, and disciplined.
 able to give instruction in sound doctrine and also to rebuke those who
 contradict it.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Luke 10:1-9
+### ✝️ Holy Gospel: Luke 10:1-9
 
-R **The Holy Gospel according to St. Luke, chapter 10.**
+🗣️ **The Holy Gospel according to St. Luke, chapter 10.**
 
 10 **After this** the Lord appointed seventy-two others
 
@@ -2147,15 +2147,15 @@ eat what is set before you.
 
 ‘The kingdom of God has come near to you.’
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The Purification of Mary & the Presentation of Our Lord
 
 ## February 2
 
-Old Testament Reading: 1 Samuel 1:21-28
+### 📜 Old Testament Reading: 1 Samuel 1:21-28
 
-R **The Old Testament Reading for The Purification of Mary and the
+🗣️ **The Old Testament Reading for The Purification of Mary and the
 Presentation of Our Lord is from 1 Samuel, chapter 1.**
 
 21 **The man Elkanah** and all his house went up to offer to the Lord
@@ -2195,11 +2195,11 @@ As long as he lives, he is lent to the Lord.”
 
 And he worshiped the Lord there.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: Hebrews 2:14-18
+### 💌 The Epistle Reading: Hebrews 2:14-18
 
-R **The Epistle Reading from Hebrews, chapter 2.**
+🗣️ **The Epistle Reading from Hebrews, chapter 2.**
 
 14 **Since therefore** the children share in flesh and blood,
 
@@ -2225,11 +2225,11 @@ service of God, to make propitiation for the sins of the people.
 
 he is able to help those who are being tempted.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Luke 2:22-40
+### ✝️ Holy Gospel: Luke 2:22-40
 
-R **The Holy Gospel according to St. Luke, chapter 2.**
+🗣️ **The Holy Gospel according to St. Luke, chapter 2.**
 
 22 **And when the time came** for their purification according to the
 Law of Moses,
@@ -2296,7 +2296,7 @@ She was advanced in years, having lived with her husband seven years
 from when she was a virgin, 37 and then as a widow until she was
 eighty-four.
 
-➽
+ 
 
 She did not depart from the temple,
 
@@ -2317,15 +2317,15 @@ they returned into Galilee, to their own town of Nazareth.
 
 And the favor of God was upon him.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # St. Matthias, Apostle
 
 ## February 24
 
-Old Testament Reading: Isaiah 66:1–2
+### 📜 Old Testament Reading: Isaiah 66:1–2
 
-R **The Old Testament Reading for the Commemoration of St. Matthias is
+🗣️ **The Old Testament Reading for the Commemoration of St. Matthias is
 from Isaiah, chapter 66.**
 
 1 **Thus says the Lord**:
@@ -2346,11 +2346,11 @@ he who is humble and contrite in spirit
 
 and trembles at my word.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
 The Second Reading: Acts 1:15-26
 
-R **The Second Reading is from Acts, chapter 1.**
+🗣️ **The Second Reading is from Acts, chapter 1.**
 
 15 **In those days** Peter stood up among the brothers
 
@@ -2405,11 +2405,11 @@ which Judas turned aside to go to his own place.” 26 And they cast lots
 for them, and the lot fell on Matthias, and he was numbered with the
 eleven apostles.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Matthew 11:25-30
+### ✝️ Holy Gospel: Matthew 11:25-30
 
-R **The Holy Gospel according to St. Matthew, chapter 11.**
+🗣️ **The Holy Gospel according to St. Matthew, chapter 11.**
 
 25 At that time Jesus declared,
 
@@ -2440,15 +2440,15 @@ and I will give you rest.
 for I am gentle and lowly in heart, and you will find rest for your
 souls. 30 For my yoke is easy, and my burden is light.”
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # St. Joseph, Guardian of Jesus
 
 ## March 19
 
-Old Testament Reading: 2 Samuel 7:4–16
+### 📜 Old Testament Reading: 2 Samuel 7:4–16
 
-R **The Old Testament Reading for the Commemoration of St. Joseph is
+🗣️ **The Old Testament Reading for the Commemoration of St. Joseph is
 from 2 Samuel, chapter 7.**
 
 4 **But that same nigh**t the word of the Lord came to Nathan,
@@ -2505,7 +2505,7 @@ and I will establish his kingdom.
 
 and I will establish the throne of his kingdom forever.
 
-➽
+ 
 
 14 I will be to him a father,
 
@@ -2525,11 +2525,11 @@ as I took it from Saul, whom I put away from before you.
 
 Your throne shall be established forever.’”
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: Romans 4:13-18
+### 💌 The Epistle Reading: Romans 4:13-18
 
-R **The Epistle Reading from St. Paul’s Letter to the Romans, chapter
+🗣️ **The Epistle Reading from St. Paul’s Letter to the Romans, chapter
 4.**
 
 13 **For the promise to Abraham** and his offspring
@@ -2569,11 +2569,11 @@ the things that do not exist.
 18 In hope he believed against hope, that he should become the father of
 many nations, as he had been told, “So shall your offspring be.”
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Matthew 2:13-15
+### ✝️ Holy Gospel: Matthew 2:13-15
 
-R **The Holy Gospel according to St. Matthew, chapter 2.**
+🗣️ **The Holy Gospel according to St. Matthew, chapter 2.**
 
 13 **Now when they had departed**, behold,
 
@@ -2595,15 +2595,15 @@ This was to fulfill what the Lord had spoken by the prophet,
 
 “Out of Egypt I called my son.”
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The Annunciation of Our Lord
 
 ## March 25
 
-Old Testament Reading: Isaiah 7:10-14
+### 📜 Old Testament Reading: Isaiah 7:10-14
 
-R **The Old Testament Reading for the Annunciation of our Lord is from
+🗣️ **The Old Testament Reading for the Annunciation of our Lord is from
 the Prophet Isaiah, chapter 7.**
 
 10 **Again the Lord spoke to Ahaz**:
@@ -2629,11 +2629,11 @@ the virgin shall conceive and bear a son,
 
 and shall call his name Immanuel.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: Hebrews 10:4-10
+### 💌 The Epistle Reading: Hebrews 10:4-10
 
-R **The Epistle Reading from Hebrews, chapter 10.**
+🗣️ **The Epistle Reading from Hebrews, chapter 10.**
 
 4 For it is impossible for the blood of bulls and goats to take away
 sins.
@@ -2670,11 +2670,11 @@ He does away with the first in order to establish the second.
 
 through the offering of the body of Jesus Christ once for all.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Luke 1:26-38
+### ✝️ Holy Gospel: Luke 1:26-38
 
-R **The Holy Gospel according to St. Luke, chapter 1.**
+🗣️ **The Holy Gospel according to St. Luke, chapter 1.**
 
 26 **In the sixth month** the angel Gabriel
 
@@ -2725,15 +2725,15 @@ For nothing will be impossible with God.”
 38 And Mary said, “Behold, I am the servant of the Lord; let it be to me
 according to your word.” And the angel departed from her.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # St. Mark, Evangelist
 
 ## April 25
 
-Old Testament Reading: Isaiah 52:7-10
+### 📜 Old Testament Reading: Isaiah 52:7-10
 
-R **The Old Testament Reading for the Commemoration of St. Mark is from
+🗣️ **The Old Testament Reading for the Commemoration of St. Mark is from
 the Prophet Isaiah, chapter 52.**
 
 7 **How beautiful** upon the mountains
@@ -2758,11 +2758,11 @@ for the Lord has comforted his people; he has redeemed Jerusalem.
 
 and all the ends of the earth shall see the salvation of our God.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: 2 Timothy 4:5-18
+### 💌 The Epistle Reading: 2 Timothy 4:5-18
 
-R **The Epistle Reading from St. Paul’s Second Letter to St. Timothy,
+🗣️ **The Epistle Reading from St. Paul’s Second Letter to St. Timothy,
 chapter 4.**
 
 5 **But as for you**, always be sober-minded,
@@ -2813,11 +2813,11 @@ I was rescued from the lion's mouth. 18 The Lord will rescue me from
 every evil deed and bring me safely into his heavenly kingdom. To him be
 the glory forever and ever. Amen.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Mark 16:14-20
+### ✝️ Holy Gospel: Mark 16:14-20
 
-R **The Holy Gospel according to St. Mark, chapter 16.**
+🗣️ **The Holy Gospel according to St. Mark, chapter 16.**
 
 14 **Afterward** he appeared to the eleven themselves
 
@@ -2857,15 +2857,15 @@ while the Lord worked with them
 
 and confirmed the message by accompanying signs.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # St. Philip and St. James, Apostles
 
 ## May 1
 
-Old Testament Reading: Isaiah 30:18-21
+### 📜 Old Testament Reading: Isaiah 30:18-21
 
-R **The Old Testament Reading for the Commemoration of St. Philip and
+🗣️ **The Old Testament Reading for the Commemoration of St. Philip and
 St. James is from the Prophet Isaiah, chapter 30.**
 
 18 **Therefore the Lord waits** to be gracious to you,
@@ -2897,11 +2897,11 @@ but your eyes shall see your Teacher.
 
 when you turn to the right or when you turn to the left.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: Ephesians 2:19-22
+### 💌 The Epistle Reading: Ephesians 2:19-22
 
-R **The Epistle Reading from St. Paul’s Letter to the Ephesians, chapter
+🗣️ **The Epistle Reading from St. Paul’s Letter to the Ephesians, chapter
 2.**
 
 19 **So then** you are no longer strangers and aliens,
@@ -2922,11 +2922,11 @@ grows into a holy temple in the Lord.
 
 into a dwelling place for God by the Spirit.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-Holy Gospel: John 14:1-14
+### ✝️ Holy Gospel: John 14:1-14
 
-R **The Holy Gospel according to St. John, chapter 14.**
+🗣️ **The Holy Gospel according to St. John, chapter 14.**
 
 1 “**Let not your hearts be troubled**. Believe in God; believe also in
 me.
@@ -2979,15 +2979,15 @@ Father. 13 Whatever you ask in my name, this I will do, that the Father
 may be glorified in the Son. 14 If you ask me anything in my name, I
 will do it.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # St. Barnabas, Apostle
 
 ## June 11
 
-Old Testament Reading: Isaiah 42:5-12
+### 📜 Old Testament Reading: Isaiah 42:5-12
 
-R **The Old Testament Reading for the Commemoration of St. Barnabas is
+🗣️ **The Old Testament Reading for the Commemoration of St. Barnabas is
 from the Prophet Isaiah, chapter 42.**
 
 5 **Thus says God, the Lord**,
@@ -3036,11 +3036,11 @@ let them shout from the top of the mountains.
 12 Let them give glory to the Lord, and declare his praise in the
 coastlands.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
 The Second Reading: Acts 11:19-30, 13:1-3
 
-R **The Second Reading from Acts, chapters 11 and 13.**
+🗣️ **The Second Reading from Acts, chapters 11 and 13.**
 
 19 **Now those** who were scattered
 
@@ -3095,7 +3095,7 @@ living in Judea. 30 And they did so,
 
 sending it to the elders by the hand of Barnabas and Saul. **...**
 
-➽
+ 
 
 13:1 Now there were in the church at Antioch
 
@@ -3119,11 +3119,11 @@ them.”
 3 Then after fasting and praying they laid their hands on them and sent
 them off.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Mark 6:7-13
+### ✝️ Holy Gospel: Mark 6:7-13
 
-R **The Holy Gospel according to St. Mark, chapter 6.**
+🗣️ **The Holy Gospel according to St. Mark, chapter 6.**
 
 7 **And he called the twelve** and began to send them out two by two,
 
@@ -3150,15 +3150,15 @@ as a testimony against them.”
 
 and anointed with oil many who were sick and healed them.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The Nativity of St. John the Baptist
 
 ## June 24
 
-Old Testament Reading: Isaiah 40:1-5
+### 📜 Old Testament Reading: Isaiah 40:1-5
 
-R **The Old Testament Reading for the Commemoration of the Nativity of
+🗣️ **The Old Testament Reading for the Commemoration of the Nativity of
 St. John the Baptist is from the Prophet Isaiah, chapter 40.**
 
 1 **Comfort, comfort my people**, says your God.
@@ -3189,11 +3189,11 @@ and all flesh shall see it together,
 
 for the mouth of the Lord has spoken.”
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
 The Second Reading: Acts 13:13-26
 
-R **The Second Reading from Acts, chapter 13.**
+🗣️ **The Second Reading from Acts, chapter 13.**
 
 13 **Now Paul and his companions** set sail from Paphos
 
@@ -3257,11 +3257,11 @@ is coming, the sandals of whose feet I am not worthy to untie.’
 26 “Brothers, sons of the family of Abraham, and those among you who
 fear God, to us has been sent the message of this salvation.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Luke 1:57-80
+### ✝️ Holy Gospel: Luke 1:57-80
 
-R **The Holy Gospel according to St. Luke, chapter 1.**
+🗣️ **The Holy Gospel according to St. Luke, chapter 1.**
 
 57 **Now the time came for Elizabeth to give birth**, and she bore a
 son.
@@ -3314,7 +3314,7 @@ covenant,
 might serve him without fear, 75in holiness and righteousness before him
 all our days.
 
-➽
+ 
 
 76 And you, child, will be called the prophet of the Most High;
 
@@ -3337,15 +3337,15 @@ to guide our feet into the way of peace.”
 and he was in the wilderness until the day of his public appearance to
 Israel.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # St. Peter and St. Paul, Apostles
 
 ## June 29
 
-The First Reading: Acts 15:1-12
+The ### 📜 First Reading: Acts 15:1-12
 
-R **The First Reading for the Commemoration of St. Peter and St. Paul is
+🗣️ **The First Reading for the Commemoration of St. Peter and St. Paul is
 from Acts, chapter 15.**
 
 1 **But some men** came down from Judea and were teaching the brothers,
@@ -3395,11 +3395,11 @@ of the Lord Jesus, just as they will.”
 Paul as they related what signs and wonders God had done through them
 among the Gentiles.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: Galatians 2:1-10
+### 💌 The Epistle Reading: Galatians 2:1-10
 
-R **The Epistle Reading from St. Paul’s Letter to the Galatians, chapter
+🗣️ **The Epistle Reading from St. Paul’s Letter to the Galatians, chapter
 2.**
 
 1 **Then after fourteen years** I went up again to Jerusalem with
@@ -3447,11 +3447,11 @@ that we should go to the Gentiles and they to the circumcised.
 10 Only, they asked us to remember the poor, the very thing I was eager
 to do.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Matthew 16:13-19
+### ✝️ Holy Gospel: Matthew 16:13-19
 
-R **The Holy Gospel according to St. Matthew, chapter 16.**
+🗣️ **The Holy Gospel according to St. Matthew, chapter 16.**
 
 13 **Now when Jesus came** into the district of Caesarea Philippi,
 
@@ -3489,15 +3489,15 @@ church, and the gates of hell shall not prevail against it.
 and whatever you bind on earth shall be bound in heaven, and whatever
 you loose on earth shall be loosed in heaven.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The Visitation
 
 ## July 2
 
-Old Testament Reading: Isaiah 11:1–5
+### 📜 Old Testament Reading: Isaiah 11:1–5
 
-R **The Old Testament Reading for the Visitation is from Isaiah, chapter
+🗣️ **The Old Testament Reading for the Visitation is from Isaiah, chapter
 11.**
 
 1 **There shall come forth a shoot** from the stump of Jesse,
@@ -3530,11 +3530,11 @@ and with the breath of his lips he shall kill the wicked.
 
 and faithfulness the belt of his loins.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: Romans 12:9-16
+### 💌 The Epistle Reading: Romans 12:9-16
 
-R **The Epistle Reading from St. Paul’s Letter to the Romans, chapter
+🗣️ **The Epistle Reading from St. Paul’s Letter to the Romans, chapter
 12.**
 
 9 **Let love be genuine**.
@@ -3567,11 +3567,11 @@ Do not be haughty, but associate with the lowly.
 
 Never be wise in your own sight.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Luke 1:39-45
+### ✝️ Holy Gospel: Luke 1:39-45
 
-R **The Holy Gospel according to St. Luke, chapter 1.**
+🗣️ **The Holy Gospel according to St. Luke, chapter 1.**
 
 39 **In those days** Mary arose and went with haste into the hill
 country,
@@ -3604,15 +3604,15 @@ the baby in my womb leaped for joy.
 that there would be a fulfillment of what was spoken to her from the
 Lord.”
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # St. Mary Magdalene
 
 ## July 22
 
-Old Testament Reading: Proverbs 31:10-31
+### 📜 Old Testament Reading: Proverbs 31:10-31
 
-R **The Old Testament Reading for the Commemoration of St. Mary
+🗣️ **The Old Testament Reading for the Commemoration of St. Mary
 Magdalene is from Proverbs, chapter 31.**
 
 10 An excellent wife who can find? She is far more precious than jewels.
@@ -3678,11 +3678,11 @@ but a woman who fears the Lord is to be praised.
 31 Give her of the fruit of her hands, and let her works praise her in
 the gates.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
 The Second Reading: Acts 13:26-31
 
-R **The Second Reading from Acts, chapter 13.**
+🗣️ **The Second Reading from Acts, chapter 13.**
 
 26 “**Brothers**, sons of the family of Abraham,
 
@@ -3718,11 +3718,11 @@ from Galilee to Jerusalem,
 
 who are now his witnesses to the people.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-Holy Gospel: John 20:1-2
+### ✝️ Holy Gospel: John 20:1-2
 
-R **The Holy Gospel according to St. John, chapter 20.**
+🗣️ **The Holy Gospel according to St. John, chapter 20.**
 
 1 **Now on the first day of the week**
 
@@ -3740,15 +3740,15 @@ the one whom Jesus loved, and said to them,
 
 and we do not know where they have laid him.”
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # St. James the Elder, Apostle
 
 ## July 25
 
-First Reading: Acts 11:27-12:5
+### 📜 First Reading: Acts 11:27-12:5
 
-R **The First Reading for the Commemoration of St. James the Elder is
+🗣️ **The First Reading for the Commemoration of St. James the Elder is
 from Acts, chapters 11 and 12.**
 
 27 **Now in these days** prophets came down from Jerusalem to Antioch.
@@ -3793,11 +3793,11 @@ intending after the Passover to bring him out to the people.
 
 but earnest prayer for him was made to God by the church.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: Romans 8:28-39
+### 💌 The Epistle Reading: Romans 8:28-39
 
-R **The Epistle Reading from St. Paul’s Letter to the Romans, chapter
+🗣️ **The Epistle Reading from St. Paul’s Letter to the Romans, chapter
 8.**
 
 28 **And we know** that for those who love God
@@ -3840,11 +3840,11 @@ things present nor things to come, nor powers, 39 nor height nor depth,
 nor anything else in all creation, will be able to separate us from the
 love of God in Christ Jesus our Lord.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Mark 10:35-45
+### ✝️ Holy Gospel: Mark 10:35-45
 
-R **The Holy Gospel according to St. Mark, chapter 10.**
+🗣️ **The Holy Gospel according to St. Mark, chapter 10.**
 
 35 **And James and John**, the sons of Zebedee,
 
@@ -3894,15 +3894,15 @@ But whoever would be great among you must be your servant,
 
 and to give his life as a ransom for many.”
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # St. Mary, Mother of Our Lord
 
 ## August 15
 
-Old Testament Reading: Isaiah 61:7–11
+### 📜 Old Testament Reading: Isaiah 61:7–11
 
-R **The Old Testament Reading for the Commemoration of St. Mary the
+🗣️ **The Old Testament Reading for the Commemoration of St. Mary the
 Mother of our Lord is from the Prophet Isaiah, chapter 61.**
 
 7 **Instead of your shame** there shall be a double portion;
@@ -3947,11 +3947,11 @@ so the Lord God will cause righteousness and praise
 
 to sprout up before all the nations.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: Galatians 4:4-7
+### 💌 The Epistle Reading: Galatians 4:4-7
 
-R **The Epistle Reading from St. Paul’s Letter to the Galatians, chapter
+🗣️ **The Epistle Reading from St. Paul’s Letter to the Galatians, chapter
 4.**
 
 4 **But when the fullness of time** had come,
@@ -3972,11 +3972,11 @@ crying, “Abba! Father!”
 
 and if a son, then an heir through God.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Luke 1:46-55
+### ✝️ Holy Gospel: Luke 1:46-55
 
-R **The Holy Gospel according to St. Luke, chapter 1.**
+🗣️ **The Holy Gospel according to St. Luke, chapter 1.**
 
 46 **And Mary said**,
 
@@ -4016,15 +4016,15 @@ in remembrance of his mercy,
 
 to Abraham and to his offspring forever.”
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # St. Bartholomew, Apostle
 
 ## August 24
 
-Old Testament Reading: Proverbs 3:1–8
+### 📜 Old Testament Reading: Proverbs 3:1–8
 
-R **The Old Testament Reading for the Commemoration of St. Bartholomew
+🗣️ **The Old Testament Reading for the Commemoration of St. Bartholomew
 is from the Prophet Proverbs, chapter 3.**
 
 1 **My son, do not forget my teaching**,
@@ -4061,11 +4061,11 @@ fear the Lord, and turn away from evil.
 
 and refreshment to your bones.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: 2 Corinthians 4:7-10
+### 💌 The Epistle Reading: 2 Corinthians 4:7-10
 
-R **The Epistle Reading from St. Paul’s Second Letter to the
+🗣️ **The Epistle Reading from St. Paul’s Second Letter to the
 Corinthians, chapter 4.**
 
 7 **But we have this treasure** in jars of clay,
@@ -4084,11 +4084,11 @@ struck down, but not destroyed;
 
 so that the life of Jesus also may be manifested in our bodies.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-Holy Gospel: John 1:43-51
+### ✝️ Holy Gospel: John 1:43-51
 
-R **The Holy Gospel according to St. John, chapter 1.**
+🗣️ **The Holy Gospel according to St. John, chapter 1.**
 
 43 **The next day** Jesus decided to go to Galilee.
 
@@ -4138,15 +4138,15 @@ You will see greater things than these.”
 “Truly, truly, I say to you, you will see heaven opened, and the angels
 of God ascending and descending on the Son of Man.”
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The Martyrdom of St. John the Baptist
 
 ## August 29
 
-First Reading: Revelation 6:9–11
+### 📜 First Reading: Revelation 6:9–11
 
-R **The First Reading for the Commemoration of the Martyrdom of St. John
+🗣️ **The First Reading for the Commemoration of the Martyrdom of St. John
 the Baptist is from the Revelation of St. John, chapter 6.**
 
 9 **When he opened the fifth seal**,
@@ -4172,11 +4172,11 @@ and their brothers should be complete,
 
 who were to be killed as they themselves had been.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: Romans 6:1-5
+### 💌 The Epistle Reading: Romans 6:1-5
 
-R **The Epistle Reading from St. Paul’s Letter to the Romans, chapter
+🗣️ **The Epistle Reading from St. Paul’s Letter to the Romans, chapter
 6.**
 
 1 **What shall we say then?**
@@ -4205,11 +4205,11 @@ by the glory of the Father, we too might walk in newness of life.
 
 we shall certainly be united with him in a resurrection like his.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Mark 6:14-29
+### ✝️ Holy Gospel: Mark 6:14-29
 
-R **The Holy Gospel according to St. Mark, chapter 6.**
+🗣️ **The Holy Gospel according to St. Mark, chapter 6.**
 
 14 **King Herod heard of it**, for Jesus' name had become known.
 
@@ -4266,7 +4266,7 @@ she pleased Herod and his guests. And the king said to the girl,
 “I want you to give me at once the head of John the Baptist on a
 platter.”
 
-➽
+ 
 
 26 And the king was exceedingly sorry,
 
@@ -4283,15 +4283,15 @@ and the girl gave it to her mother.
 29 When his disciples heard of it, they came and took his body and laid
 it in a tomb.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # Holy Cross Day
 
 ## September 14
 
-Old Testament Reading: Numbers 21:4-9
+### 📜 Old Testament Reading: Numbers 21:4-9
 
-R **The Old Testament Reading for the Commemoration of Holy Cross Day is
+🗣️ **The Old Testament Reading for the Commemoration of Holy Cross Day is
 of Moses, from the Numbers, chapter 21.**
 
 4 **From Mount Hor** they set out by the way to the Red Sea,
@@ -4332,11 +4332,11 @@ and everyone who is bitten, when he sees it, shall live.”
 And if a serpent bit anyone, he would look at the bronze serpent and
 live.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: 1 Corinthians 1:18-25
+### 💌 The Epistle Reading: 1 Corinthians 1:18-25
 
-R **The Epistle Reading from St. Paul’s First Letter to the Corinthians,
+🗣️ **The Epistle Reading from St. Paul’s First Letter to the Corinthians,
 chapter 1.**
 
 18 **For the word of the cross is folly** to those who are perishing,
@@ -4377,11 +4377,11 @@ Christ the power of God and the wisdom of God.
 
 and the weakness of God is stronger than men.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-Holy Gospel: John 12:20-33
+### ✝️ Holy Gospel: John 12:20-33
 
-R **The Holy Gospel according to St. John, chapter 12.**
+🗣️ **The Holy Gospel according to St. John, chapter 12.**
 
 20 **Now among those** who went up to worship at the feast
 
@@ -4428,7 +4428,7 @@ Others said,
 
 “An angel has spoken to him.”
 
-➽
+ 
 
 30 Jesus answered,
 
@@ -4446,15 +4446,15 @@ will draw all people to myself.”
 
 33 He said this to show by what kind of death he was going to die.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # St. Matthew, Apostle and Evangelist
 
 ## September 21
 
-Old Testament Reading: Ezekiel 2:8—3:11
+### 📜 Old Testament Reading: Ezekiel 2:8—3:11
 
-R **The Old Testament Reading for the Commemoration of St. Matthew is
+🗣️ **The Old Testament Reading for the Commemoration of St. Matthew is
 from the Prophet Ezekiel, chapters 2 and 3.**
 
 8 “**But you, son of man**, hear what I say to you.
@@ -4511,7 +4511,7 @@ and your forehead as hard as their foreheads.
 
 9 Like emery harder than flint have I made your forehead.
 
-➽
+ 
 
 Fear them not,
 
@@ -4530,11 +4530,11 @@ to your people, and speak to them and say to them,
 
 ‘Thus says the Lord God,’ whether they hear or refuse to hear.”
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: Ephesians 4:7-16
+### 💌 The Epistle Reading: Ephesians 4:7-16
 
-R **The Epistle Reading from St. Paul’s Letter to the Ephesians, chapter
+🗣️ **The Epistle Reading from St. Paul’s Letter to the Ephesians, chapter
 4.**
 
 7 **But grace was given** to each one of us according to the measure of
@@ -4582,11 +4582,11 @@ when each part is working properly,
 
 makes the body grow so that it builds itself up in love.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Matthew 9:9-13
+### ✝️ Holy Gospel: Matthew 9:9-13
 
-R **The Holy Gospel according to St. Matthew, chapter 9.**
+🗣️ **The Holy Gospel according to St. Matthew, chapter 9.**
 
 9 **As Jesus passed on from there**,
 
@@ -4618,15 +4618,15 @@ but those who are sick. 13 Go and learn what this means:
 
 For I came not to call the righteous, but sinners.”
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # St. Michael and All Angels
 
 ## September 29
 
-Old Testament Reading: Daniel 10:10–14; 12:1–3
+### 📜 Old Testament Reading: Daniel 10:10–14; 12:1–3
 
-R **The Old Testament Reading for the Commemoration of St. Michael and
+🗣️ **The Old Testament Reading for the Commemoration of St. Michael and
 All Angels is from the Prophet Daniel, chapters 10 and 12.**
 
 10 **And behold**,
@@ -4688,11 +4688,11 @@ above; and those who turn many to righteousness,
 
 like the stars forever and ever.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
 The Second Reading: Revelation 12:7-12
 
-R **The Second Reading from the Revelation of St. John, chapter 12.**
+🗣️ **The Second Reading from the Revelation of St. John, chapter 12.**
 
 7 **Now war arose in heaven**,
 
@@ -4739,11 +4739,11 @@ for the devil has come down to you in great wrath,
 
 because he knows that his time is short!”
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Luke 10:17-20
+### ✝️ Holy Gospel: Luke 10:17-20
 
-R **The Holy Gospel according to St. Luke, chapter 10.**
+🗣️ **The Holy Gospel according to St. Luke, chapter 10.**
 
 17 **The seventy-two** returned with joy, saying,
 
@@ -4766,15 +4766,15 @@ that the spirits are subject to you,
 
 but rejoice that your names are written in heaven.”
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # Day of Thanksgiving
 
 ## October 8-14
 
-Old Testament Reading: Deuteronomy 8:1-10
+### 📜 Old Testament Reading: Deuteronomy 8:1-10
 
-R **The Old Testament Reading for Thanksgiving is of Moses, from
+🗣️ **The Old Testament Reading for Thanksgiving is of Moses, from
 Deuteronomy, chapter 8.**
 
 1 “**The whole commandment** that I command you today
@@ -4833,11 +4833,11 @@ and out of whose hills you can dig copper.
 and you shall bless the Lord your God for the good land he has given
 you.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: 1 Timothy 2:1-4
+### 💌 The Epistle Reading: 1 Timothy 2:1-4
 
-R **The Epistle Reading from St. Paul’s First Letter to St. Timothy,
+🗣️ **The Epistle Reading from St. Paul’s First Letter to St. Timothy,
 chapter 2.**
 
 1 **First of all**, then,
@@ -4862,11 +4862,11 @@ and it is pleasing in the sight of God our Savior,
 
 and to come to the knowledge of the truth.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Luke 17:11-19
+### ✝️ Holy Gospel: Luke 17:11-19
 
-R **The Holy Gospel according to St. Luke, chapter 17.**
+🗣️ **The Holy Gospel according to St. Luke, chapter 17.**
 
 11 **On the way to Jerusalem**
 
@@ -4902,15 +4902,15 @@ foreigner?” 19 And he said to him,
 
 “Rise and go your way; your faith has made you well.”
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # St. Luke, Evangelist
 
 ## October 18
 
-Old Testament Reading: Isaiah 35:5-8
+### 📜 Old Testament Reading: Isaiah 35:5-8
 
-R **The Old Testament Reading for the Commemoration of St. Luke is from
+🗣️ **The Old Testament Reading for the Commemoration of St. Luke is from
 the Prophet Isaiah, chapter 35.**
 
 5 **Then the eyes of the blind** shall be opened,
@@ -4943,11 +4943,11 @@ It shall belong to those who walk on the way;
 
 even if they are fools, they shall not go astray.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: 2 Timothy 4:5-18
+### 💌 The Epistle Reading: 2 Timothy 4:5-18
 
-R **The Epistle Reading from St. Paul’s Second Letter to St. Timothy,
+🗣️ **The Epistle Reading from St. Paul’s Second Letter to St. Timothy,
 chapter 4.**
 
 5 **But as for you**, always be sober-minded,
@@ -4998,11 +4998,11 @@ I was rescued from the lion's mouth. 18 The Lord will rescue me from
 every evil deed and bring me safely into his heavenly kingdom. To him be
 the glory forever and ever. Amen.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Luke 10:1–9
+### ✝️ Holy Gospel: Luke 10:1–9
 
-R **The Holy Gospel according to St. Luke, chapter 10.**
+🗣️ **The Holy Gospel according to St. Luke, chapter 10.**
 
 10 **After this** the Lord appointed seventy-two others
 
@@ -5050,15 +5050,15 @@ eat what is set before you.
 
 ‘The kingdom of God has come near to you.’
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # St. James of Jerusalem, Brother of Jesus and Martyr
 
 ## October 23
 
-First Reading: Acts 15:12–22a
+### 📜 First Reading: Acts 15:12–22a
 
-R **The First Reading for the Commemoration of St. James is from the
+🗣️ **The First Reading for the Commemoration of St. James is from the
 Acts, chapter 15.**
 
 12 **And all the assembly fell silent**,
@@ -5106,11 +5106,11 @@ proclaim him, for he is read every Sabbath in the synagogues.”
 church, to choose men from among them and send them to Antioch with Paul
 and Barnabas.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: James 1:1-12
+### 💌 The Epistle Reading: James 1:1-12
 
-R **The Epistle Reading from St. James, chapter 1.**
+🗣️ **The Epistle Reading from St. James, chapter 1.**
 
 1 **James, a servant of God** and of the Lord Jesus Christ,
 
@@ -5159,9 +5159,9 @@ for when he has stood the test he will receive the crown of life,
 
 which God has promised to those who love him.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Matthew 13:54-58
+### ✝️ Holy Gospel: Matthew 13:54-58
 
 **R The Holy Gospel according to St. Matthew, chapter 13.**
 
@@ -5189,15 +5189,15 @@ except in his hometown and in his own household.”
 
 58 And he did not do many mighty works there, because of their unbelief.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # St. Simon and St. Jude, Apostles
 
 ## {Simon the Zealot & St. Thaddeus} October 28 
 
-Old Testament Reading: Jeremiah 26:1-16
+### 📜 Old Testament Reading: Jeremiah 26:1-16
 
-R **The Old Testament Reading for the Commemoration of St. Simon and St.
+🗣️ **The Old Testament Reading for the Commemoration of St. Simon and St.
 Jude is from the Prophet Jeremiah, chapter 26.**
 
 1 In the beginning of the reign of Jehoiakim the son of Josiah,
@@ -5238,7 +5238,7 @@ of the New Gate of the house of the Lord.
 the people, “This man deserves the sentence of death, because he has
 prophesied against this city, as you have heard with your own ears.”
 
-➽
+ 
 
 12 Then Jeremiah spoke to all the officials and all the people, saying,
 
@@ -5270,11 +5270,11 @@ prophets,
 
 for he has spoken to us in the name of the Lord our God.”
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: 1 Peter 1:3-9
+### 💌 The Epistle Reading: 1 Peter 1:3-9
 
-R **The Epistle Reading from St. Peter’s First Letter, chapter 1.**
+🗣️ **The Epistle Reading from St. Peter’s First Letter, chapter 1.**
 
 3 **Blessed be the God and Father** of our Lord Jesus Christ!
 
@@ -5317,11 +5317,11 @@ and filled with glory,
 
 9 obtaining the outcome of your faith, the salvation of your souls.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-Holy Gospel: John 15:17-21
+### ✝️ Holy Gospel: John 15:17-21
 
-R **The Holy Gospel according to St. John, chapter 15.**
+🗣️ **The Holy Gospel according to St. John, chapter 15.**
 
 17 **These things I command you**,
 
@@ -5350,15 +5350,15 @@ on account of my name,
 
 because they do not know him who sent me.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # Reformation Day
 
 ## October 31 
 
-First Reading: Revelation 14:6–7
+### 📜 First Reading: Revelation 14:6–7
 
-R **The First Reading for Reformation is from the Revelation to St.
+🗣️ **The First Reading for Reformation is from the Revelation to St.
 John, chapter 14.**
 
 6 **Then I saw** another angel flying directly overhead,
@@ -5377,11 +5377,11 @@ and worship him who made heaven and earth,
 
 the sea and the springs of water.”
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: Romans 3:19–28
+### 💌 The Epistle Reading: Romans 3:19–28
 
-R **The Epistle Reading from St. Paul’s Letter to the Romans, chapter
+🗣️ **The Epistle Reading from St. Paul’s Letter to the Romans, chapter
 3.**
 
 19 **Now we know** that whatever the law says
@@ -5436,11 +5436,11 @@ No, but by the law of faith.
 28 For we hold that one is justified by faith apart from works of the
 law.
 
-**This is the **W**ord of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-Holy Gospel: John 8:31–36
+### ✝️ Holy Gospel: John 8:31–36
 
-R **The Holy Gospel according to St. John, chapter 8.**
+🗣️ **The Holy Gospel according to St. John, chapter 8.**
 
 31 **So Jesus said to the Jews** who had believed him,
 
@@ -5470,4 +5470,4 @@ the son remains forever.
 
 36 So if the Son sets you free, you will be free indeed.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
