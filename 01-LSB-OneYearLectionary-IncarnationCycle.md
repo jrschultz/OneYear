@@ -2,7 +2,7 @@
 
 ## Ad Te Levavi
 
-📜 Old Testament Reading: Jeremiah 23:5-8
+### 📜 Old Testament Reading: Jeremiah 23:5-8
 
 R **The Old Testament Reading for the First Sunday in Advent is from the
 Prophet Jeremiah, chapter 23.**
@@ -45,7 +45,7 @@ Then they shall dwell in their own land.”
 
 **This is the **W**ord of the Lord.**
 
-💌 The Epistle Reading: Romans 13:11–14
+### 💌 The Epistle Reading: Romans 13:11–14
 
 R **The Epistle Reading from St. Paul’s Letter to the Romans, chapter
 13.**
@@ -76,7 +76,7 @@ flesh, to gratify its desires.
 
 **This is the **W**ord of the Lord.**
 
-✝️ Holy Gospel: Matthew 21:1–9
+### ✝️ Holy Gospel: Matthew 21:1–9
 
 R **The Holy Gospel according to St. Matthew, chapter 21.**
 
@@ -122,7 +122,7 @@ Hosanna in the highest!”
 
 ## Populus Zion
 
-📜 Old Testament Reading: Malachi 4:1–6
+### 📜 Old Testament Reading: Malachi 4:1–6
 
 R **The Old Testament Reading for the Second Sunday in Advent is from
 the Prophet Malachi, chapter 4.**
@@ -161,7 +161,7 @@ with a decree of utter destruction.”
 
 **This is the **Word** of the Lord.**
 
-💌 The Epistle Reading: Romans 15:4-13
+### 💌 The Epistle Reading: Romans 15:4-13
 
 R **The Epistle Reading from St. Paul’s Letter to the Romans, chapter
 15.**
@@ -221,7 +221,7 @@ so that by the power of the Holy Spirit you may abound in hope.
 
 **This is the **Word** of the Lord.**
 
-✝️ Holy Gospel: Luke 21:25-36
+### ✝️ Holy Gospel: Luke 21:25-36
 
 R **The Holy Gospel according to St. Luke, chapter 21.**
 
@@ -269,7 +269,7 @@ and to stand before the Son of Man.”
 
 ## Gaudete
 
-📜 Old Testament Reading: Isaiah 40:1–8
+### 📜 Old Testament Reading: Isaiah 40:1–8
 
 R **The Old Testament Reading for the Third Sunday in Advent is from the
 Prophet Isaiah, chapter 40.**
@@ -308,7 +308,7 @@ for the mouth of the Lord has spoken.”
 
 **This is the **Word** of the Lord.**
 
-💌 The Epistle Reading: 1 Corinthians 4:1-5
+### 💌 The Epistle Reading: 1 Corinthians 4:1-5
 
 R **The Epistle Reading from St. Paul’s First Letter to the Corinthians,
 chapter 4.**
@@ -347,7 +347,7 @@ Then each one will receive his commendation from God.
 
 **This is the **Word** of the Lord.**
 
-✝️ Holy Gospel: Matthew 11:2-10
+### ✝️ Holy Gospel: Matthew 11:2-10
 
 R **The Holy Gospel according to St. Matthew, chapter 11.**
 
@@ -398,7 +398,7 @@ who will prepare your way before you.’
 
 ## Rorate Coeli
 
-📜 Old Testament Reading: Deuteronomy 18:15-19
+### 📜 Old Testament Reading: Deuteronomy 18:15-19
 
 R **The Old Testament Reading for the Fourth Sunday in Advent is of
 Moses, from Deuteronomy, chapter 18.**
@@ -435,7 +435,7 @@ I myself will require it of him.
 
 **This is the **Word** of the Lord.**
 
-💌 The Epistle Reading: Philippians 4:4-7
+### 💌 The Epistle Reading: Philippians 4:4-7
 
 R **The Epistle Reading from St. Paul’s Letter to the Philippians,
 chapter 4.**
@@ -460,7 +460,7 @@ will guard your hearts and your minds in Christ Jesus.
 
 **This is the **Word** of the Lord.**
 
-✝️ Holy Gospel: Luke 1:39-56
+### ✝️ Holy Gospel: Luke 1:39-56
 
 R **The Holy Gospel according to St. Luke, chapter 1.**
 
@@ -532,7 +532,7 @@ home.
 
 ## December 25
 
-📜 Old Testament Reading: Exodus 40:17–21, 34–38
+### 📜 Old Testament Reading: Exodus 40:17–21, 34–38
 
 R **The Old Testament Reading for the Nativity of Our Lord is of Moses,
 from Exodus, chapter 40.**
@@ -585,7 +585,7 @@ in the sight of all the house of Israel throughout all their journeys.
 
 **This is the **Word** of the Lord.**
 
-💌 The Epistle Reading: Titus 3:4-7
+### 💌 The Epistle Reading: Titus 3:4-7
 
 R **The Epistle Reading from St. Paul’s Letter to St. Titus, chapter
 3.**
@@ -607,7 +607,7 @@ we might become heirs according to the hope of eternal life.
 
 **This is the **Word** of the Lord.**
 
-✝️ Holy Gospel: John 1:1-14
+### ✝️ Holy Gospel: John 1:1-14
 
 R **The Holy Gospel according to St. John, chapter 1.**
 
@@ -667,7 +667,7 @@ truth.
 
 # The First Sunday after Christmas
 
-📜 Old Testament Reading: Isaiah 11:1-5
+### 📜 Old Testament Reading: Isaiah 11:1-5
 
 R **The Old Testament Reading for the First Sunday after Christmas is
 from the Prophet Isaiah, chapter 11.**
@@ -704,7 +704,7 @@ and faithfulness the belt of his loins.
 
 **This is the **Word** of the Lord.**
 
-💌 The Epistle Reading: Galatians 4:1-7
+### 💌 The Epistle Reading: Galatians 4:1-7
 
 R **The Epistle Reading from St. Paul’s Letter to the Galatians, chapter
 4.**
@@ -747,7 +747,7 @@ and if a son, then an heir through God.
 
 **This is the **Word** of the Lord.**
 
-✝️ Holy Gospel: Luke 2:22-40
+### ✝️ Holy Gospel: Luke 2:22-40
 
 R **The Holy Gospel according to St. Luke, chapter 2.**
 
@@ -850,7 +850,7 @@ And the favor of God was upon him.
 
 # The Second Sunday after Christmas
 
-📜 Old Testament Reading: Genesis 46:1-7
+### 📜 Old Testament Reading: Genesis 46:1-7
 
 R **The Old Testament Reading for the Second Sunday after Christmas is
 of Moses, from Genesis, chapter 46.**
@@ -898,7 +898,7 @@ All his offspring he brought with him into Egypt.
 
 **This is the **Word** of the Lord.**
 
-💌 The Epistle Reading: 1 Peter 4:12-19
+### 💌 The Epistle Reading: 1 Peter 4:12-19
 
 R **The Epistle Reading from St. Peter’s First Letter, chapter 4.**
 
@@ -942,7 +942,7 @@ souls to a faithful Creator while doing good.
 
 **This is the **Word** of the Lord.**
 
-✝️ Holy Gospel: Matthew 2:13-23
+### ✝️ Holy Gospel: Matthew 2:13-23
 
 R **The Holy Gospel according to St. Matthew, chapter 2.**
 
@@ -1011,7 +1011,7 @@ Nazarene.
 
 # The Baptism of Our Lord
 
-📜 Old Testament Reading: Joshua 3:1–3, 7–8, 13–17;
+### 📜 Old Testament Reading: Joshua 3:1–3, 7–8, 13–17;
 
 R **The Old Testament Reading for the Baptism of Our Lord is from
 Joshua, chapter 3.**
@@ -1091,7 +1091,7 @@ until all the nation finished passing over the Jordan.
 
 **This is the **Word** of the Lord.**
 
-💌 The Epistle Reading: 1 Corinthians 1:26-31
+### 💌 The Epistle Reading: 1 Corinthians 1:26-31
 
 R **The Epistle Reading from St. Paul’s First Letter to the Corinthians,
 chapter 1.**
@@ -1124,7 +1124,7 @@ righteousness and sanctification and redemption,
 
 **This is the **Word** of the Lord.**
 
-✝️ Holy Gospel: Matthew 3:13-17
+### ✝️ Holy Gospel: Matthew 3:13-17
 
 R **The Holy Gospel according to St. Matthew, chapter 3.**
 
@@ -1161,7 +1161,7 @@ a voice from heaven said,
 
 # The Second Sunday after Epiphany
 
-📜 Old Testament Reading: Amos 9:11-15
+### 📜 Old Testament Reading: Amos 9:11-15
 
 R **The Old Testament Reading for the Second Sunday after Epiphany is
 from the Prophet Amos, chapter 9.**
@@ -1206,7 +1206,7 @@ that I have given them,” says the Lord your God.
 
 **This is the **Word** of the Lord.**
 
-💌 The Epistle Reading: Romans 12:6-16
+### 💌 The Epistle Reading: Romans 12:6-16
 
 R **The Epistle Reading from St. Paul’s Letter to the Romans, chapter
 12.**
@@ -1259,7 +1259,7 @@ Never be wise in your own sight.
 
 **This is the **Word** of the Lord.**
 
-✝️ Holy Gospel: John 2:1-11
+### ✝️ Holy Gospel: John 2:1-11
 
 R **The Holy Gospel according to St. John, chapter 2.**
 
@@ -1318,7 +1318,7 @@ and manifested his glory. And his disciples believed in him.
 
 # The Third Sunday after Epiphany
 
-📜 Old Testament Reading: 2 Kings 5:1-15
+### 📜 Old Testament Reading: 2 Kings 5:1-15
 
 R **The Old Testament Reading for the Third Sunday after Epiphany is
 from 2 Kings, chapter 5.**
@@ -1423,7 +1423,7 @@ and he came and stood before him. And he said,
 
 **This is the **Word** of the Lord.**
 
-💌 The Epistle Reading: Romans 12:16-21
+### 💌 The Epistle Reading: Romans 12:16-21
 
 R **The Epistle Reading from St. Paul’s Letter to the Romans, chapter
 12.**
@@ -1460,7 +1460,7 @@ for by so doing you will heap burning coals on his head.”
 
 **This is the **Word** of the Lord.**
 
-✝️ Holy Gospel: Matthew 8:1-13
+### ✝️ Holy Gospel: Matthew 8:1-13
 
 R **The Holy Gospel according to St. Matthew, chapter 8.**
 
@@ -1538,7 +1538,7 @@ And the servant was healed at that very moment.
 
 # The Fourth Sunday after Epiphany
 
-📜 Old Testament Reading: Jonah 1:1–17
+### 📜 Old Testament Reading: Jonah 1:1–17
 
 R **The Old Testament Reading for the Fourth Sunday after Epiphany is
 from the Prophet Jonah, chapter 1.**
@@ -1649,7 +1649,7 @@ And Jonah was in the belly of the fish three days and three nights.
 
 **This is the **Word** of the Lord.**
 
-💌 The Epistle Reading: Romans 13:8-10
+### 💌 The Epistle Reading: Romans 13:8-10
 
 R **The Epistle Reading from St. Paul’s Letter to the Romans, chapter
 13.**
@@ -1675,7 +1675,7 @@ therefore love is the fulfilling of the law.
 
 **This is the **Word** of the Lord.**
 
-✝️ Holy Gospel: Matthew 8:23-27
+### ✝️ Holy Gospel: Matthew 8:23-27
 
 R **The Holy Gospel according to St. Matthew, chapter 8.**
 
@@ -1709,7 +1709,7 @@ and there was a great calm.
 
 # The Fifth Sunday after Epiphany
 
-📜 Old Testament Reading: Genesis 18:20-33
+### 📜 Old Testament Reading: Genesis 18:20-33
 
 R **The Old Testament Reading for the Fifth Sunday after Epiphany is of
 Moses, from Genesis, chapter 18.**
@@ -1807,7 +1807,7 @@ and Abraham returned to his place.\
 
 **This is the **Word** of the Lord.**
 
-💌 The Epistle Reading: Colossians 3:12-17
+### 💌 The Epistle Reading: Colossians 3:12-17
 
 R **The Epistle Reading from St. Paul’s Letter to the Colossians,
 chapter 3.**
@@ -1851,7 +1851,7 @@ the Lord Jesus, giving thanks to God the Father through him.
 
 **This is the **Word** of the Lord.**
 
-✝️ Holy Gospel: Matthew 13:24-30
+### ✝️ Holy Gospel: Matthew 13:24-30
 
 R **The Holy Gospel according to St. Matthew, chapter 13.**
 
@@ -1899,7 +1899,7 @@ but gather the wheat into my barn.”’”
 
 # The Transfiguration of Our Lord
 
-📜 Old Testament Reading: Exodus 34:29-35
+### 📜 Old Testament Reading: Exodus 34:29-35
 
 R **The Old Testament Reading for the Transfiguration of our Lord is of
 Moses, from Exodus, chapter 34.**
@@ -1948,7 +1948,7 @@ until he went in to speak with him.
 
 **This is the **Word** of the Lord.**
 
-💌 The Epistle Reading: 2 Peter 1:16-21
+### 💌 The Epistle Reading: 2 Peter 1:16-21
 
 R **The Epistle Reading from St. Peter’s Second Letter, chapter 1.**
 
@@ -1986,7 +1986,7 @@ but men spoke from God as they were carried along by the Holy Spirit.\
 
 **This is the **Word** of the Lord.**
 
-✝️ Holy Gospel: Matthew 17:1-9
+### ✝️ Holy Gospel: Matthew 17:1-9
 
 R **The Holy Gospel according to St. Matthew, chapter 17.**
 
