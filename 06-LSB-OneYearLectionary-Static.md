@@ -1489,7 +1489,7 @@ they departed to their own country by another way.
 
 ## January 18
 
-### 📜 The First Reading: Acts 4:8-13 
+### 📜 First Reading: Acts 4:8-13 
 
 🗣️ **The First Reading for the Confession of St. Peter is from Acts,
 chapter 4.**
@@ -3343,7 +3343,7 @@ Israel.
 
 ## June 29
 
-### 📜 The First Reading: Acts 15:1-12
+### 📜 First Reading: Acts 15:1-12
 
 🗣️ **The First Reading for the Commemoration of St. Peter and St. Paul is
 from Acts, chapter 15.**
