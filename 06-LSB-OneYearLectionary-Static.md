@@ -1318,7 +1318,7 @@ Prophet Isaiah, chapter 60.**
 
 1 **Arise, shine,**
 
-****for your light has come,
+ for your light has come,
 
 and the glory of the Lord has risen upon you.
 
@@ -1489,7 +1489,7 @@ they departed to their own country by another way.
 
 ## January 18
 
-****The ### 📜 First Reading: Acts 4:8-13****
+The ### 📜 First Reading: Acts 4:8-13 
 
 🗣️ **The First Reading for the Confession of St. Peter is from Acts,
 chapter 4.**
@@ -1671,7 +1671,7 @@ but whoever loses his life for my sake and the gospel's will save it.
 🗣️ **The First Reading for the Commemoration of St. Timothy is from Acts,
 chapter 16.**
 
-****16 Paul came also to Derbe and to Lystra.****
+ 16 Paul came also to Derbe and to Lystra. 
 
 A disciple was there, named Timothy,
 
@@ -1698,7 +1698,7 @@ in Jerusalem.
 
 5 So the churches were strengthened in the faith,
 
-****and they increased in numbers daily.****
+ and they increased in numbers daily. 
 
 🟦 🟦 **This is the Word of the Lord.**
 
@@ -4870,7 +4870,7 @@ and to come to the knowledge of the truth.
 
 11 **On the way to Jerusalem**
 
-****he was passing along between Samaria and Galilee.
+ he was passing along between Samaria and Galilee.
 
 12 And as he entered a village, he was met by ten lepers,
 
