@@ -2,9 +2,9 @@
 
 ## + Holy Pascha +
 
-Old Testament Reading: Job 19:23-27
+### 📜 Old Testament Reading: Job 19:23-27
 
-R **The Old Testament Reading for the Resurrection of our Lord is from
+🗣️ **The Old Testament Reading for the Resurrection of our Lord is from
 the Prophet Job, chapter 19.**
 
 23 “**Oh that my words** were written!
@@ -31,9 +31,9 @@ My heart faints within me!
 
 **This is the **W**ord of the Lord.**
 
-The Epistle Reading: 1 Corinthians 15:51-57
+### 💌 The Epistle Reading: 1 Corinthians 15:51-57
 
-R **The Epistle Reading from St. Paul’s First Letter to the Corinthians,
+🗣️ **The Epistle Reading from St. Paul’s First Letter to the Corinthians,
 chapter 15.**
 
 **51 Behold!**
@@ -78,9 +78,9 @@ who gives us the victory through our Lord Jesus Christ.
 
 **This is the **W**ord of the Lord.**
 
-Holy Gospel: Mark 16:1-8
+### ✝️ Holy Gospel: Mark 16:1-8
 
-R **The Holy Gospel according to St. Mark, chapter 16.**
+🗣️ **The Holy Gospel according to St. Mark, chapter 16.**
 
 1 **When the Sabbath** was past,
 
@@ -135,9 +135,9 @@ and they said nothing to anyone, for they were afraid.
 
 ## Quasimodo Geniti
 
-Old Testament Reading: Ezekiel 37:1–14
+### 📜 Old Testament Reading: Ezekiel 37:1–14
 
-R **The Old Testament Reading for the Second Sunday after Easter, is
+🗣️ **The Old Testament Reading for the Second Sunday after Easter, is
 from the Prophet Ezekiel, chapter 37.**
 
 1 **The hand of the Lord** was upon me,
@@ -186,7 +186,7 @@ there were sinews on them, and flesh had come upon them,
 
 and skin had covered them. But there was no breath in them.
 
-➽
+ 
 
 9 Then he said to me,
 
@@ -229,9 +229,9 @@ I have spoken, and I will do it, declares the Lord.”
 
 **This is the **W**ord of the Lord.**
 
-The Epistle Reading: 1 John 5:4-10
+### 💌 The Epistle Reading: 1 John 5:4-10
 
-R **The Epistle Reading from St. John’s First Letter, chapter 5.**
+🗣️ **The Epistle Reading from St. John’s First Letter, chapter 5.**
 
 4 **For everyone** who has been born of God overcomes the world.
 
@@ -264,9 +264,9 @@ that God has borne concerning his Son.
 
 **This is the **W**ord of the Lord.**
 
-Holy Gospel: John 20:19-31
+### ✝️ Holy Gospel: John 20:19-31
 
-R **The Holy Gospel according to St. John, chapter 20.**
+🗣️ **The Holy Gospel according to St. John, chapter 20.**
 
 19 **On the evening** of that day,
 
@@ -317,7 +317,7 @@ and Thomas was with them.
 Although the doors were locked, Jesus came and stood among them and
 said, “Peace be with you.”
 
-➽
+ 
 
 27 Then he said to Thomas,
 
@@ -347,15 +347,15 @@ that Jesus is the Christ, the Son of God,
 
 and that by believing you may have life in his name.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The Third Sunday after Easter
 
 ## Misericordias Domini
 
-Old Testament Reading: Ezekiel 34:11–16
+### 📜 Old Testament Reading: Ezekiel 34:11–16
 
-R **The Old Testament Reading for the Third Sunday after Easter, is from
+🗣️ **The Old Testament Reading for the Third Sunday after Easter, is from
 the Prophet Ezekiel, chapter 34.**
 
 11 “**For thus says the Lord God**:
@@ -401,11 +401,11 @@ and I will bring back the strayed,
 and I will bind up the injured, and I will strengthen the weak, and the
 fat and the strong I will destroy. I will feed them in justice.
 
-**This is the **Word** of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: 1 Peter 2:21-25
+### 💌 The Epistle Reading: 1 Peter 2:21-25
 
-R **The Epistle Reading from St. Peter’s First Letter, chapter 2.**
+🗣️ **The Epistle Reading from St. Peter’s First Letter, chapter 2.**
 
 21 **For to this** you have been called,
 
@@ -431,11 +431,11 @@ By his wounds you have been healed.
 
 but have now returned to the Shepherd and Overseer of your souls.
 
-**This is the **Word** of the Lord.**
+🟦 🟦 **This is the Word of the Lord.**
 
-Holy Gospel: John 10:11-16
+### ✝️ Holy Gospel: John 10:11-16
 
-R **The Holy Gospel according to St. John, chapter 10.**
+🗣️ **The Holy Gospel according to St. John, chapter 10.**
 
 11 **I am the good shepherd**.
 
@@ -465,15 +465,15 @@ I must bring them also, and they will listen to my voice.
 
 So there will be one flock, one shepherd.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The Fourth Sunday after Easter
 
 ## Jubilate
 
-Old Testament Reading: Isaiah 40:25–31
+### 📜 Old Testament Reading: Isaiah 40:25–31
 
-R **The Old Testament Reading for the Fourth Sunday after Easter, is
+🗣️ **The Old Testament Reading for the Fourth Sunday after Easter, is
 from the Prophet Isaiah, chapter 40.**
 
 25 **To whom** then will you compare me, that I should be like him?
@@ -518,11 +518,11 @@ they shall run and not be weary;
 
 they shall walk and not faint.
 
-**This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: 1 Peter 2:11–20
+### 💌 The Epistle Reading: 1 Peter 2:11–20
 
-R **The Epistle Reading from St. Peter’s First Letter, chapter 2.**
+🗣️ **The Epistle Reading from St. Peter’s First Letter, chapter 2.**
 
 11 **Beloved,**
 
@@ -571,11 +571,11 @@ endure? But if when you do good and suffer for it you endure,
 
 this is a gracious thing in the sight of God.
 
-**This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: John 16:16–22
+### ✝️ Holy Gospel: John 16:16–22
 
-R **The Holy Gospel according to St. John, chapter 16.**
+🗣️ **The Holy Gospel according to St. John, chapter 16.**
 
 16 “**A little while**,
 
@@ -619,15 +619,15 @@ for joy that a human being has been born into the world.
 
 and your hearts will rejoice, and no one will take your joy from you.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The Fifth Sunday after Easter
 
 ## Cantate
 
-Old Testament Reading: Isaiah 12:1–6
+### 📜 Old Testament Reading: Isaiah 12:1–6
 
-R **The Old Testament Reading for the Fifth Sunday after Easter, is from
+🗣️ **The Old Testament Reading for the Fifth Sunday after Easter, is from
 the Prophet Isaiah, chapter 12.**
 
 12 **You will say** in that day:
@@ -664,11 +664,11 @@ let this be made known in all the earth.
 
 for great in your midst is the Holy One of Israel.”
 
-**This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: James 1:16-21
+### 💌 The Epistle Reading: James 1:16-21
 
-R **The Epistle Reading from St. James, chapter 1.**
+🗣️ **The Epistle Reading from St. James, chapter 1.**
 
 16 **Do not be deceived**, my beloved brothers.
 
@@ -696,11 +696,11 @@ and receive with meekness the implanted word,
 
 which is able to save your souls.
 
-**This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: John 16:5-15
+### ✝️ Holy Gospel: John 16:5-15
 
-R **The Holy Gospel according to St. John, chapter 16.**
+🗣️ **The Holy Gospel according to St. John, chapter 16.**
 
 5 **But now** I am going to him who sent me,
 
@@ -751,15 +751,15 @@ you.
 
 therefore I said that he will take what is mine and declare it to you.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The Sixth Sunday after Easter
 
 ## Rogate
 
-Old Testament Reading: Numbers 21:4-9
+### 📜 Old Testament Reading: Numbers 21:4-9
 
-R **The Old Testament Reading for the Sixth Sunday after Easter, is of
+🗣️ **The Old Testament Reading for the Sixth Sunday after Easter, is of
 Moses, from Numbers, chapter 21.**
 
 4 **From Mount Hor** they set out by the way to the Red Sea,
@@ -797,11 +797,11 @@ And if a serpent bit anyone,
 
 he would look at the bronze serpent and live.
 
-**This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: James 1:22-27
+### 💌 The Epistle Reading: James 1:22-27
 
-R **The Epistle Reading from St. James, chapter 1.**
+🗣️ **The Epistle Reading from St. James, chapter 1.**
 
 22 **But be doers of the word**,
 
@@ -833,11 +833,11 @@ to visit orphans and widows in their affliction,
 
 and to keep oneself unstained from the world.
 
-**This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: John 16:23-33
+### ✝️ Holy Gospel: John 16:23-33
 
-R **The Holy Gospel according to St. John, chapter 16.**
+🗣️ **The Holy Gospel according to St. John, chapter 16.**
 
 23 **In that day** you will ask nothing of me.
 
@@ -884,13 +884,13 @@ In the world you will have tribulation.
 
 But take heart; I have overcome the world.”
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The Ascension of our Lord
 
-Old Testament Reading: 2 Kings 2:5-15
+### 📜 Old Testament Reading: 2 Kings 2:5-15
 
-R **The Old Testament Reading for the Ascension of our Lord is from 2
+🗣️ **The Old Testament Reading for the Ascension of our Lord is from 2
 Kings, chapter 2.**
 
 5 **The sons of the prophets** who were at Jericho drew near to Elisha
@@ -946,7 +946,7 @@ he cried,
 
 The chariots of Israel and its horsemen!” And he saw him no more.
 
-➽
+ 
 
 Then he took hold of his own clothes and tore them in two pieces.
 
@@ -970,11 +970,11 @@ who were at Jericho saw him opposite them, they said,
 
 And they came to meet him and bowed to the ground before him.
 
-**This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 The Second Reading: Acts 1:1-11
 
-R **The Second Reading from Acts, chapter 1.**
+🗣️ **The Second Reading from Acts, chapter 1.**
 
 1 **In the first book**, O Theophilus,
 
@@ -1022,11 +1022,11 @@ This Jesus, who was taken up from you into heaven,
 
 will come in the same way as you saw him go into heaven.”
 
-**This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Luke 24:44-53
+### ✝️ Holy Gospel: Luke 24:44-53
 
-R **The Holy Gospel according to St. Luke, chapter 24.**
+🗣️ **The Holy Gospel according to St. Luke, chapter 24.**
 
 44 **Then he said to them**,
 
@@ -1062,15 +1062,15 @@ he parted from them and was carried up into heaven.
 
 53 and were continually in the temple blessing God.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The Seventh Sunday after Easter
 
 ## Exaudi
 
-Old Testament Reading: Ezekiel 36:22–28
+### 📜 Old Testament Reading: Ezekiel 36:22–28
 
-R **The Old Testament Reading for the Seventh Sunday after Easter is
+🗣️ **The Old Testament Reading for the Seventh Sunday after Easter is
 from the Prophet Ezekiel, chapter 36.**
 
 22 “**Therefore** say to the house of Israel, Thus says the Lord God:
@@ -1112,11 +1112,11 @@ You shall dwell in the land that I gave to your fathers,
 
 and you shall be my people, and I will be your God.
 
-**This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: 1 Peter 4:7-14
+### 💌 The Epistle Reading: 1 Peter 4:7-14
 
-R **The Epistle Reading from St. Peter’s First Letter, chapter 4.**
+🗣️ **The Epistle Reading from St. Peter’s First Letter, chapter 4.**
 
 7 **The end** of all things is at hand;
 
@@ -1155,11 +1155,11 @@ that you may also rejoice and be glad when his glory is revealed.
 
 you are blessed, because the Spirit of glory and of God rests upon you.
 
-**This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: John 15:26-16:4
+### ✝️ Holy Gospel: John 15:26-16:4
 
-R **The Holy Gospel according to St. John, chapters 15 and 16.**
+🗣️ **The Holy Gospel according to St. John, chapters 15 and 16.**
 
 26 “**But when the Helper comes**,
 
@@ -1184,13 +1184,13 @@ offering service to God.
 nor me. 4 But I have said these things to you, that when their hour
 comes you may remember that I told them to you.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # Holy Pentecost
 
-Old Testament Reading: Genesis 11:1–9
+### 📜 Old Testament Reading: Genesis 11:1–9
 
-R **The Old Testament Reading for Holy Pentecost Sunday, is of Moses,
+🗣️ **The Old Testament Reading for Holy Pentecost Sunday, is of Moses,
 from Genesis, chapter 11.**
 
 11 **Now the whole earth** had one language and the same words.
@@ -1231,11 +1231,11 @@ the language of all the earth.
 
 And from there the Lord dispersed them over the face of all the earth.
 
-**This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 The Second Reading: Acts 2:1-21
 
-R **The Second Reading from Acts, chapter 2.**
+🗣️ **The Second Reading from Acts, chapter 2.**
 
 1 **When the day of Pentecost arrived**, they were all together in one
 place.
@@ -1287,8 +1287,6 @@ let this be known to you, and give ear to my words.
 third hour of the day. 16 But this is what was uttered through the
 prophet Joel:
 
-➽
-
 17 “‘And in the last days it shall be, God declares,
 
 that I will pour out my Spirit on all flesh,
@@ -1314,11 +1312,11 @@ before the day of the Lord comes, the great and magnificent day.
 
 that everyone who calls upon the name of the Lord shall be saved.’
 
-**This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: John 14:23-31
+### ✝️ Holy Gospel: John 14:23-31
 
-R **The Holy Gospel according to St. John, chapter 14.**
+🗣️ **The Holy Gospel according to St. John, chapter 14.**
 
 23 **Jesus answered him**,
 
@@ -1364,4 +1362,4 @@ so that when it does take place you may believe.
 coming. He has no claim on me, 31 but I do as the Father has commanded
 me, so that the world may know that I love the Father.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**

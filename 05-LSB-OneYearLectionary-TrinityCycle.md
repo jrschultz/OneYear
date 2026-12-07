@@ -1,8 +1,8 @@
 # Holy Trinity Sunday
 
-Old Testament Reading: Isaiah 6:1–7
+ ### 📜 Old Testament Reading: Isaiah 6:1–7
 
-R **The Old Testament Reading for Holy Trinity Sunday, is from the
+🗣️ **The  Old Testament Reading for Holy Trinity Sunday, is from the
 Prophet Isaiah, chapter 6.**
 
 1 **In the year that King Uzziah** died
@@ -46,11 +46,11 @@ from the altar. 7 And he touched my mouth and said:
 
 your guilt is taken away, and your sin atoned for.”
 
-**This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: Romans 11:33–36
+### 💌 The Epistle Reading: Romans 11:33–36
 
-R **The Epistle Reading from St. Paul’s Letter to the Romans, chapter
+🗣️ **The  Epistle Reading from St. Paul’s Letter to the Romans, chapter
 11.**
 
 33 **Oh, the depth** of the riches and wisdom and knowledge of God!
@@ -69,11 +69,11 @@ that he might be repaid?”
 
 To him be glory forever. Amen.
 
-**This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: John 3:1–17
+### ✝️ Holy Gospel: John 3:1–17
 
-R **The Holy Gospel according to St. John, chapter 3.**
+ 🗣️ **The Holy Gospel according to St. John, chapter 3.**
 
 1 **Now there was a man** of the Pharisees named Nicodemus,
 
@@ -121,7 +121,7 @@ born of the Spirit.”
 10 Jesus answered him, “Are you the teacher of Israel and yet you do not
 understand these things?
 
-➽
+ 
 
 11 Truly, truly, I say to you, we speak of what we know,
 
@@ -153,15 +153,15 @@ but have eternal life.
 
 but in order that the world might be saved through him.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The First Sunday after Trinity
 
 ## 
 
-Old Testament Reading: Genesis 15:1–6
+ ### 📜 Old Testament Reading: Genesis 15:1–6
 
-R **The Old Testament Reading for the First Sunday after Trinity is of
+🗣️ **The  Old Testament Reading for the First Sunday after Trinity is of
 Moses, from Genesis, chapter 15.**
 
 1 **After these things** the word of the Lord came to Abram in a vision:
@@ -197,11 +197,11 @@ Then he said to him,
 
 6 And he believed the Lord, and he counted it to him as righteousness.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: 1 John 4:16–21
+### 💌 The Epistle Reading: 1 John 4:16–21
 
-R **The Epistle Reading from St. John’s First Letter, chapter 4.**
+🗣️ **The  Epistle Reading from St. John’s First Letter, chapter 4.**
 
 16 **So we have come to know** and to believe the love that God has for
 us. God is love, and whoever abides in love abides in God,
@@ -234,11 +234,11 @@ whom he has seen cannot love God whom he has not seen.
 
 whoever loves God must also love his brother.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Luke 16:19-31
+### ✝️ Holy Gospel: Luke 16:19-31
 
-R **The Holy Gospel according to St. Luke, chapter 16.**
+ 🗣️ **The Holy Gospel according to St. Luke, chapter 16.**
 
 19 “**There was a rich man** who was clothed in purple and fine linen
 
@@ -301,9 +301,9 @@ convinced if someone should rise from the dead.’”
 
 # The Second Sunday after Trinity
 
-Old Testament Reading: Proverbs 9:1–10
+ ### 📜 Old Testament Reading: Proverbs 9:1–10
 
-R **The Old Testament Reading for the Second Sunday after Trinity is
+🗣️ **The  Old Testament Reading for the Second Sunday after Trinity is
 from Proverbs, chapter 9.**
 
 1 **Wisdom** has built her house;
@@ -346,11 +346,11 @@ teach a righteous man, and he will increase in learning.
 
 and the knowledge of the Holy One is insight.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: 1 John 3:13-18
+### 💌 The Epistle Reading: 1 John 3:13-18
 
-R **The Epistle Reading from St. John’s First Letter, chapter 3.**
+🗣️ **The  Epistle Reading from St. John’s First Letter, chapter 3.**
 
 13 **Do not be surprised**, brothers,
 
@@ -374,11 +374,11 @@ yet closes his heart against him, how does God's love abide in him?
 18 Little children, let us not love in word or talk but in deed and in
 truth.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Luke 14:15-24
+### ✝️ Holy Gospel: Luke 14:15-24
 
-R **The Holy Gospel according to St. Luke, chapter 14.**
+ 🗣️ **The Holy Gospel according to St. Luke, chapter 14.**
 
 15 **When** one of those who reclined at table with him heard these
 things,
@@ -431,13 +431,13 @@ house may be filled.
 
 none of those men who were invited shall taste my banquet.’”
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The Third Sunday after Trinity
 
-Old Testament Reading: Micah 7:18-20
+ ### 📜 Old Testament Reading: Micah 7:18-20
 
-R **The Old Testament Reading for the Third Sunday after Trinity is from
+🗣️ **The  Old Testament Reading for the Third Sunday after Trinity is from
 the Prophet Micah, chapter 7.**
 
 18 **Who is a God** like you, pardoning iniquity
@@ -466,11 +466,11 @@ as you have sworn to our fathers
 
 from the days of old.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: 1 Peter 5:6-11
+### 💌 The Epistle Reading: 1 Peter 5:6-11
 
-R **The Epistle Reading from St. Peter’s First Letter, chapter 5.**
+🗣️ **The  Epistle Reading from St. Peter’s First Letter, chapter 5.**
 
 6 **Humble yourselves**, therefore,
 
@@ -499,11 +499,11 @@ will himself restore, confirm, strengthen, and establish you.
 
 11 To him be the dominion forever and ever. Amen.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Luke 15:1-10
+### ✝️ Holy Gospel: Luke 15:1-10
 
-R **The Holy Gospel according to St. Luke, chapter 15.**
+ 🗣️ **The Holy Gospel according to St. Luke, chapter 15.**
 
 1 **Now the tax collectors** and sinners were all drawing near to hear
 him.
@@ -555,13 +555,13 @@ she calls together her friends and neighbors, saying,
 
 there is joy before the angels of God over one sinner who repents.”
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The Fourth Sunday after Trinity
 
-Old Testament Reading: Genesis 50:15-21
+ ### 📜 Old Testament Reading: Genesis 50:15-21
 
-R **The Old Testament Reading for the Fourth Sunday after Trinity is of
+🗣️ **The  Old Testament Reading for the Fourth Sunday after Trinity is of
 Moses, from Genesis, chapter 50.**
 
 15 **When Joseph's brothers** saw that their father was dead, they said,
@@ -603,11 +603,11 @@ I will provide for you and your little ones.”
 
 Thus he comforted them and spoke kindly to them.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: Romans 8:18-22
+### 💌 The Epistle Reading: Romans 8:18-22
 
-R **The Epistle Reading from St. Paul’s Letter to the Romans, chapter
+🗣️ **The  Epistle Reading from St. Paul’s Letter to the Romans, chapter
 8.**
 
 18 **For I consider** that the sufferings of this present time
@@ -631,11 +631,11 @@ and obtain the freedom of the glory of the children of God.
 22 For we know that the whole creation has been groaning together in the
 pains of childbirth until now.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Luke 6:36-42
+### ✝️ Holy Gospel: Luke 6:36-42
 
-R **The Holy Gospel according to St. Luke, chapter 6.**
+ 🗣️ **The Holy Gospel according to St. Luke, chapter 6.**
 
 36 **Be merciful**, even as your Father is merciful.
 
@@ -674,13 +674,13 @@ when you yourself do not see the log that is in your own eye?
 You hypocrite, first take the log out of your own eye, and then you will
 see clearly to take out the speck that is in your brother's eye.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The Fifth Sunday after Trinity
 
-Old Testament Reading: 1 Kings 19:11-21
+ ### 📜 Old Testament Reading: 1 Kings 19:11-21
 
-R **The Old Testament Reading for the Fifth Sunday after Trinity is
+🗣️ **The  Old Testament Reading for the Fifth Sunday after Trinity is
 from**
 
 **1 Kings, chapter 19.**
@@ -726,7 +726,7 @@ thrown down your altars, and killed your prophets with the sword,
 
 and I, even I only, am left, and they seek my life, to take it away.”
 
-➽
+ 
 
 15 And the Lord said to him,
 
@@ -774,11 +774,11 @@ and they ate.
 
 Then he arose and went after Elijah and assisted him.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: 1 Peter 3:8-15
+### 💌 The Epistle Reading: 1 Peter 3:8-15
 
-R **The Epistle Reading from St. Peter’s First Letter, chapter 3.**
+🗣️ **The  Epistle Reading from St. Peter’s First Letter, chapter 3.**
 
 8 **Finally**, all of you,
 
@@ -824,11 +824,11 @@ always being prepared to make a defense
 to anyone who asks you for a reason for the hope that is in you; yet do
 it with gentleness and respect.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Luke 5:1-11
+### ✝️ Holy Gospel: Luke 5:1-11
 
-R **The Holy Gospel according to St. Luke, chapter 5.**
+ 🗣️ **The Holy Gospel according to St. Luke, chapter 5.**
 
 1 **On one occasion**,
 
@@ -877,13 +877,13 @@ And Jesus said to Simon,
 
 they left everything and followed him.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The Sixth Sunday after Trinity
 
-Old Testament Reading: Exodus 20:1-17
+ ### 📜 Old Testament Reading: Exodus 20:1-17
 
-R **The Old Testament Reading for the Sixth Sunday after Trinity is of
+🗣️ **The  Old Testament Reading for the Sixth Sunday after Trinity is of
 Moses, from Exodus, chapter 20.**
 
 1 **And God spoke** all these words, saying,
@@ -940,7 +940,7 @@ Therefore the Lord blessed the Sabbath day and made it holy.
 that your days may be long in the land that the Lord your God is giving
 you.
 
-➽
+ 
 
 13 “You shall not murder.
 
@@ -958,11 +958,11 @@ or his female servant, or his ox, or his donkey,
 
 or anything that is your neighbor's.”
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: Romans 6:3-11
+### 💌 The Epistle Reading: Romans 6:3-11
 
-R **The Epistle Reading from St. Paul’s Letter to the Romans, chapter
+🗣️ **The  Epistle Reading from St. Paul’s Letter to the Romans, chapter
 6.**
 
 3 **Do you not know** that all of us who have been baptized into Christ
@@ -1010,11 +1010,11 @@ once for all, but the life he lives he lives to God.
 
 and alive to God in Christ Jesus.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Matthew 5:20-26
+### ✝️ Holy Gospel: Matthew 5:20-26
 
-R **The Holy Gospel according to St. Matthew, chapter 5.**
+ 🗣️ **The Holy Gospel according to St. Matthew, chapter 5.**
 
 20 **For I tell you**,
 
@@ -1054,13 +1054,13 @@ and you be put in prison.
 
 you will never get out until you have paid the last penny.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The Seventh Sunday after Trinity
 
-Old Testament Reading: Genesis 2:7-17
+ ### 📜 Old Testament Reading: Genesis 2:7-17
 
-R **The Old Testament Reading for the Seventh Sunday after Trinity is of
+🗣️ **The  Old Testament Reading for the Seventh Sunday after Trinity is of
 Moses, from Genesis, chapter 2.**
 
 7 **Then the Lord God** formed the man of dust from the ground
@@ -1113,11 +1113,11 @@ to work it and keep it.
 
 for in the day that you eat of it you shall surely die.”
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: Romans 6:19-23
+### 💌 The Epistle Reading: Romans 6:19-23
 
-R **The Epistle Reading from St. Paul’s Letter to the Romans, chapter
+🗣️ **The  Epistle Reading from St. Paul’s Letter to the Romans, chapter
 6.**
 
 19 **I am speaking in human terms**,
@@ -1152,11 +1152,11 @@ the fruit you get leads to sanctification and its end, eternal life.
 
 but the free gift of God is eternal life in Christ Jesus our Lord.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Mark 8:1-9
+### ✝️ Holy Gospel: Mark 8:1-9
 
-R **The Holy Gospel according to St. Mark, chapter 8.**
+ 🗣️ **The Holy Gospel according to St. Mark, chapter 8.**
 
 1 **In those days**,
 
@@ -1202,13 +1202,13 @@ And they took up the broken pieces left over, seven baskets full.
 
 9 And there were about four thousand people.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The Eighth Sunday after Trinity
 
-Old Testament Reading: Jeremiah 23:16-29
+ ### 📜 Old Testament Reading: Jeremiah 23:16-29
 
-R **The Old Testament Reading for the Eighth Sunday after Trinity is
+🗣️ **The  Old Testament Reading for the Eighth Sunday after Trinity is
 from the Prophet Jeremiah, chapter 23.**
 
 16 **Thus says the Lord of hosts**:
@@ -1258,7 +1258,7 @@ and they would have turned them from their evil way,
 
 and from the evil of their deeds.
 
-➽
+ 
 
 23 “Am I a God at hand,
 
@@ -1295,11 +1295,11 @@ What has straw in common with wheat? declares the Lord.
 
 and like a hammer that breaks the rock in pieces?
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: Romans 8:12-17
+### 💌 The Epistle Reading: Romans 8:12-17
 
-R **The Epistle Reading from St. Paul’s Letter to the Romans, chapter
+🗣️ **The  Epistle Reading from St. Paul’s Letter to the Romans, chapter
 8.**
 
 12 **So then**, brothers,
@@ -1326,11 +1326,11 @@ Christ, provided we suffer with him
 
 in order that we may also be glorified with him.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Matthew 7:15-23
+### ✝️ Holy Gospel: Matthew 7:15-23
 
-R **The Holy Gospel according to St. Matthew, chapter 7.**
+ 🗣️ **The Holy Gospel according to St. Matthew, chapter 7.**
 
 15 “**Beware of false prophets**,
 
@@ -1373,13 +1373,13 @@ and do many mighty works in your name?’
 
 ‘I never knew you; depart from me, you workers of lawlessness.’
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The Ninth Sunday after Trinity
 
-Old Testament Reading: 2 Samuel 22:26-34
+ ### 📜 Old Testament Reading: 2 Samuel 22:26-34
 
-R **The Old Testament Reading for the Ninth Sunday after Trinity is
+🗣️ **The  Old Testament Reading for the Ninth Sunday after Trinity is
 from**
 
 **2 Samuel, chapter 22.**
@@ -1422,11 +1422,11 @@ and has made my way blameless.
 
 and set me secure on the heights.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: 1 Corinthians 10:6-13
+### 💌 The Epistle Reading: 1 Corinthians 10:6-13
 
-R **The Epistle Reading from St. Paul’s First Letter to the Corinthians,
+🗣️ **The  Epistle Reading from St. Paul’s First Letter to the Corinthians,
 chapter 10.**
 
 6 **Now these things** took place as examples for us,
@@ -1465,11 +1465,11 @@ but with the temptation he will also provide the way of escape,
 
 that you may be able to endure it.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Luke 16:1-9
+### ✝️ Holy Gospel: Luke 16:1-9
 
-R **The Holy Gospel according to St. Luke, chapter 16.**
+ 🗣️ **The Holy Gospel according to St. Luke, chapter 16.**
 
 1 **He also said to the disciples**,
 
@@ -1528,13 +1528,13 @@ wealth,
 
 so that when it fails they may receive you into the eternal dwellings.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The Tenth Sunday after Trinity
 
-Old Testament Reading: Jeremiah 7:1-11
+ ### 📜 Old Testament Reading: Jeremiah 7:1-11
 
-R **The Old Testament Reading for the Tenth Sunday after Trinity is from
+🗣️ **The  Old Testament Reading for the Tenth Sunday after Trinity is from
 the Prophet Jeremiah, chapter 7.**
 
 1 **The word that came to Jeremiah** from the Lord:
@@ -1577,7 +1577,7 @@ in the land that I gave of old to your fathers forever.
 
 you trust in deceptive words to no avail.
 
-➽
+ 
 
 9 Will you steal, murder, commit adultery,
 
@@ -1596,11 +1596,11 @@ which is called by my name, and say,
 which is called by my name, become a den of robbers in your eyes?
 Behold, I myself have seen it, declares the Lord.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: 1 Corinthians 12:1-11
+### 💌 The Epistle Reading: 1 Corinthians 12:1-11
 
-R **The Epistle Reading from St. Paul’s First Letter to the Corinthians,
+🗣️ **The  Epistle Reading from St. Paul’s First Letter to the Corinthians,
 chapter 12.**
 
 1 **Now concerning spiritual gifts**, brothers,
@@ -1653,11 +1653,11 @@ to another the interpretation of tongues.
 
 who apportions to each one individually as he wills.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Luke 19:41-48
+### ✝️ Holy Gospel: Luke 19:41-48
 
-R **The Holy Gospel according to St. Luke, chapter 19.**
+ 🗣️ **The Holy Gospel according to St. Luke, chapter 19.**
 
 41 **And when he drew near** and saw the city, he wept over it, 42
 saying, “Would that you, even you,
@@ -1698,13 +1698,13 @@ and the principal men of the people were seeking to destroy him,
 
 for all the people were hanging on his words.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The Eleventh Sunday after Trinity
 
-Old Testament Reading: Genesis 4:1-15
+ ### 📜 Old Testament Reading: Genesis 4:1-15
 
-R **The Old Testament Reading for the Eleventh Sunday after Trinity is
+🗣️ **The  Old Testament Reading for the Eleventh Sunday after Trinity is
 of Moses, from Genesis, chapter 4.**
 
 1 **Now Adam knew Eve** his wife, and she conceived and bore Cain,
@@ -1751,7 +1751,7 @@ Cain rose up against his brother Abel and killed him.
 
 He said, “I do not know; am I my brother's keeper?”
 
-➽
+ 
 
 10 And the Lord said,
 
@@ -1793,11 +1793,11 @@ And the Lord put a mark on Cain,
 
 lest any who found him should attack him.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: 1 Corinthians 15:1-10
+### 💌 The Epistle Reading: 1 Corinthians 15:1-10
 
-R **The Epistle Reading from St. Paul’s First Letter to the Corinthians,
+🗣️ **The  Epistle Reading from St. Paul’s First Letter to the Corinthians,
 chapter 15.**
 
 1 **Now I would remind you**, brothers,
@@ -1844,11 +1844,11 @@ I worked harder than any of them, though it was not I,
 
 but the grace of God that is with me.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Luke 18:9-14
+### ✝️ Holy Gospel: Luke 18:9-14
 
-R **The Holy Gospel according to St. Luke, chapter 18.**
+ 🗣️ **The Holy Gospel according to St. Luke, chapter 18.**
 
 9 **He also told this parable** to some who trusted in themselves that
 they were righteous, and treated others with contempt:
@@ -1881,13 +1881,13 @@ For everyone who exalts himself will be humbled,
 
 but the one who humbles himself will be exalted.”
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The Twelfth Sunday after Trinity
 
-Old Testament Reading: Isaiah 29:17-24
+ ### 📜 Old Testament Reading: Isaiah 29:17-24
 
-R **The Old Testament Reading for the Twelfth Sunday after Trinity is
+🗣️ **The  Old Testament Reading for the Twelfth Sunday after Trinity is
 from the Prophet Isaiah, chapter 29.**
 
 17 **Is it not yet** a very little while
@@ -1934,11 +1934,11 @@ and will stand in awe of the God of Israel.
 
 and those who murmur will accept instruction.”
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: 2 Corinthians 3:4-11
+### 💌 The Epistle Reading: 2 Corinthians 3:4-11
 
-R **The Epistle Reading from St. Paul’s Second Letter to the
+🗣️ **The  Epistle Reading from St. Paul’s Second Letter to the
 Corinthians, chapter 3.**
 
 4 **Such is the confidence** that we have through Christ toward God.
@@ -1978,11 +1978,11 @@ because of the glory that surpasses it.
 
 much more will what is permanent have glory.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Mark 7:31-37
+### ✝️ Holy Gospel: Mark 7:31-37
 
-R **The Holy Gospel according to St. Mark, chapter 7.**
+ 🗣️ **The Holy Gospel according to St. Mark, chapter 7.**
 
 31 Then he returned from the region of Tyre
 
@@ -2011,13 +2011,13 @@ But the more he charged them, the more zealously they proclaimed it.
 
 He even makes the deaf hear and the mute speak.”
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The Thirteenth Sunday after Trinity
 
-Old Testament Reading: 2 Chronicles 28:8-15
+ ### 📜 Old Testament Reading: 2 Chronicles 28:8-15
 
-R **The Old Testament Reading for the Thirteenth Sunday after Trinity is
+🗣️ **The  Old Testament Reading for the Thirteenth Sunday after Trinity is
 from 2 Chronicles, chapter 28.**
 
 8 **The men of Israel** took captive 200,000 of their relatives,
@@ -2061,7 +2061,7 @@ and Amasa {*uh-MAY-suh*} the son of Hadlai {*HAD-lay*},
 
 stood up against those who were coming from the war 13 and said to them,
 
-➽
+ 
 
 “You shall not bring the captives in here,
 
@@ -2095,11 +2095,11 @@ the city of palm trees.
 
 Then they returned to Samaria.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: Galatians 3:15-22
+### 💌 The Epistle Reading: Galatians 3:15-22
 
-R **The Epistle Reading from St. Paul’s Letter to the Galatians, chapter
+🗣️ **The  Epistle Reading from St. Paul’s Letter to the Galatians, chapter
 3.**
 
 15 **To give a human example**, brothers:
@@ -2151,11 +2151,11 @@ so that the promise by faith in Jesus Christ
 
 might be given to those who believe.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Luke 10:23-37
+### ✝️ Holy Gospel: Luke 10:23-37
 
-R **The Holy Gospel according to St. Luke, chapter 10.**
+ 🗣️ **The Holy Gospel according to St. Luke, chapter 10.**
 
 23 **Then turning to the disciples** he said privately,
 
@@ -2207,7 +2207,7 @@ and departed, leaving him half dead.
 
 and when he saw him he passed by on the other side.
 
-➽
+ 
 
 32 So likewise a Levite,
 
@@ -2241,13 +2241,13 @@ proved to be a neighbor to the man who fell among the robbers?”
 
 And Jesus said to him, “You go, and do likewise.”
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The Fourteenth Sunday after Trinity
 
-Old Testament Reading: Proverbs 4:10-23
+ ### 📜 Old Testament Reading: Proverbs 4:10-23
 
-R **The Old Testament Reading for the Fourteenth Sunday after Trinity is
+🗣️ **The  Old Testament Reading for the Fourteenth Sunday after Trinity is
 from Proverbs, chapter 4.**
 
 10 **Hear, my son,** and accept my words,
@@ -2296,11 +2296,11 @@ flesh.
 
 for from it flow the springs of life.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: Galatians 5:16-24
+### 💌 The Epistle Reading: Galatians 5:16-24
 
-R **The Epistle Reading from St. Paul’s Letter to the Galatians, chapter
+🗣️ **The  Epistle Reading from St. Paul’s Letter to the Galatians, chapter
 5.**
 
 16 **But I say**, walk by the Spirit,
@@ -2349,11 +2349,11 @@ against such things there is no law.
 
 have crucified the flesh with its passions and desires.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Luke 17:11-19
+### ✝️ Holy Gospel: Luke 17:11-19
 
-R **The Holy Gospel according to St. Luke, chapter 17.**
+ 🗣️ **The Holy Gospel according to St. Luke, chapter 17.**
 
 11 **On the way to Jerusalem** he was passing along
 
@@ -2394,9 +2394,9 @@ foreigner?” 19 And he said to him,
 
 # The Fifteenth Sunday after Trinity
 
-Old Testament Reading: 1 Kings 17:8-16
+ ### 📜 Old Testament Reading: 1 Kings 17:8-16
 
-R **The Old Testament Reading for the Fifteenth Sunday after Trinity is
+🗣️ **The  Old Testament Reading for the Fifteenth Sunday after Trinity is
 from 1 Kings, chapter 17.**
 
 8 **Then the word of the Lord** came to him,
@@ -2449,11 +2449,11 @@ And she and he and her household ate for many days. 16 The jar of flour
 was not spent, neither did the jug of oil become empty, according to the
 word of the Lord that he spoke by Elijah.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: Galatians 5:25-6:10
+### 💌 The Epistle Reading: Galatians 5:25-6:10
 
-R **The Epistle Reading from St. Paul’s Letter to the Galatians,
+🗣️ **The  Epistle Reading from St. Paul’s Letter to the Galatians,
 chapters 5 and 6.**
 
 25 **If we live by the Spirit**, let us also keep in step with the
@@ -2501,11 +2501,11 @@ let us do good to everyone,
 
 and especially to those who are of the household of faith.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Matthew 6:24-34
+### ✝️ Holy Gospel: Matthew 6:24-34
 
-R **The Holy Gospel according to St. Matthew, chapter 6.**
+ 🗣️ **The Holy Gospel according to St. Matthew, chapter 6.**
 
 24 “**No one can serve two masters**,
 
@@ -2565,9 +2565,9 @@ own trouble.
 
 # The Sixteenth Sunday after Trinity
 
-Old Testament Reading: 1 Kings 17:17-24
+ ### 📜 Old Testament Reading: 1 Kings 17:17-24
 
-R **The Old Testament Reading for the Sixteenth Sunday after Trinity is
+🗣️ **The  Old Testament Reading for the Sixteenth Sunday after Trinity is
 from 1 Kings, chapter 17.**
 
 17 **After this** the son of the woman, the mistress of the house,
@@ -2606,11 +2606,11 @@ And Elijah said, “See, your son lives.”
 
 and that the word of the Lord in your mouth is truth.”
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: Ephesians 3:13-21
+### 💌 The Epistle Reading: Ephesians 3:13-21
 
-R **The Epistle Reading from St. Paul’s Letter to the Ephesians, chapter
+🗣️ **The  Epistle Reading from St. Paul’s Letter to the Ephesians, chapter
 3.**
 
 13 **So I ask you** not to lose heart over what I am suffering for you,
@@ -2646,11 +2646,11 @@ according to the power at work within us,
 
 throughout all generations, forever and ever. Amen.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Luke 7:11-17
+### ✝️ Holy Gospel: Luke 7:11-17
 
-R **The Holy Gospel according to St. Luke, chapter 7.**
+ 🗣️ **The Holy Gospel according to St. Luke, chapter 7.**
 
 11 **Soon afterward** he went to a town called Nain,
 
@@ -2690,9 +2690,9 @@ and all the surrounding country.
 
 # The Seventeenth Sunday after Trinity
 
-Old Testament Reading: Proverbs 25:6-14
+ ### 📜 Old Testament Reading: Proverbs 25:6-14
 
-R **The Old Testament Reading for the Seventeenth Sunday after Trinity
+🗣️ **The  Old Testament Reading for the Seventeenth Sunday after Trinity
 is from Proverbs, chapter 25.**
 
 6 **Do not put yourself forward** in the king's presence
@@ -2733,11 +2733,11 @@ he refreshes the soul of his masters.
 
 is a man who boasts of a gift he does not give.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: Ephesians 4:1-6
+### 💌 The Epistle Reading: Ephesians 4:1-6
 
-R **The Epistle Reading from St. Paul’s Letter to the Ephesians, chapter
+🗣️ **The  Epistle Reading from St. Paul’s Letter to the Ephesians, chapter
 4.**
 
 1 **I therefore**, a prisoner for the Lord,
@@ -2764,11 +2764,11 @@ one baptism,
 
 6 one God and Father of all, who is over all and through all and in all.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Luke 14:1-11
+### ✝️ Holy Gospel: Luke 14:1-11
 
-R **The Holy Gospel according to St. Luke, chapter 14.**
+ 🗣️ **The Holy Gospel according to St. Luke, chapter 14.**
 
 1 **One Sabbath**,
 
@@ -2825,9 +2825,9 @@ humbles himself will be exalted.”
 
 # The Eighteenth Sunday after Trinity
 
-Old Testament Reading: Deuteronomy 10:12–21
+ ### 📜 Old Testament Reading: Deuteronomy 10:12–21
 
-R **The Old Testament Reading for the Eighteenth Sunday after Trinity is
+🗣️ **The  Old Testament Reading for the Eighteenth Sunday after Trinity is
 of Moses, from Deuteronomy, chapter 10.**
 
 12 “**And now, Israel**,
@@ -2872,7 +2872,7 @@ who is not partial and takes no bribe.
 
 and loves the sojourner, giving him food and clothing.
 
-➽
+ 
 
 19 Love the sojourner,
 
@@ -2892,11 +2892,11 @@ who has done for you these great
 
 and terrifying things that your eyes have seen.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: 1 Corinthians 1:4-9
+### 💌 The Epistle Reading: 1 Corinthians 1:4-9
 
-R **The Epistle Reading from St. Paul’s First Letter to the Corinthians,
+🗣️ **The  Epistle Reading from St. Paul’s First Letter to the Corinthians,
 chapter 1.**
 
 4 **I give thanks** to my God always for you
@@ -2920,11 +2920,11 @@ by whom you were called into the fellowship of his Son,
 
 Jesus Christ our Lord.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Matthew 22:34-46
+### ✝️ Holy Gospel: Matthew 22:34-46
 
-R **The Holy Gospel according to St. Matthew, chapter 22.**
+ 🗣️ **The Holy Gospel according to St. Matthew, chapter 22.**
 
 34 **But when the Pharisees** heard that he had silenced the Sadducees,
 
@@ -2981,9 +2981,9 @@ anyone dare to ask him any more questions.
 
 # The Nineteenth Sunday after Trinity
 
-Old Testament Reading: Genesis 28:10-17
+ ### 📜 Old Testament Reading: Genesis 28:10-17
 
-R **The Old Testament Reading for the Nineteenth Sunday after Trinity is
+🗣️ **The  Old Testament Reading for the Nineteenth Sunday after Trinity is
 of Moses, from Genesis, chapter 28.**
 
 10 **Jacob left Beersheba** and went toward Haran.
@@ -3029,7 +3029,7 @@ and will bring you back to this land.
 
 For I will not leave you until I have done what I have promised you.”
 
-➽
+ 
 
 16 Then Jacob awoke from his sleep and said,
 
@@ -3043,11 +3043,11 @@ This is none other than the house of God,
 
 and this is the gate of heaven.”
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: Ephesians 4:22-28.
+### 💌 The Epistle Reading: Ephesians 4:22-28.
 
-R **The Epistle Reading from St. Paul’s Letter to the Ephesians, chapter
+🗣️ **The  Epistle Reading from St. Paul’s Letter to the Ephesians, chapter
 4.**
 
 22 **Put off your old self**,
@@ -3084,11 +3084,11 @@ doing honest work with his own hands,
 
 so that he may have something to share with anyone in need.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Matthew 9:1-8
+### ✝️ Holy Gospel: Matthew 9:1-8
 
-R **The Holy Gospel according to St. Matthew, chapter 9.**
+ 🗣️ **The Holy Gospel according to St. Matthew, chapter 9.**
 
 1 **And getting into a boat**
 
@@ -3132,9 +3132,9 @@ and they glorified God, who had given such authority to men.
 
 # The Twentieth Sunday after Trinity
 
-Old Testament Reading: Isaiah 55:1-9
+ ### 📜 Old Testament Reading: Isaiah 55:1-9
 
-R **The Old Testament Reading for the Twentieth Sunday after Trinity is
+🗣️ **The  Old Testament Reading for the Twentieth Sunday after Trinity is
 from the Prophet Isaiah, chapter 55.**
 
 1 “**Come, everyone who thirsts,** come to the waters;
@@ -3189,11 +3189,11 @@ so are my ways higher than your ways
 
 and my thoughts than your thoughts.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: Ephesians 5:15-21
+### 💌 The Epistle Reading: Ephesians 5:15-21
 
-R **The Epistle Reading from St. Paul’s Letter to the Ephesians, chapter
+🗣️ **The  Epistle Reading from St. Paul’s Letter to the Ephesians, chapter
 5.**
 
 15 **Look carefully** then how you walk,
@@ -3222,11 +3222,11 @@ in the name of our Lord Jesus Christ,
 
 21 submitting to one another out of reverence for Christ.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Matthew 22:1-14
+### ✝️ Holy Gospel: Matthew 22:1-14
 
-R **The Holy Gospel according to St. Matthew, chapter 22.**
+ 🗣️ **The Holy Gospel according to St. Matthew, chapter 22.**
 
 1 **And again Jesus spoke** to them in parables, saying,
 
@@ -3280,7 +3280,7 @@ So the wedding hall was filled with guests.
 
 he saw there a man who had no wedding garment.
 
-➽
+ 
 
 12 And he said to him,
 
@@ -3300,9 +3300,9 @@ In that place there will be weeping and gnashing of teeth.’
 
 # The Twenty-first Sunday after Trinity
 
-Old Testament Reading: Genesis 1:1-2:3
+ ### 📜 Old Testament Reading: Genesis 1:1-2:3
 
-R **The Old Testament Reading for the Twenty-first Sunday after Trinity
+🗣️ **The  Old Testament Reading for the Twenty-first Sunday after Trinity
 is of Moses, from Genesis, chapters 1 and 2.**
 
 1 **In the beginning**,
@@ -3352,7 +3352,7 @@ and the waters that were gathered together he called Seas.
 
 And God saw that it was good.
 
-➽
+ 
 
 11 And God said,
 
@@ -3419,7 +3419,7 @@ good.
 multiply on the earth.” 23 And there was evening and there was morning,
 the fifth day.
 
-➽
+ 
 
 24 And God said,
 
@@ -3481,11 +3481,11 @@ and he rested on the seventh day from all his work that he had done. 3
 So God blessed the seventh day and made it holy, because on it God
 rested from all his work that he had done in creation.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: Ephesians 6:10-17
+### 💌 The Epistle Reading: Ephesians 6:10-17
 
-R **The Epistle Reading from St. Paul’s Letter to the Ephesians, chapter
+🗣️ **The  Epistle Reading from St. Paul’s Letter to the Ephesians, chapter
 6.**
 
 10 **Finally,** be strong in the Lord and in the strength of his might.
@@ -3524,11 +3524,11 @@ with which you can extinguish all the flaming darts of the evil one;
 
 and the sword of the Spirit, which is the word of God.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: John 4:46-54
+### ✝️ Holy Gospel: John 4:46-54
 
-R **The Holy Gospel according to St. John, chapter 4.**
+ 🗣️ **The Holy Gospel according to St. John, chapter 4.**
 
 46 **So he came again** to Cana in Galilee,
 
@@ -3577,9 +3577,9 @@ when he had come from Judea to Galilee.
 
 # The Twenty-second Sunday after Trinity
 
-Old Testament Reading: Micah 6:6-8
+ ### 📜 Old Testament Reading: Micah 6:6-8
 
-R **The Old Testament Reading for the Twenty-second Sunday after Trinity
+🗣️ **The  Old Testament Reading for the Twenty-second Sunday after Trinity
 is from the Prophet Micah, chapter 6.**
 
 6 “**With what** shall I come before the Lord,
@@ -3606,11 +3606,11 @@ but to do justice, and to love kindness,
 
 and to walk humbly with your God?
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: Philippians 1:3-11
+### 💌 The Epistle Reading: Philippians 1:3-11
 
-R **The Epistle Reading from St. Paul’s Letter to the Philippians,
+🗣️ **The  Epistle Reading from St. Paul’s Letter to the Philippians,
 chapter 1.**
 
 3 **I thank my God** in all my remembrance of you,
@@ -3651,11 +3651,11 @@ and so be pure and blameless for the day of Christ,
 
 that comes through Jesus Christ, to the glory and praise of God.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Matthew 18:21-35
+### ✝️ Holy Gospel: Matthew 18:21-35
 
-R **The Holy Gospel according to St. Matthew, chapter 18.**
+ 🗣️ **The Holy Gospel according to St. Matthew, chapter 18.**
 
 21 **Then Peter** came up and said to him,
 
@@ -3706,7 +3706,7 @@ he began to choke him, saying, ‘Pay what you owe.’
 30 He refused and went and put him in prison until he should pay the
 debt.
 
-➽
+ 
 
 31 When his fellow servants saw what had taken place,
 
@@ -3735,9 +3735,9 @@ if you do not forgive your brother from your heart.”
 
 # The Twenty-third Sunday after Trinity
 
-Old Testament Reading: Proverbs 8:11-22
+ ### 📜 Old Testament Reading: Proverbs 8:11-22
 
-R **The Old Testament Reading for the Twenty-third Sunday after Trinity
+🗣️ **The  Old Testament Reading for the Twenty-third Sunday after Trinity
 is from Proverbs, chapter 8.**
 
 11 **For wisdom** is better than jewels,
@@ -3776,11 +3776,11 @@ and filling their treasuries.
 
 the first of his acts of old.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: Philippians 3:17-21
+### 💌 The Epistle Reading: Philippians 3:17-21
 
-R **The Epistle Reading from St. Paul’s Letter to the Philippians,
+🗣️ **The  Epistle Reading from St. Paul’s Letter to the Philippians,
 chapter 3.**
 
 17 **Brothers**, join in imitating me,
@@ -3811,11 +3811,11 @@ the Lord Jesus Christ,
 
 by the power that enables him even to subject all things to himself.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Matthew 22:15-22
+### ✝️ Holy Gospel: Matthew 22:15-22
 
-R **The Holy Gospel according to St. Matthew, chapter 22.**
+ 🗣️ **The Holy Gospel according to St. Matthew, chapter 22.**
 
 15 **Then the Pharisees** went
 
@@ -3864,9 +3864,9 @@ And they left him and went away.
 
 # The Twenty-fourth Sunday after Trinity
 
-Old Testament Reading: Isaiah 51:9-16
+ ### 📜 Old Testament Reading: Isaiah 51:9-16
 
-R **The Old Testament Reading for the Twenty-fourth Sunday after Trinity
+🗣️ **The  Old Testament Reading for the Twenty-fourth Sunday after Trinity
 is from the Prophet Isaiah, chapter 51.**
 
 9 **Awake, awake**, put on strength, O arm of the Lord;
@@ -3913,7 +3913,7 @@ he shall not die and go down to the pit,
 
 neither shall his bread be lacking.
 
-➽
+ 
 
 15 I am the Lord your God,
 
@@ -3931,11 +3931,11 @@ and laying the foundations of the earth,
 
 and saying to Zion, ‘You are my people.’”
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: Colossians 1:9-14
+### 💌 The Epistle Reading: Colossians 1:9-14
 
-R **The Epistle Reading from St. Paul’s Letter to the Colossians,
+🗣️ **The  Epistle Reading from St. Paul’s Letter to the Colossians,
 chapter 1.**
 
 9 **And so**, from the day we heard,
@@ -3964,11 +3964,11 @@ and transferred us to the kingdom of his beloved Son,
 
 14 in whom we have redemption, the forgiveness of sins.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-****Holy Gospel: Matthew 9:18-26****
+****### ✝️ Holy Gospel: Matthew 9:18-26****
 
-R **The Holy Gospel according to St. Matthew, chapter 9.**
+ 🗣️ **The Holy Gospel according to St. Matthew, chapter 9.**
 
 18 **While he was saying these things** to them,
 
@@ -4017,9 +4017,9 @@ he went in and took her by the hand, and the girl arose.
 
 # The Twenty-fifth Sunday after Trinity
 
-Old Testament Reading: Exodus 32:1-20
+ ### 📜 Old Testament Reading: Exodus 32:1-20
 
-R **The Old Testament Reading for the Twenty-fifth Sunday after Trinity
+🗣️ **The  Old Testament Reading for the Twenty-fifth Sunday after Trinity
 is of Moses, from Exodus, chapter 32.**
 
 1 **When the people** saw that Moses delayed to come down from the
@@ -4076,7 +4076,7 @@ They have made for themselves a golden calf and have worshiped it and
 sacrificed to it and said, ‘These are your gods, O Israel, who brought
 you up out of the land of Egypt!’”
 
-➽
+ 
 
 9 And the Lord said to Moses,
 
@@ -4133,11 +4133,11 @@ hands and broke them at the foot of the mountain. 20 He took the calf
 that they had made and burned it with fire and ground it to powder and
 scattered it on the water and made the people of Israel drink it.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: 1 Thessalonians 4:13-18
+### 💌 The Epistle Reading: 1 Thessalonians 4:13-18
 
-R **The Epistle Reading from St. Paul’s First Letter to the
+🗣️ **The  Epistle Reading from St. Paul’s First Letter to the
 Thessalonians, chapter 4.**
 
 13 **But we do not want you to be uninformed**, brothers,
@@ -4173,11 +4173,11 @@ and so we will always be with the Lord.
 
 18 Therefore encourage one another with these words.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Matthew 24:15-28
+### ✝️ Holy Gospel: Matthew 24:15-28
 
-R **The Holy Gospel according to St. Matthew, chapter 24.**
+ 🗣️ **The Holy Gospel according to St. Matthew, chapter 24.**
 
 15 “**So when you** see the abomination of desolation
 
@@ -4230,9 +4230,9 @@ west, so will be the coming of the Son of Man.
 
 # The Twenty-sixth Sunday after Trinity
 
-Old Testament Reading: Daniel 7:9-14
+ ### 📜 Old Testament Reading: Daniel 7:9-14
 
-R **The Old Testament Reading for the Twenty-sixth Sunday after Trinity
+🗣️ **The  Old Testament Reading for the Twenty-sixth Sunday after Trinity
 is from the Prophet Daniel, chapter 7.**
 
 9 “**As I looked**, thrones were placed, and the Ancient of Days took
@@ -4279,11 +4279,11 @@ his dominion is an everlasting dominion, which shall not pass away,
 
 and his kingdom one that shall not be destroyed.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: 2 Peter 3:3-14
+### 💌 The Epistle Reading: 2 Peter 3:3-14
 
-R **The Epistle Reading from St. Peter’s Second Letter, chapter 3.**
+🗣️ **The  Epistle Reading from St. Peter’s Second Letter, chapter 3.**
 
 3 **knowing this** first of all,
 
@@ -4334,7 +4334,7 @@ and the heavenly bodies will be burned up and dissolved,
 
 and the earth and the works that are done on it will be exposed.
 
-➽
+ 
 
 11 Since all these things are thus to be dissolved,
 
@@ -4355,11 +4355,11 @@ since you are waiting for these,
 
 be diligent to be found by him without spot or blemish, and at peace.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Matthew 25:31-46
+### ✝️ Holy Gospel: Matthew 25:31-46
 
-R **The Holy Gospel according to St. Matthew, chapter 25.**
+ 🗣️ **The Holy Gospel according to St. Matthew, chapter 25.**
 
 31 “**When the Son of Man** comes in his glory, and all the angels with
 him,
@@ -4408,7 +4408,7 @@ or naked and clothe you?
 ‘Truly, I say to you, as you did it to one of the least of these my
 brothers, you did it to me.’
 
-➽
+ 
 
 41 “Then he will say to those on his left,
 
@@ -4450,9 +4450,9 @@ but the righteous into eternal life.”
 
 ## Christ the King
 
-Old Testament Reading: Isaiah 65:17-25
+ ### 📜 Old Testament Reading: Isaiah 65:17-25
 
-R **The Old Testament Reading for Christ the King Sunday is from the
+🗣️ **The  Old Testament Reading for Christ the King Sunday is from the
 Prophet Isaiah, chapter 65.**
 
 17 “**For behold**, I create new heavens and a new earth,
@@ -4506,11 +4506,11 @@ food.
 
 They shall not hurt or destroy in all my holy mountain,” says the Lord.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: 1 Thessalonians 5:1-11
+### 💌 The Epistle Reading: 1 Thessalonians 5:1-11
 
-R **The Epistle Reading from St. Paul’s First Letter to the
+🗣️ **The  Epistle Reading from St. Paul’s First Letter to the
 Thessalonians, chapter 5.**
 
 1 **Now concerning the times** and the seasons, brothers,
@@ -4561,11 +4561,11 @@ so that whether we are awake or asleep we might live with him.
 
 just as you are doing.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Matthew 25:1-13
+### ✝️ Holy Gospel: Matthew 25:1-13
 
-R **The Holy Gospel according to St. Matthew, chapter 25.**
+ 🗣️ **The Holy Gospel according to St. Matthew, chapter 25.**
 
 1 “**Then the kingdom of heaven** will be like ten virgins
 
@@ -4615,4 +4615,4 @@ and the door was shut.
 
 13 Watch therefore, for you know neither the day nor the hour.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**

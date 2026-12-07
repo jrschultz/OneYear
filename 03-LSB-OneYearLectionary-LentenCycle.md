@@ -1,8 +1,8 @@
 # Ash Wednesday
 
-Old Testament Reading: Joel 2:12–19
+### 📜 Old Testament Reading: Joel 2:12–19
 
-R **The Old Testament Reading for Ash Wednesday is from the Prophet
+🗣️ **The Old Testament Reading for Ash Wednesday is from the Prophet
 Joel, chapter 2.**
 
 “**Yet even now,**” declares the Lord, “return to me with all your
@@ -57,11 +57,11 @@ satisfied;
 
 and I will no more make you a reproach among the nations.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: 2 Peter 1:2–11
+### 💌 The Epistle Reading: 2 Peter 1:2–11
 
-R **The Epistle Reading from St. Peter’s Second Letter, chapter 1.**
+🗣️ **The Epistle Reading from St. Peter’s Second Letter, chapter 1.**
 
 2 **May grace** and peace be multiplied to you in the knowledge of God
 and of Jesus our Lord.
@@ -107,11 +107,11 @@ and election, for if you practice these qualities you will never fall.
 11 For in this way there will be richly provided for you an entrance
 into the eternal kingdom of our Lord and Savior Jesus Christ.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Matthew 6:1–6, 16–21
+### ✝️ Holy Gospel: Matthew 6:1–6, 16–21
 
-R **The Holy Gospel according to St. Matthew, chapter 6.**
+🗣️ **The Holy Gospel according to St. Matthew, chapter 6.**
 
 1 \[**Jesus said**\] “Beware of practicing your righteousness before
 other people in order to be seen by them, for then you will have no
@@ -160,7 +160,7 @@ seen by others but by your Father who is in secret.
 
 And your Father who sees in secret will reward you.
 
-➽
+ 
 
 19 “Do not lay up for yourselves treasures on earth,
 
@@ -173,15 +173,15 @@ and steal.
 
 21 For where your treasure is, there your heart will be also.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The First Sunday in Lent
 
 ## Invocabit
 
-Old Testament Reading: Genesis 3:1–21
+### 📜 Old Testament Reading: Genesis 3:1–21
 
-R **The Old Testament Reading for the First Sunday in Lent is of Moses,
+🗣️ **The Old Testament Reading for the First Sunday in Lent is of Moses,
 from Genesis, chapter 3.**
 
 1 **Now the serpent** was more crafty than any other beast of the field
@@ -227,7 +227,7 @@ presence of the Lord God among the trees of the garden.
 naked, and I hid myself.”
 
 11 He said, “Who told you that you were naked? Have you eaten of the
-tree of which I commanded you not to eat?” ➽
+tree of which I commanded you not to eat?”  
 
 12 The man said,
 
@@ -293,11 +293,11 @@ for you are dust, and to dust you shall return.”
 living. 21 And the Lord God made for Adam and for his wife garments of
 skins and clothed them.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: 2 Corinthians 6:1-10
+### 💌 The Epistle Reading: 2 Corinthians 6:1-10
 
-R **The Epistle Reading from St. Paul’s Second Letter to the
+🗣️ **The Epistle Reading from St. Paul’s Second Letter to the
 Corinthians, chapter 6.**
 
 1 **Working together** with him, then, we appeal to you not to receive
@@ -345,11 +345,11 @@ as punished, and yet not killed;
 
 as having nothing, yet possessing everything.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Matthew 4:1-11
+### ✝️ Holy Gospel: Matthew 4:1-11
 
-R **The Holy Gospel according to St. Matthew, chapter 4.**
+🗣️ **The Holy Gospel according to St. Matthew, chapter 4.**
 
 1 **Then Jesus** was led up by the Spirit into the wilderness
 
@@ -409,18 +409,18 @@ and showed him all the kingdoms of the world and their glory.
 11 Then the devil left him, and behold, angels came and were ministering
 to him.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The Second Sunday in Lent
 
 ## Reminiscere
 
-Old Testament Reading: Genesis 32:22–32
+### 📜 Old Testament Reading: Genesis 32:22–32
 
-R **The Old Testament Reading for the Second Sunday in Lent is of Moses,
+🗣️ **The Old Testament Reading for the Second Sunday in Lent is of Moses,
 from Genesis, chapter 32.**
 
-22 **The same night** he arose and took his two wives,
+22 🗣️ **The same night** he arose and took his two wives,
 
 his two female servants, and his eleven children,
 
@@ -463,7 +463,7 @@ prevailed.” 29 Then Jacob asked him,
 
 But he said,
 
-“Why is it that you ask my name?” And there he blessed him. ➽
+“Why is it that you ask my name?” And there he blessed him.  
 
 30 So Jacob called the name of the place Peniel, saying,
 
@@ -481,9 +481,9 @@ Jacob's hip on the sinew of the thigh.
 
 **This is the **Word** of the Lord.**
 
-The Epistle Reading: 1 Thessalonians 4:1-7
+### 💌 The Epistle Reading: 1 Thessalonians 4:1-7
 
-R **The Epistle Reading from St. Paul’s First Letter to the
+🗣️ **The Epistle Reading from St. Paul’s First Letter to the
 Thessalonians, chapter 4.**
 
 1 **Finally, then, brothers**,
@@ -518,9 +518,9 @@ as we told you beforehand and solemnly warned you.
 
 **This is the **Word** of the Lord.**
 
-Holy Gospel: Matthew 15:21-28
+### ✝️ Holy Gospel: Matthew 15:21-28
 
-R **The Holy Gospel according to St. Matthew, chapter 15.**
+🗣️ **The Holy Gospel according to St. Matthew, chapter 15.**
 
 21 **And Jesus** went away from there
 
@@ -566,13 +566,13 @@ Let it be done for you as you desire.”
 
 And her daughter was healed instantly.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The Third Sunday in Lent
 
-Old Testament Reading: Exodus 8:16–24
+### 📜 Old Testament Reading: Exodus 8:16–24
 
-R **The Old Testament Reading for the Third Sunday in Lent is of Moses,
+🗣️ **The Old Testament Reading for the Third Sunday in Lent is of Moses,
 from Exodus, chapter 8.**
 
 16 **Then the Lord said to Moses**,
@@ -617,7 +617,7 @@ as he goes out to the water, and say to him,
 
 that they may serve me.
 
-➽
+ 
 
 21 Or else,
 
@@ -654,9 +654,9 @@ flies.
 
 **This is the **Word** of the Lord.**
 
-The Epistle Reading: Ephesians 5:1-9
+### 💌 The Epistle Reading: Ephesians 5:1-9
 
-R **The Epistle Reading from St. Paul’s Letter to the Ephesians, chapter
+🗣️ **The Epistle Reading from St. Paul’s Letter to the Ephesians, chapter
 5.**
 
 1 **Therefore be imitators of God**, as beloved children.
@@ -701,9 +701,9 @@ true).
 
 **This is the Word of the Lord.**
 
-Holy Gospel: Luke 11:14-28
+### ✝️ Holy Gospel: Luke 11:14-28
 
-R **The Holy Gospel according to St. Luke, chapter 11.**
+🗣️ **The Holy Gospel according to St. Luke, chapter 11.**
 
 14 **Now** he was casting out a demon that was mute.
 
@@ -757,7 +757,7 @@ with me scatters.
 it passes through waterless places seeking rest, and finding none it
 says, ‘I will return to my house from which I came.’
 
-➽
+ 
 
 25 And when it comes, it finds the house swept and put in order.
 
@@ -779,15 +779,15 @@ and the breasts at which you nursed!”
 
 “Blessed rather are those who hear the word of God and keep it!”
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The Fourth Sunday in Lent
 
 ## Laetare
 
-Old Testament Reading: Exodus 16:2–21
+### 📜 Old Testament Reading: Exodus 16:2–21
 
-R **The Old Testament Reading for the Fourth Sunday in Lent is of Moses,
+🗣️ **The Old Testament Reading for the Fourth Sunday in Lent is of Moses,
 from Exodus, chapter 16.**
 
 2 **And the whole congregation** of the people of Israel grumbled
@@ -844,7 +844,7 @@ that you grumble against him—what are we?
 
 Your grumbling is not against us but against the Lord.”
 
-➽
+ 
 
 9 Then Moses said to Aaron,
 
@@ -915,9 +915,9 @@ as much as he could eat; but when the sun grew hot, it melted.
 
 **This is the Word of the Lord.**
 
-The Epistle Reading: Galatians 4:21-31
+### 💌 The Epistle Reading: Galatians 4:21-31
 
-R **The Epistle Reading from St. Paul’s Letter to the Galatians, chapter
+🗣️ **The Epistle Reading from St. Paul’s Letter to the Galatians, chapter
 4.**
 
 21 **Tell me**,
@@ -977,9 +977,9 @@ shall not inherit with the son of the free woman.”
 
 **This is the Word of the Lord.**
 
-Holy Gospel: John 6:1-15
+### ✝️ Holy Gospel: John 6:1-15
 
-R **The Holy Gospel according to St. John, chapter 6.**
+🗣️ **The Holy Gospel according to St. John, chapter 6.**
 
 1 **After this** Jesus went away to the other side of the Sea of
 Galilee,
@@ -1032,7 +1032,7 @@ So also the fish, as much as they wanted.
 
 “Gather up the leftover fragments, that nothing may be lost.”
 
-➽
+ 
 
 13 So they gathered them up
 
@@ -1056,9 +1056,9 @@ Jesus withdrew again to the mountain by himself.
 
 ## Judica
 
-Old Testament Reading: Genesis 22:1–14
+### 📜 Old Testament Reading: Genesis 22:1–14
 
-R **The Old Testament Reading for the Fifth Sunday in Lent is of Moses,
+🗣️ **The Old Testament Reading for the Fifth Sunday in Lent is of Moses,
 from Genesis, chapter 22.**
 
 1 **After these things** God tested Abraham and said to him,
@@ -1116,7 +1116,7 @@ Abraham built the altar there and laid the wood in order
 
 and bound Isaac his son and laid him on the altar, on top of the wood.
 
-➽
+ 
 
 10 Then Abraham reached out his hand and took the knife to slaughter his
 son.
@@ -1149,9 +1149,9 @@ as it is said to this day,
 
 **This is the Word of the Lord.**
 
-The Epistle Reading: Hebrews 9:11-15
+### 💌 The Epistle Reading: Hebrews 9:11-15
 
-R **The Epistle Reading from Hebrews, chapter 9.**
+🗣️ **The Epistle Reading from Hebrews, chapter 9.**
 
 11 **But when Christ** appeared
 
@@ -1195,9 +1195,9 @@ from the transgressions committed under the first covenant.
 
 **This is the Word of the Lord.**
 
-Holy Gospel: John 8:46-59
+### ✝️ Holy Gospel: John 8:46-59
 
-R **The Holy Gospel according to St. John, chapter 8.**
+🗣️ **The Holy Gospel according to St. John, chapter 8.**
 
 46 **Which one of you** convicts me of sin?
 
@@ -1252,7 +1252,7 @@ If I were to say that I do not know him, I would be a liar like you,
 
 but I do know him and I keep his word.
 
-➽
+ 
 
 56 Your father Abraham rejoiced that he would see my day.
 
@@ -1278,9 +1278,9 @@ but Jesus hid himself and went out of the temple.
 
 ## Palmarum
 
-Old Testament Reading: Zechariah 9:9-12
+### 📜 Old Testament Reading: Zechariah 9:9-12
 
-R **The Old Testament Reading for Palm Sunday is from the Prophet
+🗣️ **The Old Testament Reading for Palm Sunday is from the Prophet
 Zechariah, chapter 9.**
 
 9 **Rejoice greatly**, O daughter of Zion!
@@ -1317,9 +1317,9 @@ today I declare that I will restore to you double.
 
 **This is the Word of the Lord.**
 
-The Epistle Reading: Philippians 2:5-11
+### 💌 The Epistle Reading: Philippians 2:5-11
 
-R **The Epistle Reading from St. Paul’s Letter to the Philippians,
+🗣️ **The Epistle Reading from St. Paul’s Letter to the Philippians,
 chapter 2.**
 
 5 **Have this mind** among yourselves,
@@ -1353,11 +1353,11 @@ to the glory of God the Father.
 
 **This is the Word of the Lord.**
 
-Holy Gospel: John 12:12-19
+### ✝️ Holy Gospel: John 12:12-19
 
-R **The Holy Gospel according to St. John, chapter 12.**
+🗣️ **The Holy Gospel according to St. John, chapter 12.**
 
-12 **The next day** the large crowd that had come to the feast
+12 🗣️ **The next day** the large crowd that had come to the feast
 
 heard that Jesus was coming to Jerusalem.
 
@@ -1398,16 +1398,16 @@ Look,
 
 the world has gone after him.”
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # Maundy Thursday
 
-Old Testament Reading: Exodus 12:1–14
+### 📜 Old Testament Reading: Exodus 12:1–14
 
-R **The Old Testament Reading for Maundy Thursday is of Moses, from
+🗣️ **The Old Testament Reading for Maundy Thursday is of Moses, from
 Exodus, chapter 12.**
 
-1 **The Lord said** to Moses and Aaron in the land of Egypt,
+1 🗣️ **The Lord said** to Moses and Aaron in the land of Egypt,
 
 2 “This month shall be for you the beginning of months.
 
@@ -1461,7 +1461,7 @@ and your staff in your hand.
 
 And you shall eat it in haste. It is the Lord's Passover.
 
-➽
+ 
 
 12 For I will pass through the land of Egypt that night,
 
@@ -1490,9 +1490,9 @@ you shall keep it as a feast.
 
 **This is the **Word** of the Lord.**
 
-The Epistle Reading: 1 Corinthians 11:23-32
+### 💌 The Epistle Reading: 1 Corinthians 11:23-32
 
-R **The Epistle Reading from St. Paul’s First Letter to the Corinthians,
+🗣️ **The Epistle Reading from St. Paul’s First Letter to the Corinthians,
 chapter 11.**
 
 23 **For I received** from the Lord what I also delivered to you,
@@ -1549,9 +1549,9 @@ so that we may not be condemned along with the world.
 
 **This is the **Word** of the Lord.**
 
-Holy Gospel: John 13:1-15; 34-35
+### ✝️ Holy Gospel: John 13:1-15; 34-35
 
-R **The Holy Gospel according to St. John, chapter 13.**
+🗣️ **The Holy Gospel according to St. John, chapter 13.**
 
 1 **Now** before the Feast of the Passover,
 
@@ -1605,7 +1605,7 @@ Jesus answered him,
 
 “Lord, not my feet only but also my hands and my head!”
 
-➽
+ 
 
 10 Jesus said to him,
 
@@ -1643,13 +1643,13 @@ just as I have loved you, you also are to love one another.
 
 if you have love for one another.”
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # Good Friday
 
-Old Testament Reading: Isaiah 52:13—53:12
+### 📜 Old Testament Reading: Isaiah 52:13—53:12
 
-R **The Old Testament Reading for Good Friday is from the Prophet
+🗣️ **The Old Testament Reading for Good Friday is from the Prophet
 Isaiah, chapters 52 and 53.**
 
 13 **Behold**, my servant shall act wisely; he shall be high and lifted
@@ -1711,7 +1711,7 @@ like a lamb that is led to the slaughter,
 
 and like a sheep that before its shearers is silent,
 
-so he opened not his mouth. ➽
+so he opened not his mouth.  
 
 8 By oppression and judgment he was taken away; and as for his
 generation, who considered that he was cut off out of the land of the
@@ -1758,9 +1758,9 @@ and makes intercession for the transgressors.
 
 **This is the **Word** of the Lord.**
 
-The Epistle Reading: 2 Corinthians 5:14-21
+### 💌 The Epistle Reading: 2 Corinthians 5:14-21
 
-R **The Epistle Reading from St. Paul’s Second Letter to the
+🗣️ **The Epistle Reading from St. Paul’s Second Letter to the
 Corinthians, chapter 5.**
 
 14 **For the love of Christ** controls us,
@@ -1813,7 +1813,7 @@ so that in him we might become the righteousness of God.
 
 # The Holy Passion of our Lord Jesus Christ
 
-R **The Passion of Jesus Christ, according to St. John.**
+🗣️ **The Passion of Jesus Christ, according to St. John.**
 
 ## John 18:1-11 + Betrayal and Arrest of Jesus
 
@@ -1839,7 +1839,7 @@ servant's name was Malchus.) 11 So Jesus said to Peter, “Put your sword
 into its sheath; shall I not drink the cup that the Father has given
 me?”
 
-† † †
+✝️✝️✝️
 
 ## John 18:12-27 + Jesus Before the High Priest and the Denial of Peter
 
@@ -1872,7 +1872,7 @@ standing and warming himself. So they said to him, “You also are not one
 of his disciples, are you?” He denied it and said, “I am not.” 26 One of
 the servants of the high priest, a relative of the man whose ear Peter
 had cut off, asked, “Did I not see you in the garden with him?” 27 Peter
-again denied it, and at once a rooster crowed. ****† † †
+again denied it, and at once a rooster crowed. ****✝️✝️✝️
 
 ## John 18:28-40 + Jesus Before Pilate
 
@@ -1905,7 +1905,7 @@ at the Passover. So do you want me to release to you the King of the
 Jews?” 40 They cried out again, “Not this man, but Barabbas!” Now
 Barabbas was a robber.
 
-† † †
+✝️✝️✝️
 
 ## John 19:1-16 + Jesus Prepared For Crucifixion
 
@@ -1940,7 +1940,7 @@ him, crucify him!” Pilate said to them, “Shall I crucify your King?” The
 chief priests answered, “We have no king but Caesar.” 16 So he delivered
 him over to them to be crucified.
 
-† † †
+✝️✝️✝️
 
 ## John 19:16-24 + The Crucifixion of Jesus
 
@@ -1965,7 +1965,7 @@ see whose it shall be.” This was to fulfill the Scripture which says,
 
 and for my clothing they cast lots.”
 
-† † †
+✝️✝️✝️
 
 ## John 19:25-30 + Jesus’ Mother and His Death
 
@@ -1982,7 +1982,7 @@ there, so they put a sponge full of the sour wine on a hyssop branch and
 held it to his mouth. 30 When Jesus had received the sour wine, he said,
 “It is finished,” and he bowed his head and gave up his spirit.
 
-† † †
+✝️✝️✝️
 
 ## John 19:31-42 + Jesus' Side Is Pierced
 
@@ -2012,7 +2012,7 @@ garden a new tomb in which no one had yet been laid. 42 So because of
 the Jewish day of Preparation, since the tomb was close at hand, they
 laid Jesus there.
 
-† † †
+✝️✝️✝️
 
 # The Vigil of Easter
 
