@@ -1,6 +1,6 @@
 # All Saints’ Sunday
 
-## November 1
+## 🗓️ November 1
 
 ### 📜 First Reading: Revelation 7:2–17
 
@@ -168,7 +168,7 @@ persecuted the prophets who were before you.
 
 # St. Andrew, Apostle
 
-## November 30
+## 🗓️ November 30
 
 ### 📜 Old Testament Reading: Ezekiel 3:16–21
 
@@ -329,7 +329,7 @@ You shall be called Cephas” (which means Peter).
 
 #  St. Thomas, Apostle
 
-## December 21
+## 🗓️ December 21
 
 ### 📜 Old Testament Reading: Judges 6:36–40
 
@@ -467,7 +467,7 @@ Blessed are those who have not seen and yet have believed.”
 
 # The Nativity of Our Lord
 
-## December 25
+## 🗓️ December 25
 
 ### 📜 Old Testament Reading: Exodus 40:17–21, 34–38
 
@@ -604,7 +604,7 @@ truth.
 
 # St. Stephen, Deacon and Martyr
 
-## December 26
+## 🗓️ December 26
 
 ### 📜 Old Testament Reading: 2 Chronicles 24:17–22
 
@@ -797,7 +797,7 @@ until you say,
 
 # St. John, Apostle and Evangelist
 
-## December 27
+## 🗓️ December 27
 
 ### 📜 First Reading: Revelation 1:1–6
 
@@ -902,8 +902,6 @@ and to cleanse us from all unrighteousness.
 
 we make him a liar, and his word is not in us.
 
- 
-
 2:1 My little children,
 
 I am writing these things to you so that you may not sin.
@@ -969,7 +967,7 @@ could not contain the books that would be written.
 
 # The Holy Innocents, Martyrs
 
-## December 28
+## 🗓️ December 28
 
 ### 📜 Old Testament Reading: Jeremiah 31:15–17
 
@@ -1101,7 +1099,7 @@ because they are no more.”
 
 # New Year’s Eve
 
-## December 31
+## 🗓️ December 31
 
 ### 📜 Old Testament Reading: Isaiah 30:15-17
 
@@ -1227,7 +1225,7 @@ for the Son of Man is coming at an hour you do not expect.”
 
 # Circumcision and Name of Jesus
 
-## January 1
+## 🗓️ January 1
 
 ### 📜 Old Testament Reading: Numbers 6:22-27
 
@@ -1309,7 +1307,7 @@ before he was conceived in the womb.
 
 # The Epiphany of Our Lord
 
-## January 6
+## 🗓️ January 6
 
 ### 📜 Old Testament Reading: Isaiah 60:1–6
 
@@ -1487,7 +1485,7 @@ they departed to their own country by another way.
 
 # The Confession of St. Peter
 
-## January 18
+## 🗓️ January 18
 
 ### 📜 First Reading: Acts 4:8-13 
 
@@ -1664,7 +1662,7 @@ but whoever loses his life for my sake and the gospel's will save it.
 
 # St. Timothy, Pastor and Confessor
 
-## January 24
+## 🗓️ January 24
 
 ### 📜 First Reading: Acts 16:1-5
 
@@ -1787,7 +1785,7 @@ whom his master will find so doing when he comes.
 
 # The Conversion of St. Paul
 
-## January 25
+## 🗓️ January 25
 
 ### 📜 First Reading: Acts 9:1–22
 
@@ -1992,7 +1990,7 @@ will receive a hundredfold and will inherit eternal life.
 
 # St. Titus, Pastor and Confessor
 
-## January 26
+## 🗓️ January 26
 
 ### 📜 First Reading: Acts 20:28-35
 
@@ -2151,7 +2149,7 @@ eat what is set before you.
 
 # The Purification of Mary & the Presentation of Our Lord
 
-## February 2
+## 🗓️ February 2
 
 ### 📜 Old Testament Reading: 1 Samuel 1:21-28
 
@@ -2321,7 +2319,7 @@ And the favor of God was upon him.
 
 # St. Matthias, Apostle
 
-## February 24
+## 🗓️ February 24
 
 ### 📜 Old Testament Reading: Isaiah 66:1–2
 
@@ -2444,7 +2442,7 @@ souls. 30 For my yoke is easy, and my burden is light.”
 
 # St. Joseph, Guardian of Jesus
 
-## March 19
+## 🗓️ March 19
 
 ### 📜 Old Testament Reading: 2 Samuel 7:4–16
 
@@ -2599,7 +2597,7 @@ This was to fulfill what the Lord had spoken by the prophet,
 
 # The Annunciation of Our Lord
 
-## March 25
+## 🗓️ March 25
 
 ### 📜 Old Testament Reading: Isaiah 7:10-14
 
@@ -2729,7 +2727,7 @@ according to your word.” And the angel departed from her.
 
 # St. Mark, Evangelist
 
-## April 25
+## 🗓️ April 25
 
 ### 📜 Old Testament Reading: Isaiah 52:7-10
 
@@ -2861,7 +2859,7 @@ and confirmed the message by accompanying signs.
 
 # St. Philip and St. James, Apostles
 
-## May 1
+## 🗓️ May 1
 
 ### 📜 Old Testament Reading: Isaiah 30:18-21
 
@@ -2983,7 +2981,7 @@ will do it.
 
 # St. Barnabas, Apostle
 
-## June 11
+## 🗓️ June 11
 
 ### 📜 Old Testament Reading: Isaiah 42:5-12
 
@@ -3154,7 +3152,7 @@ and anointed with oil many who were sick and healed them.
 
 # The Nativity of St. John the Baptist
 
-## June 24
+## 🗓️ June 24
 
 ### 📜 Old Testament Reading: Isaiah 40:1-5
 
@@ -3341,7 +3339,7 @@ Israel.
 
 # St. Peter and St. Paul, Apostles
 
-## June 29
+## 🗓️ June 29
 
 ### 📜 First Reading: Acts 15:1-12
 
@@ -3493,7 +3491,7 @@ you loose on earth shall be loosed in heaven.
 
 # The Visitation
 
-## July 2
+## 🗓️ July  2
 
 ### 📜 Old Testament Reading: Isaiah 11:1–5
 
@@ -3608,7 +3606,7 @@ Lord.”
 
 # St. Mary Magdalene
 
-## July 22
+## 🗓️ July  22
 
 ### 📜 Old Testament Reading: Proverbs 31:10-31
 
@@ -3744,7 +3742,7 @@ and we do not know where they have laid him.”
 
 # St. James the Elder, Apostle
 
-## July 25
+## 🗓️ July  25
 
 ### 📜 First Reading: Acts 11:27-12:5
 
@@ -3898,7 +3896,7 @@ and to give his life as a ransom for many.”
 
 # St. Mary, Mother of Our Lord
 
-## August 15
+## 🗓️ August 15
 
 ### 📜 Old Testament Reading: Isaiah 61:7–11
 
@@ -4020,7 +4018,7 @@ to Abraham and to his offspring forever.”
 
 # St. Bartholomew, Apostle
 
-## August 24
+## 🗓️ August 24
 
 ### 📜 Old Testament Reading: Proverbs 3:1–8
 
@@ -4142,7 +4140,7 @@ of God ascending and descending on the Son of Man.”
 
 # The Martyrdom of St. John the Baptist
 
-## August 29
+## 🗓️ August 29
 
 ### 📜 First Reading: Revelation 6:9–11
 
@@ -4287,7 +4285,7 @@ it in a tomb.
 
 # Holy Cross Day
 
-## September 14
+## 🗓️ September 14
 
 ### 📜 Old Testament Reading: Numbers 21:4-9
 
@@ -4450,7 +4448,7 @@ will draw all people to myself.”
 
 # St. Matthew, Apostle and Evangelist
 
-## September 21
+## 🗓️ September 21
 
 ### 📜 Old Testament Reading: Ezekiel 2:8—3:11
 
@@ -4622,7 +4620,7 @@ For I came not to call the righteous, but sinners.”
 
 # St. Michael and All Angels
 
-## September 29
+## 🗓️ September 29
 
 ### 📜 Old Testament Reading: Daniel 10:10–14; 12:1–3
 
@@ -4770,7 +4768,7 @@ but rejoice that your names are written in heaven.”
 
 # Day of Thanksgiving
 
-## October 8-14
+## 🗓️ October 8-14 🦃
 
 ### 📜 Old Testament Reading: Deuteronomy 8:1-10
 
@@ -4906,7 +4904,7 @@ foreigner?” 19 And he said to him,
 
 # St. Luke, Evangelist
 
-## October 18
+## 🗓️ October 18
 
 ### 📜 Old Testament Reading: Isaiah 35:5-8
 
@@ -5054,7 +5052,7 @@ eat what is set before you.
 
 # St. James of Jerusalem, Brother of Jesus and Martyr
 
-## October 23
+## 🗓️ October 23
 
 ### 📜 First Reading: Acts 15:12–22a
 
@@ -5193,7 +5191,7 @@ except in his hometown and in his own household.”
 
 # St. Simon and St. Jude, Apostles
 
-## {Simon the Zealot & St. Thaddeus} October 28 
+## 🗓️ October 28 ~ Simon the Zealot & St. Thaddeus 
 
 ### 📜 Old Testament Reading: Jeremiah 26:1-16
 
@@ -5354,7 +5352,7 @@ because they do not know him who sent me.
 
 # Reformation Day
 
-## October 31 
+## 🗓️ October 31 
 
 ### 📜 First Reading: Revelation 14:6–7
 
