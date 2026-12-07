@@ -101,7 +101,7 @@ and he will guide them to springs of living water,
 
 and God will wipe away every tear from their eyes.”
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### 💌 The Epistle Reading: 1 John 3:1-3
 
@@ -123,7 +123,7 @@ because we shall see him as he is.
 
 3 And everyone who thus hopes in him purifies himself as he is pure.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### ✝️ Holy Gospel: Matthew 5:1-12
 
@@ -216,7 +216,7 @@ he shall surely live, because he took warning,
 
 and you will have delivered your soul.”
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### 💌 The Epistle Reading: Romans 10:8b-18
 
@@ -279,7 +279,7 @@ for “Their voice has gone out to all the earth,
 
 and their words to the ends of the world.”
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### ✝️ Holy Gospel: John 1:35-42a
 
@@ -1527,7 +1527,7 @@ they were astonished.
 
 And they recognized that they had been with Jesus.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### 💌 The Epistle Reading: 2 Peter 1:1-15
 
@@ -1610,7 +1610,7 @@ as our Lord Jesus Christ made clear to me.
 
 you may be able at any time to recall these things.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### ✝️ Holy Gospel: Mark 8:27-35
 
@@ -1700,7 +1700,7 @@ in Jerusalem.
 
  and they increased in numbers daily. 
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### 💌 The Epistle Reading: 1 Timothy 6:11-16
 
@@ -1747,7 +1747,7 @@ whom no one has ever seen or can see.
 
 To him be honor and eternal dominion. Amen.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### ✝️ Holy Gospel: Matthew 24:42-47
 
@@ -1905,7 +1905,7 @@ and confounded the Jews who lived in Damascus
 
 by proving that Jesus was the Christ.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### 💌 The Epistle Reading: Galatians 1:11-24
 
@@ -1956,7 +1956,7 @@ that are in Christ. 23 They only were hearing it said,
 “He who used to persecute us is now preaching the faith he once tried to
 destroy.” 24 And they glorified God because of me.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### ✝️ Holy Gospel: Matthew 19:27-30
 
@@ -2039,7 +2039,7 @@ himself said,
 
 It is more blessed to give than to receive.’”
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### 💌 The Epistle Reading: Titus 1:1-9
 
@@ -2095,7 +2095,7 @@ upright, holy, and disciplined.
 able to give instruction in sound doctrine and also to rebuke those who
 contradict it.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### ✝️ Holy Gospel: Luke 10:1-9
 
@@ -2195,7 +2195,7 @@ As long as he lives, he is lent to the Lord.”
 
 And he worshiped the Lord there.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### 💌 The Epistle Reading: Hebrews 2:14-18
 
@@ -2225,7 +2225,7 @@ service of God, to make propitiation for the sins of the people.
 
 he is able to help those who are being tempted.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### ✝️ Holy Gospel: Luke 2:22-40
 
@@ -2346,7 +2346,7 @@ he who is humble and contrite in spirit
 
 and trembles at my word.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 The Second Reading: Acts 1:15-26
 
@@ -2405,7 +2405,7 @@ which Judas turned aside to go to his own place.” 26 And they cast lots
 for them, and the lot fell on Matthias, and he was numbered with the
 eleven apostles.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### ✝️ Holy Gospel: Matthew 11:25-30
 
@@ -2525,7 +2525,7 @@ as I took it from Saul, whom I put away from before you.
 
 Your throne shall be established forever.’”
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### 💌 The Epistle Reading: Romans 4:13-18
 
@@ -2569,7 +2569,7 @@ the things that do not exist.
 18 In hope he believed against hope, that he should become the father of
 many nations, as he had been told, “So shall your offspring be.”
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### ✝️ Holy Gospel: Matthew 2:13-15
 
@@ -2629,7 +2629,7 @@ the virgin shall conceive and bear a son,
 
 and shall call his name Immanuel.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### 💌 The Epistle Reading: Hebrews 10:4-10
 
@@ -2670,7 +2670,7 @@ He does away with the first in order to establish the second.
 
 through the offering of the body of Jesus Christ once for all.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### ✝️ Holy Gospel: Luke 1:26-38
 
@@ -2758,7 +2758,7 @@ for the Lord has comforted his people; he has redeemed Jerusalem.
 
 and all the ends of the earth shall see the salvation of our God.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### 💌 The Epistle Reading: 2 Timothy 4:5-18
 
@@ -2813,7 +2813,7 @@ I was rescued from the lion's mouth. 18 The Lord will rescue me from
 every evil deed and bring me safely into his heavenly kingdom. To him be
 the glory forever and ever. Amen.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### ✝️ Holy Gospel: Mark 16:14-20
 
@@ -2897,7 +2897,7 @@ but your eyes shall see your Teacher.
 
 when you turn to the right or when you turn to the left.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### 💌 The Epistle Reading: Ephesians 2:19-22
 
@@ -2922,7 +2922,7 @@ grows into a holy temple in the Lord.
 
 into a dwelling place for God by the Spirit.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### ✝️ Holy Gospel: John 14:1-14
 
@@ -3036,7 +3036,7 @@ let them shout from the top of the mountains.
 12 Let them give glory to the Lord, and declare his praise in the
 coastlands.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 The Second Reading: Acts 11:19-30, 13:1-3
 
@@ -3119,7 +3119,7 @@ them.”
 3 Then after fasting and praying they laid their hands on them and sent
 them off.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### ✝️ Holy Gospel: Mark 6:7-13
 
@@ -3189,7 +3189,7 @@ and all flesh shall see it together,
 
 for the mouth of the Lord has spoken.”
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 The Second Reading: Acts 13:13-26
 
@@ -3257,7 +3257,7 @@ is coming, the sandals of whose feet I am not worthy to untie.’
 26 “Brothers, sons of the family of Abraham, and those among you who
 fear God, to us has been sent the message of this salvation.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### ✝️ Holy Gospel: Luke 1:57-80
 
@@ -3395,7 +3395,7 @@ of the Lord Jesus, just as they will.”
 Paul as they related what signs and wonders God had done through them
 among the Gentiles.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### 💌 The Epistle Reading: Galatians 2:1-10
 
@@ -3447,7 +3447,7 @@ that we should go to the Gentiles and they to the circumcised.
 10 Only, they asked us to remember the poor, the very thing I was eager
 to do.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### ✝️ Holy Gospel: Matthew 16:13-19
 
@@ -3530,7 +3530,7 @@ and with the breath of his lips he shall kill the wicked.
 
 and faithfulness the belt of his loins.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### 💌 The Epistle Reading: Romans 12:9-16
 
@@ -3567,7 +3567,7 @@ Do not be haughty, but associate with the lowly.
 
 Never be wise in your own sight.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### ✝️ Holy Gospel: Luke 1:39-45
 
@@ -3678,7 +3678,7 @@ but a woman who fears the Lord is to be praised.
 31 Give her of the fruit of her hands, and let her works praise her in
 the gates.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 The Second Reading: Acts 13:26-31
 
@@ -3718,7 +3718,7 @@ from Galilee to Jerusalem,
 
 who are now his witnesses to the people.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### ✝️ Holy Gospel: John 20:1-2
 
@@ -3793,7 +3793,7 @@ intending after the Passover to bring him out to the people.
 
 but earnest prayer for him was made to God by the church.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### 💌 The Epistle Reading: Romans 8:28-39
 
@@ -3840,7 +3840,7 @@ things present nor things to come, nor powers, 39 nor height nor depth,
 nor anything else in all creation, will be able to separate us from the
 love of God in Christ Jesus our Lord.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### ✝️ Holy Gospel: Mark 10:35-45
 
@@ -3947,7 +3947,7 @@ so the Lord God will cause righteousness and praise
 
 to sprout up before all the nations.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### 💌 The Epistle Reading: Galatians 4:4-7
 
@@ -3972,7 +3972,7 @@ crying, “Abba! Father!”
 
 and if a son, then an heir through God.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### ✝️ Holy Gospel: Luke 1:46-55
 
@@ -4061,7 +4061,7 @@ fear the Lord, and turn away from evil.
 
 and refreshment to your bones.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### 💌 The Epistle Reading: 2 Corinthians 4:7-10
 
@@ -4084,7 +4084,7 @@ struck down, but not destroyed;
 
 so that the life of Jesus also may be manifested in our bodies.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### ✝️ Holy Gospel: John 1:43-51
 
@@ -4172,7 +4172,7 @@ and their brothers should be complete,
 
 who were to be killed as they themselves had been.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### 💌 The Epistle Reading: Romans 6:1-5
 
@@ -4205,7 +4205,7 @@ by the glory of the Father, we too might walk in newness of life.
 
 we shall certainly be united with him in a resurrection like his.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### ✝️ Holy Gospel: Mark 6:14-29
 
@@ -4332,7 +4332,7 @@ and everyone who is bitten, when he sees it, shall live.”
 And if a serpent bit anyone, he would look at the bronze serpent and
 live.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### 💌 The Epistle Reading: 1 Corinthians 1:18-25
 
@@ -4377,7 +4377,7 @@ Christ the power of God and the wisdom of God.
 
 and the weakness of God is stronger than men.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### ✝️ Holy Gospel: John 12:20-33
 
@@ -4530,7 +4530,7 @@ to your people, and speak to them and say to them,
 
 ‘Thus says the Lord God,’ whether they hear or refuse to hear.”
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### 💌 The Epistle Reading: Ephesians 4:7-16
 
@@ -4582,7 +4582,7 @@ when each part is working properly,
 
 makes the body grow so that it builds itself up in love.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### ✝️ Holy Gospel: Matthew 9:9-13
 
@@ -4688,7 +4688,7 @@ above; and those who turn many to righteousness,
 
 like the stars forever and ever.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 The Second Reading: Revelation 12:7-12
 
@@ -4739,7 +4739,7 @@ for the devil has come down to you in great wrath,
 
 because he knows that his time is short!”
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### ✝️ Holy Gospel: Luke 10:17-20
 
@@ -4833,7 +4833,7 @@ and out of whose hills you can dig copper.
 and you shall bless the Lord your God for the good land he has given
 you.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### 💌 The Epistle Reading: 1 Timothy 2:1-4
 
@@ -4862,7 +4862,7 @@ and it is pleasing in the sight of God our Savior,
 
 and to come to the knowledge of the truth.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### ✝️ Holy Gospel: Luke 17:11-19
 
@@ -4943,7 +4943,7 @@ It shall belong to those who walk on the way;
 
 even if they are fools, they shall not go astray.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### 💌 The Epistle Reading: 2 Timothy 4:5-18
 
@@ -4998,7 +4998,7 @@ I was rescued from the lion's mouth. 18 The Lord will rescue me from
 every evil deed and bring me safely into his heavenly kingdom. To him be
 the glory forever and ever. Amen.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### ✝️ Holy Gospel: Luke 10:1–9
 
@@ -5106,7 +5106,7 @@ proclaim him, for he is read every Sabbath in the synagogues.”
 church, to choose men from among them and send them to Antioch with Paul
 and Barnabas.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### 💌 The Epistle Reading: James 1:1-12
 
@@ -5159,7 +5159,7 @@ for when he has stood the test he will receive the crown of life,
 
 which God has promised to those who love him.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### ✝️ Holy Gospel: Matthew 13:54-58
 
@@ -5270,7 +5270,7 @@ prophets,
 
 for he has spoken to us in the name of the Lord our God.”
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### 💌 The Epistle Reading: 1 Peter 1:3-9
 
@@ -5317,7 +5317,7 @@ and filled with glory,
 
 9 obtaining the outcome of your faith, the salvation of your souls.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### ✝️ Holy Gospel: John 15:17-21
 
@@ -5377,7 +5377,7 @@ and worship him who made heaven and earth,
 
 the sea and the springs of water.”
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### 💌 The Epistle Reading: Romans 3:19–28
 
@@ -5436,7 +5436,7 @@ No, but by the law of faith.
 28 For we hold that one is justified by faith apart from works of the
 law.
 
-🟦 🟦 **This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### ✝️ Holy Gospel: John 8:31–36
 
