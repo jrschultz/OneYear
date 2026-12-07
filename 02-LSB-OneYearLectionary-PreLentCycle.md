@@ -2,9 +2,9 @@
 
 ## ‘Sep-too-ah-JESS-ih-muh’
 
-Old Testament Reading: Exodus 17:1–7
+### 📜 Old Testament Reading: Exodus 17:1–7
 
-R **The Old Testament Reading for Septuagesima is of Moses, from Exodus,
+🗣️ **The Old Testament Reading for Septuagesima is of Moses, from Exodus,
 chapter 17.**
 
 17 **All the congregation** of the people of Israel moved on from the
@@ -51,11 +51,11 @@ And Moses did so, in the sight of the elders of Israel.
 because of the quarreling of the people of Israel, and because they
 tested the Lord by saying, “Is the Lord among us or not?”
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: 1 Corinthians 9:24-10:5
+### 💌 The Epistle Reading:  1 Corinthians 9:24-10:5
 
-R **The Epistle Reading from St. Paul’s First Letter to the Corinthians,
+🗣️ **The Epistle Reading from St. Paul’s First Letter to the Corinthians,
 chapters 9 and 10.**
 
 24 **Do you not know** that in a race all the runners run,
@@ -94,11 +94,11 @@ and the Rock was Christ.
 
 for they were overthrown in the wilderness.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Matthew 20:1-16
+### ✝️ Holy Gospel: Matthew 20:1-16
 
-R **The Holy Gospel according to St. Matthew, chapter 20.**
+🗣️ **The Holy Gospel according to St. Matthew, chapter 20.**
 
 “**For the kingdom** of heaven is like a master of a house
 
@@ -147,7 +147,7 @@ more, but each of them also received a denarius.
 
 12 saying, “These last worked only one hour, and you have made them
 equal to us who have borne the burden of the day and the scorching
-heat.’ ➽
+heat.’  
 
 13 But he replied to one of them,
 
@@ -165,15 +165,15 @@ Or do you begrudge my generosity?’
 
 16 So the last will be first, and the first last.”
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # Sexagesima
 
 ## ‘seks-ah-JESS-ih-muh’
 
-Old Testament Reading: Isaiah 55:10–13
+### 📜 Old Testament Reading: Isaiah 55:10–13
 
-R **The Old Testament Reading for Sexagesima is from the Prophet Isaiah,
+🗣️ **The Old Testament Reading for Sexagesima is from the Prophet Isaiah,
 chapter 55.**
 
 10 “**For as the rain** and the snow come down from heaven
@@ -208,11 +208,11 @@ and it shall make a name for the Lord,
 
 an everlasting sign that shall not be cut off.”
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-The Epistle Reading: 2 Corinthians 11:19—12:9
+### 💌 The Epistle Reading:  2 Corinthians 11:19—12:9
 
-R **The Epistle Reading from St. Paul’s Second Letter to the
+🗣️ **The Epistle Reading from St. Paul’s Second Letter to the
 Corinthians, chapters 11 and 12.**
 
 19 **For you gladly bear** with fools,
@@ -269,7 +269,7 @@ anxiety for all the churches.
 
 Who is made to fall, and I am not indignant?
 
-➽
+ 
 
 30 If I must boast, I will boast of the things that show my weakness.
 
@@ -319,11 +319,11 @@ weakness.” Therefore I will boast all the more gladly of my weaknesses,
 
 so that the power of Christ may rest upon me.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
-Holy Gospel: Luke 8:4-15
+### ✝️ Holy Gospel: Luke 8:4-15
 
-R **The Holy Gospel according to St. Luke, chapter 8.**
+🗣️ **The Holy Gospel according to St. Luke, chapter 8.**
 
 4 **And when a great crowd** was gathering and people from town after
 town came to him, he said in a parable,
@@ -372,7 +372,7 @@ they may not believe and be saved.
 when they hear the word, receive it with joy.
 
 But these have no root; they believe for a while, and in time of testing
-fall away. ➽
+fall away.  
 
 14 And as for what fell among the thorns,
 
@@ -387,15 +387,15 @@ they are those who, hearing the word,
 
 hold it fast in an honest and good heart, and bear fruit with patience.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # Quinquagesima
 
 ## ‘kwin-kwah-JESS-ih-muh’
 
-Old Testament Reading: 1 Samuel 16:1-13
+### 📜 Old Testament Reading: 1 Samuel 16:1-13
 
-R **The Old Testament Reading for Quinquagesima is from 1 Samuel,
+🗣️ **The Old Testament Reading for Quinquagesima is from 1 Samuel,
 chapter 16.**
 
 1 **The Lord said to Samuel**,
@@ -441,7 +441,7 @@ And he consecrated Jesse and his sons and invited them to the sacrifice.
 
 “Surely the Lord's anointed is before him.”
 
-➽
+ 
 
 7 But the Lord said to Samuel,
 
@@ -497,9 +497,9 @@ Samuel rose up and went to Ramah.
 
 **This is the **Word** of the Lord.**
 
-The Epistle Reading: 1 Corinthians 13:1–13
+### 💌 The Epistle Reading:  1 Corinthians 13:1–13
 
-R **The Epistle Reading from St. Paul’s First Letter to the Corinthians,
+🗣️ **The Epistle Reading from St. Paul’s First Letter to the Corinthians,
 chapter 13.**
 
 1 **If I speak** in the tongues of men and of angels, but have not love,
@@ -559,9 +559,9 @@ but the greatest of these is love.
 
 **This is the **Word** of the Lord.**
 
-Holy Gospel: Luke 18:31-43
+### ✝️ Holy Gospel: Luke 18:31-43
 
-R **The Holy Gospel according to St. Luke, chapter 18.**
+🗣️ **The Holy Gospel according to St. Luke, chapter 18.**
 
 31 **And taking the twelve**, he said to them,
 
@@ -606,4 +606,4 @@ glorifying God.
 
 And all the people, when they saw it, gave praise to God.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
