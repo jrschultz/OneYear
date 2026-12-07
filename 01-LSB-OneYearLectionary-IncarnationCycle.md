@@ -43,7 +43,7 @@ and out of all the countries where he had driven them.’
 
 Then they shall dwell in their own land.”
 
-**This is the Word of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### 💌 The Epistle Reading: Romans 13:11–14
 
