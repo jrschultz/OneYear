@@ -4,7 +4,7 @@
 
 ### 📜 Old Testament Reading: Jeremiah 23:5-8
 
-R **The Old Testament Reading for the First Sunday in Advent is from the
+🗣️ **The Old Testament Reading for the First Sunday in Advent is from the
 Prophet Jeremiah, chapter 23.**
 
 5 “**Behold,** the days are coming, declares the Lord,
@@ -43,11 +43,11 @@ and out of all the countries where he had driven them.’
 
 Then they shall dwell in their own land.”
 
-**This is the **W**ord of the Lord.**
+**This is the Word of the Lord.**
 
 ### 💌 The Epistle Reading: Romans 13:11–14
 
-R **The Epistle Reading from St. Paul’s Letter to the Romans, chapter
+🗣️ **The Epistle Reading from St. Paul’s Letter to the Romans, chapter
 13.**
 
 11 **Besides** this you know the time,
@@ -74,11 +74,11 @@ not in quarreling and jealousy.
 14 But put on the Lord Jesus Christ, and make no provision for the
 flesh, to gratify its desires.
 
-**This is the **W**ord of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### ✝️ Holy Gospel: Matthew 21:1–9
 
-R **The Holy Gospel according to St. Matthew, chapter 21.**
+🗣️ **The Holy Gospel according to St. Matthew, chapter 21.**
 
 1 **Now** **when they drew near** to Jerusalem and came to Bethphage, to
 the Mount of Olives, then Jesus sent two disciples, 2 saying to them,
@@ -116,7 +116,7 @@ Blessed is he who comes in the name of the Lord!
 
 Hosanna in the highest!”
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The Second Sunday in Advent
 
@@ -124,7 +124,7 @@ Hosanna in the highest!”
 
 ### 📜 Old Testament Reading: Malachi 4:1–6
 
-R **The Old Testament Reading for the Second Sunday in Advent is from
+🗣️ **The Old Testament Reading for the Second Sunday in Advent is from
 the Prophet Malachi, chapter 4.**
 
 “**For behold**, the day is coming, burning like an oven,
@@ -163,7 +163,7 @@ with a decree of utter destruction.”
 
 ### 💌 The Epistle Reading: Romans 15:4-13
 
-R **The Epistle Reading from St. Paul’s Letter to the Romans, chapter
+🗣️ **The Epistle Reading from St. Paul’s Letter to the Romans, chapter
 15.**
 
 4 **For whatever was written** in former days was written for our
@@ -223,7 +223,7 @@ so that by the power of the Holy Spirit you may abound in hope.
 
 ### ✝️ Holy Gospel: Luke 21:25-36
 
-R **The Holy Gospel according to St. Luke, chapter 21.**
+🗣️ **The Holy Gospel according to St. Luke, chapter 21.**
 
 25 “**And** **there will be signs** in sun and moon and stars,
 
@@ -263,7 +263,7 @@ escape all these things that are going to take place,
 
 and to stand before the Son of Man.”
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The Third Sunday in Advent
 
@@ -271,7 +271,7 @@ and to stand before the Son of Man.”
 
 ### 📜 Old Testament Reading: Isaiah 40:1–8
 
-R **The Old Testament Reading for the Third Sunday in Advent is from the
+🗣️ **The Old Testament Reading for the Third Sunday in Advent is from the
 Prophet Isaiah, chapter 40.**
 
 1 **Comfort**, comfort my people, says your God.
@@ -310,7 +310,7 @@ for the mouth of the Lord has spoken.”
 
 ### 💌 The Epistle Reading: 1 Corinthians 4:1-5
 
-R **The Epistle Reading from St. Paul’s First Letter to the Corinthians,
+🗣️ **The Epistle Reading from St. Paul’s First Letter to the Corinthians,
 chapter 4.**
 
 1 **This is how one should regard us**,
@@ -349,7 +349,7 @@ Then each one will receive his commendation from God.
 
 ### ✝️ Holy Gospel: Matthew 11:2-10
 
-R **The Holy Gospel according to St. Matthew, chapter 11.**
+🗣️ **The Holy Gospel according to St. Matthew, chapter 11.**
 
 2 **Now** **when John** heard in prison about the deeds of the Christ,
 he sent word by his disciples 3 and said to him,
@@ -392,7 +392,7 @@ A prophet? Yes, I tell you, and more than a prophet.
 
 who will prepare your way before you.’
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The Fourth Sunday in Advent
 
@@ -400,7 +400,7 @@ who will prepare your way before you.’
 
 ### 📜 Old Testament Reading: Deuteronomy 18:15-19
 
-R **The Old Testament Reading for the Fourth Sunday in Advent is of
+🗣️ **The Old Testament Reading for the Fourth Sunday in Advent is of
 Moses, from Deuteronomy, chapter 18.**
 
 15 “**The Lord** **your God** will raise up for you a prophet
@@ -437,7 +437,7 @@ I myself will require it of him.
 
 ### 💌 The Epistle Reading: Philippians 4:4-7
 
-R **The Epistle Reading from St. Paul’s Letter to the Philippians,
+🗣️ **The Epistle Reading from St. Paul’s Letter to the Philippians,
 chapter 4.**
 
 4 **Rejoice** **in the Lord** always; again I will say, rejoice.
@@ -462,7 +462,7 @@ will guard your hearts and your minds in Christ Jesus.
 
 ### ✝️ Holy Gospel: Luke 1:39-56
 
-R **The Holy Gospel according to St. Luke, chapter 1.**
+🗣️ **The Holy Gospel according to St. Luke, chapter 1.**
 
 39 **In those days** Mary arose and went with haste into the hill
 country,
@@ -526,7 +526,7 @@ away empty.
 56 And Mary remained with her about three months and returned to her
 home.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The Nativity of Our Lord
 
@@ -534,7 +534,7 @@ home.
 
 ### 📜 Old Testament Reading: Exodus 40:17–21, 34–38
 
-R **The Old Testament Reading for the Nativity of Our Lord is of Moses,
+🗣️ **The Old Testament Reading for the Nativity of Our Lord is of Moses,
 from Exodus, chapter 40.**
 
 17 **In the first** month
@@ -587,7 +587,7 @@ in the sight of all the house of Israel throughout all their journeys.
 
 ### 💌 The Epistle Reading: Titus 3:4-7
 
-R **The Epistle Reading from St. Paul’s Letter to St. Titus, chapter
+🗣️ **The Epistle Reading from St. Paul’s Letter to St. Titus, chapter
 3.**
 
 4 **But when** the goodness and loving kindness of God our Savior
@@ -609,7 +609,7 @@ we might become heirs according to the hope of eternal life.
 
 ### ✝️ Holy Gospel: John 1:1-14
 
-R **The Holy Gospel according to St. John, chapter 1.**
+🗣️ **The Holy Gospel according to St. John, chapter 1.**
 
 1 **In the beginning** was the Word,
 
@@ -663,13 +663,13 @@ nor of the will of man, but of God.
 glory, glory as of the only Son from the Father, full of grace and
 truth.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The First Sunday after Christmas
 
 ### 📜 Old Testament Reading: Isaiah 11:1-5
 
-R **The Old Testament Reading for the First Sunday after Christmas is
+🗣️ **The Old Testament Reading for the First Sunday after Christmas is
 from the Prophet Isaiah, chapter 11.**
 
 1 **There shall come forth** a shoot from the stump of Jesse,
@@ -706,7 +706,7 @@ and faithfulness the belt of his loins.
 
 ### 💌 The Epistle Reading: Galatians 4:1-7
 
-R **The Epistle Reading from St. Paul’s Letter to the Galatians, chapter
+🗣️ **The Epistle Reading from St. Paul’s Letter to the Galatians, chapter
 4.**
 
 1 **I mean that the heir**,
@@ -749,7 +749,7 @@ and if a son, then an heir through God.
 
 ### ✝️ Holy Gospel: Luke 2:22-40
 
-R **The Holy Gospel according to St. Luke, chapter 2.**
+🗣️ **The Holy Gospel according to St. Luke, chapter 2.**
 
 22 **And when the time came** for their purification
 
@@ -846,13 +846,13 @@ they returned into Galilee, to their own town of Nazareth.
 
 And the favor of God was upon him.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The Second Sunday after Christmas
 
 ### 📜 Old Testament Reading: Genesis 46:1-7
 
-R **The Old Testament Reading for the Second Sunday after Christmas is
+🗣️ **The Old Testament Reading for the Second Sunday after Christmas is
 of Moses, from Genesis, chapter 46.**
 
 1 **So Israel** took his journey with all that he had and came to
@@ -900,7 +900,7 @@ All his offspring he brought with him into Egypt.
 
 ### 💌 The Epistle Reading: 1 Peter 4:12-19
 
-R **The Epistle Reading from St. Peter’s First Letter, chapter 4.**
+🗣️ **The Epistle Reading from St. Peter’s First Letter, chapter 4.**
 
 12 **Beloved**, do not be surprised at the fiery trial when it comes
 upon you
@@ -944,7 +944,7 @@ souls to a faithful Creator while doing good.
 
 ### ✝️ Holy Gospel: Matthew 2:13-23
 
-R **The Holy Gospel according to St. Matthew, chapter 2.**
+🗣️ **The Holy Gospel according to St. Matthew, chapter 2.**
 
 13 **Now when they had departed**,
 
@@ -1007,13 +1007,13 @@ and being warned in a dream he withdrew to the district of Galilee.
 spoken by the prophets might be fulfilled, that he would be called a
 Nazarene.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The Baptism of Our Lord
 
 ### 📜 Old Testament Reading: Joshua 3:1–3, 7–8, 13–17;
 
-R **The Old Testament Reading for the Baptism of Our Lord is from
+🗣️ **The Old Testament Reading for the Baptism of Our Lord is from
 Joshua, chapter 3.**
 
 1 **Then Joshua** rose early in the morning and they set out from
@@ -1093,7 +1093,7 @@ until all the nation finished passing over the Jordan.
 
 ### 💌 The Epistle Reading: 1 Corinthians 1:26-31
 
-R **The Epistle Reading from St. Paul’s First Letter to the Corinthians,
+🗣️ **The Epistle Reading from St. Paul’s First Letter to the Corinthians,
 chapter 1.**
 
 26 **For consider your calling**,
@@ -1126,7 +1126,7 @@ righteousness and sanctification and redemption,
 
 ### ✝️ Holy Gospel: Matthew 3:13-17
 
-R **The Holy Gospel according to St. Matthew, chapter 3.**
+🗣️ **The Holy Gospel according to St. Matthew, chapter 3.**
 
 13 **Then Jesus** came from Galilee to the Jordan to John,
 
@@ -1157,13 +1157,13 @@ a voice from heaven said,
 
 “This is my beloved Son, with whom I am well pleased.”
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The Second Sunday after Epiphany
 
 ### 📜 Old Testament Reading: Amos 9:11-15
 
-R **The Old Testament Reading for the Second Sunday after Epiphany is
+🗣️ **The Old Testament Reading for the Second Sunday after Epiphany is
 from the Prophet Amos, chapter 9.**
 
 11 “**In that day** I will raise up
@@ -1208,7 +1208,7 @@ that I have given them,” says the Lord your God.
 
 ### 💌 The Epistle Reading: Romans 12:6-16
 
-R **The Epistle Reading from St. Paul’s Letter to the Romans, chapter
+🗣️ **The Epistle Reading from St. Paul’s Letter to the Romans, chapter
 12.**
 
 6 **Having gifts** that differ according to the grace given to us,
@@ -1261,7 +1261,7 @@ Never be wise in your own sight.
 
 ### ✝️ Holy Gospel: John 2:1-11
 
-R **The Holy Gospel according to St. John, chapter 2.**
+🗣️ **The Holy Gospel according to St. John, chapter 2.**
 
 1 **On the third day** there was a wedding at Cana in Galilee,
 
@@ -1314,13 +1314,13 @@ But you have kept the good wine until now.”
 
 and manifested his glory. And his disciples believed in him.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The Third Sunday after Epiphany
 
 ### 📜 Old Testament Reading: 2 Kings 5:1-15
 
-R **The Old Testament Reading for the Third Sunday after Epiphany is
+🗣️ **The Old Testament Reading for the Third Sunday after Epiphany is
 from 2 Kings, chapter 5.**
 
 5 **Naaman**, commander of the army of the king of Syria,
@@ -1425,7 +1425,7 @@ and he came and stood before him. And he said,
 
 ### 💌 The Epistle Reading: Romans 12:16-21
 
-R **The Epistle Reading from St. Paul’s Letter to the Romans, chapter
+🗣️ **The Epistle Reading from St. Paul’s Letter to the Romans, chapter
 12.**
 
 16 **Live in harmony** with one another.
@@ -1462,7 +1462,7 @@ for by so doing you will heap burning coals on his head.”
 
 ### ✝️ Holy Gospel: Matthew 8:1-13
 
-R **The Holy Gospel according to St. Matthew, chapter 8.**
+🗣️ **The Holy Gospel according to St. Matthew, chapter 8.**
 
 1 **When he came down** from the mountain,
 
@@ -1534,13 +1534,13 @@ In that place there will be weeping and gnashing of teeth.”
 
 And the servant was healed at that very moment.
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The Fourth Sunday after Epiphany
 
 ### 📜 Old Testament Reading: Jonah 1:1–17
 
-R **The Old Testament Reading for the Fourth Sunday after Epiphany is
+🗣️ **The Old Testament Reading for the Fourth Sunday after Epiphany is
 from the Prophet Jonah, chapter 1.**
 
 1 **Now the word of the Lord** came to Jonah the son of Amittai, saying,
@@ -1651,7 +1651,7 @@ And Jonah was in the belly of the fish three days and three nights.
 
 ### 💌 The Epistle Reading: Romans 13:8-10
 
-R **The Epistle Reading from St. Paul’s Letter to the Romans, chapter
+🗣️ **The Epistle Reading from St. Paul’s Letter to the Romans, chapter
 13.**
 
 8 **Owe no one anything**, except to love each other,
@@ -1677,7 +1677,7 @@ therefore love is the fulfilling of the law.
 
 ### ✝️ Holy Gospel: Matthew 8:23-27
 
-R **The Holy Gospel according to St. Matthew, chapter 8.**
+🗣️ **The Holy Gospel according to St. Matthew, chapter 8.**
 
 23 **And** **when he got into the boat**, his disciples followed him.
 
@@ -1705,13 +1705,13 @@ and there was a great calm.
 
 “What sort of man is this, that even winds and sea obey him?”
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The Fifth Sunday after Epiphany
 
 ### 📜 Old Testament Reading: Genesis 18:20-33
 
-R **The Old Testament Reading for the Fifth Sunday after Epiphany is of
+🗣️ **The Old Testament Reading for the Fifth Sunday after Epiphany is of
 Moses, from Genesis, chapter 18.**
 
 20 **Then the Lord said**,
@@ -1809,7 +1809,7 @@ and Abraham returned to his place.\
 
 ### 💌 The Epistle Reading: Colossians 3:12-17
 
-R **The Epistle Reading from St. Paul’s Letter to the Colossians,
+🗣️ **The Epistle Reading from St. Paul’s Letter to the Colossians,
 chapter 3.**
 
 12 **Put on then**,
@@ -1853,7 +1853,7 @@ the Lord Jesus, giving thanks to God the Father through him.
 
 ### ✝️ Holy Gospel: Matthew 13:24-30
 
-R **The Holy Gospel according to St. Matthew, chapter 13.**
+🗣️ **The Holy Gospel according to St. Matthew, chapter 13.**
 
 24 **He** **put another parable before them**, saying,
 
@@ -1895,13 +1895,13 @@ tell the reapers,
 
 but gather the wheat into my barn.”’”
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
 
 # The Transfiguration of Our Lord
 
 ### 📜 Old Testament Reading: Exodus 34:29-35
 
-R **The Old Testament Reading for the Transfiguration of our Lord is of
+🗣️ **The Old Testament Reading for the Transfiguration of our Lord is of
 Moses, from Exodus, chapter 34.**
 
 29 **When Moses** came down from Mount Sinai,
@@ -1950,7 +1950,7 @@ until he went in to speak with him.
 
 ### 💌 The Epistle Reading: 2 Peter 1:16-21
 
-R **The Epistle Reading from St. Peter’s Second Letter, chapter 1.**
+🗣️ **The Epistle Reading from St. Peter’s Second Letter, chapter 1.**
 
 16 **For** **we did not follow** cleverly devised myths when we made
 known to you the power and coming of our Lord Jesus Christ,
@@ -1988,7 +1988,7 @@ but men spoke from God as they were carried along by the Holy Spirit.\
 
 ### ✝️ Holy Gospel: Matthew 17:1-9
 
-R **The Holy Gospel according to St. Matthew, chapter 17.**
+🗣️ **The Holy Gospel according to St. Matthew, chapter 17.**
 
 1 **And after six days**
 
@@ -2040,4 +2040,4 @@ Jesus commanded them,
 
 “Tell no one the vision, until the Son of Man is raised from the dead.”
 
-**This is the **Gospel** of the Lord.**
+🟦 **This is the Gospel of the Lord.**
