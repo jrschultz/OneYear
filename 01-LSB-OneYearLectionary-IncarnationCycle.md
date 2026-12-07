@@ -159,7 +159,7 @@ the Lord comes.
 hearts of children to their fathers, lest I come and strike the land
 with a decree of utter destruction.”
 
-**This is the **Word** of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### 💌 The Epistle Reading: Romans 15:4-13
 
@@ -219,7 +219,7 @@ in him will the Gentiles hope.”
 
 so that by the power of the Holy Spirit you may abound in hope.
 
-**This is the **Word** of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### ✝️ Holy Gospel: Luke 21:25-36
 
@@ -306,7 +306,7 @@ and all flesh shall see it together,
 
 for the mouth of the Lord has spoken.”
 
-**This is the **Word** of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### 💌 The Epistle Reading: 1 Corinthians 4:1-5
 
@@ -345,7 +345,7 @@ and will disclose the purposes of the heart.
 
 Then each one will receive his commendation from God.
 
-**This is the **Word** of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### ✝️ Holy Gospel: Matthew 11:2-10
 
@@ -433,7 +433,7 @@ name,
 
 I myself will require it of him.
 
-**This is the **Word** of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### 💌 The Epistle Reading: Philippians 4:4-7
 
@@ -458,7 +458,7 @@ which surpasses all understanding,
 
 will guard your hearts and your minds in Christ Jesus.
 
-**This is the **Word** of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### ✝️ Holy Gospel: Luke 1:39-56
 
@@ -583,7 +583,7 @@ and fire was in it by night,
 
 in the sight of all the house of Israel throughout all their journeys.
 
-**This is the **Word** of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### 💌 The Epistle Reading: Titus 3:4-7
 
@@ -605,7 +605,7 @@ by the washing of regeneration and renewal of the Holy Spirit,
 
 we might become heirs according to the hope of eternal life.
 
-**This is the **Word** of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### ✝️ Holy Gospel: John 1:1-14
 
@@ -702,7 +702,7 @@ and with the breath of his lips he shall kill the wicked.
 
 and faithfulness the belt of his loins.
 
-**This is the **Word** of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### 💌 The Epistle Reading: Galatians 4:1-7
 
@@ -745,7 +745,7 @@ crying, “Abba! Father!”
 
 and if a son, then an heir through God.
 
-**This is the **Word** of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### ✝️ Holy Gospel: Luke 2:22-40
 
@@ -896,7 +896,7 @@ his daughters, and his sons' daughters.
 
 All his offspring he brought with him into Egypt.
 
-**This is the **Word** of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### 💌 The Epistle Reading: 1 Peter 4:12-19
 
@@ -940,7 +940,7 @@ what will become of the ungodly and the sinner?”
 19 Therefore let those who suffer according to God's will entrust their
 souls to a faithful Creator while doing good.
 
-**This is the **Word** of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### ✝️ Holy Gospel: Matthew 2:13-23
 
@@ -1089,7 +1089,7 @@ and all Israel was passing over on dry ground
 
 until all the nation finished passing over the Jordan.
 
-**This is the **Word** of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### 💌 The Epistle Reading: 1 Corinthians 1:26-31
 
@@ -1122,7 +1122,7 @@ righteousness and sanctification and redemption,
 
 “Let the one who boasts, boast in the Lord.”
 
-**This is the **Word** of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### ✝️ Holy Gospel: Matthew 3:13-17
 
@@ -1204,7 +1204,7 @@ and they shall never again be uprooted out of the land
 
 that I have given them,” says the Lord your God.
 
-**This is the **Word** of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### 💌 The Epistle Reading: Romans 12:6-16
 
@@ -1257,7 +1257,7 @@ Do not be haughty, but associate with the lowly.
 
 Never be wise in your own sight.
 
-**This is the **Word** of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### ✝️ Holy Gospel: John 2:1-11
 
@@ -1421,7 +1421,7 @@ and he came and stood before him. And he said,
 
 “Behold, I know that there is no God in all the earth but in Israel.
 
-**This is the **Word** of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### 💌 The Epistle Reading: Romans 12:16-21
 
@@ -1458,7 +1458,7 @@ for by so doing you will heap burning coals on his head.”
 
 21 Do not be overcome by evil, but overcome evil with good.
 
-**This is the **Word** of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### ✝️ Holy Gospel: Matthew 8:1-13
 
@@ -1647,7 +1647,7 @@ and they offered a sacrifice to the Lord and made vows.
 
 And Jonah was in the belly of the fish three days and three nights.
 
-**This is the **Word** of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### 💌 The Epistle Reading: Romans 13:8-10
 
@@ -1673,7 +1673,7 @@ your neighbor as yourself.”
 
 therefore love is the fulfilling of the law.
 
-**This is the **Word** of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### ✝️ Holy Gospel: Matthew 8:23-27
 
@@ -1805,7 +1805,7 @@ when he had finished speaking to Abraham
 
 and Abraham returned to his place.\
 
-**This is the **Word** of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### 💌 The Epistle Reading: Colossians 3:12-17
 
@@ -1849,7 +1849,7 @@ with thankfulness in your hearts to God.
 17 And whatever you do, in word or deed, do everything in the name of
 the Lord Jesus, giving thanks to God the Father through him.
 
-**This is the **Word** of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### ✝️ Holy Gospel: Matthew 13:24-30
 
@@ -1946,7 +1946,7 @@ And Moses would put the veil over his face again,
 
 until he went in to speak with him.
 
-**This is the **Word** of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### 💌 The Epistle Reading: 2 Peter 1:16-21
 
@@ -1984,7 +1984,7 @@ comes from someone's own interpretation.
 
 but men spoke from God as they were carried along by the Holy Spirit.\
 
-**This is the **Word** of the Lord.**
+🟦 **This is the Word of the Lord.**
 
 ### ✝️ Holy Gospel: Matthew 17:1-9
 
